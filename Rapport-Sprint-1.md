@@ -1,5 +1,5 @@
 
-# Rapports de Sprints
+# Rapport de Sprint
 
 ## Sprint 1
 
