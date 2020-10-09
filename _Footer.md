@@ -5,6 +5,6 @@
 [**Git E. Autome**](https://github.com/AutomeEdwin) |
 [**Git L. Arys**](https://github.com/Diomenios)
 <br>
-[*Website*](https://kotsapp.herokuapp.com/)
+[*Website*](https://kotsapp.herokuapp.com/) |
 [*Trello*](https://trello.com/b/i9E8e5WZ/projet-dintégration) |
-[*Clockify*](https://clockify.me/shared/5f6d12612ffaf924dae821c0) |
+[*Clockify*](https://clockify.me/shared/5f6d12612ffaf924dae821c0)
