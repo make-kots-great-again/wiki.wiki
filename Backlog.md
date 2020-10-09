@@ -226,140 +226,81 @@ Le formulaire doit être constitué des éléments suivants :
 
 ### (US 3) En tant qu’utilisateur j’aimerais avoir accès à mes données personnelles afin de pouvoir les visualiser et modifier au besoin.
 
+#### Todo 
+- Implémenter la page “profil”. (voir TS ci-dessous)
+- Ajouter un bouton (ou élément cliquable) avec comme label "mon Profil" dans la
+    barre de navigation. Lors d'un clique sur ce bouton l'utilisateur est redirigé vers la page "profil". 
+- Implémenter le "mode édition" du profil. (voir TS ci-dessous)
 
-#### Todo front end
+#### Technical Task : page "profil 
+- Récupérer les informations propre à l'utilisateur depuis la base de données via la requête API suivante: 
+    > **GET /api/user/XXXX/** : récupération de toutes les informations
+    personnelles du user ayant l'id XXXX tel que: photo, pseudo, nom, prénom, adresse
+    mail.
+- Afficher les données personnelles de l’utilisateur. Voir mock-up ci-dessous. (l’image ne représente pas la style finale!)
+- Ajouter un bouton “Modifier” en dessous de ces informations personnelles. Lors d'un clique sur celui-ci l'utilisateur doit, sans changer de page, passer en "mode édition". 
 
--   Implémenter un bouton (ou élément cliquable) “Mon Profil” dans la
-    barre de navigation.
-
--   Implémenter la page “Mon Profil”.
-
--   Implémenter l’interface de modification du profil.
-
--   Implémenter le pop-up de modification du mot de passe (au sein de
-    l’interface de modification du profil).
-
-#### Technical Task : page "Mon Profil 
-
--   Afficher les données personne les de l’utilisateur. Voir image
-    ci-dessous. (l’image ne représente pas la style finale!)
-
--   Bouton “Modifier” afin de pouvoir passer en mode édition.
-
-    ![ts3_1 mock](img/TS3_1_mock.png)
+![ts3_1 mock](img/TS3_1_mock.png)
 
 #### Technical Task : Modification du profil
 
--   Les données personnelles de l’utilisateur se transforme en champs :
+- Afficher les données personnelles de l’utilisateur dans des champs : (voir mock-up ci-dessous)
+  - **champ textuel** contenant le *Pseudo* actuel.
+  - **champ textuel** contenant le *Nom* actuel.
+  - **champ textuel** contenant le *Prénom* actuel.
+  - **champ textuel** contenant l’adresse *Email* actuel.
+  - **boutton** contenant le label "modifier mon mot de passe"
+- Lors d'un clique sur le bouton “Modifier mon mot de passe” celui-ce fera apparaître un pop-up afin de pouvoir modifier le mot de passe. (voir Technical Task : Modification du mot de passe (ci-dessous)).
+- Ajouter un bouton “Enregistrer”. Lors d'un clique sur celui-ci les étapes suivantes sont effectuées:
+  1. Vérification de la validité des champs (email unique, ... voir validation lors de la création d'un user)
+     - Si la vérification échoue : indiquer les champs qui pose problème ( la bordure du champ est rouge et en dessous de celui-ci, un texte affiche l'excepetion générée).
+     - Si la vérification passe, les données sont envoyée à la DB via la requête API suivante :
+    > **PATCH /api/user/XXXX/** : permet de mettre à jour les informations
+    personnelles de l’utilisateur avec l'id XXXX tel que: photo, pseudo, nom, prénom,
+    adresse mail.
 
-    -   **champ textuel** contenant le *Pseudo* actuel.
+  2. Sortir du “mode édition” (et donc revenir sur à la consultation du profil).
 
-    -   **champ textuel** contenant le *Nom* actuel.
+- Ajouter un bouton “Annuler”. Lors d'un clique sur ce bouton, toutes les modifications effectués sont oubliée et on sort du “mode édition”.
 
-    -   **champ textuel** contenant le *Prénom* actuel.
-
-    -   **champ textuel** contenant l’adresse *Email* actuel.
-
--   Bouton “Enregistrer” afin de pouvoir enregistrer les modifications
-    effectués et sortir du “mode édition”.
-
-    -   La vérification de la validité des champs doit être appliqué
-        (email unique,...)
-
-    -   Si email non valide, toutes les autres informations sont quand
-        même mise à jour.
-
--   Bouton “Annuler” afin de pouvoir annuler les modifications effectués
-    et sortir du “mode édition”.
-
--   Bouton “Modifier mon mot de passe” se trouvant à coté du mot de
-    passe. Ce bouton fera apparaître un pop-up afin de pouvoir modifier
-    le mot de passe. (voir Technical Task : Modification du mot de
-    passe).
-
-    ![ts3_2 mock](img/TS3_2_mock.png)
+![ts3_2 mock](img/TS3_2_mock.png)
 
 #### Technical Task : Modification du mot de passe
 
--   création d’un pop-up “Modifier mot de passe” contenant :
+- Lors d'un clique sur le bouton "modifier mot de passe" un pop-up avec le label “Modifier mot de passe” doit s'ouvrir contenant :
+  1. Un **label** avec en dessous un **champ textuel** :
+     - Le label contient l’inscription : *Mot de passe actuel*
+     - Le champ textuel est initialement vide
+     - Le champ textuel est obligatoire
+  2. Un **label** avec en dessous un **champ textuel** :
+     - Le label contient l’inscription : *Nouveau mot de passe*
+     - Le champ textuel est initialement vide
+     - Le champ textuel est obligatoire
+  3. Un **label** avec en dessous un **champ textuel** :
+     - Le label contient l’inscription : *Confirmer nouveau mot de passe*
+     - Le champ textuel est initialement vide
+     - Le champ textuel est obligatoire
+  4. Un **bouton** “Enregistrer”
+  5. Un **bouton** “Annuler” qui ferme le pop-up sans enregistrer les modifications.
+   
+* **Remarques** :
+    - Tout clique en dehors du pop-up doit fermer celui-ci sans enregistrer les modifications.
+    - Tant que le nouveau mot de passe ne remplit pas les contraintes minimales, la bordure du champ est rouge et en dessous de celui-ci, un texte affiche les contraintes.
+    - Tant que la confirmation du nouveau mot de passe ne correspond pas au nouveau mot de passe du champ précédent, la bordure de ce champ-ci est rouge et un texte en dessous de ce champ indique que les mots de passes ne coïncident pas.
+    - Lors du clique sur le bouton **enregistrer**, une vérification est faite afin de vérifier que le mot de passe actuel correspond bien au mot de passe encoder dans le champ **mot de passe actuel**
+  
+    **Validation des camps :**
+    1. Validations des champs est OK :
+       1. Le nouveau mot de passe est encrypté et modifier dans la base de données via L’API.
+          > **PATCH /api/user/XXXX/password/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
+       2. Le pop-up est fermé
 
-    1.  Un **label** avec en dessous un **champ textuel** :
+    2.  Validations des champs est NOK :
+       - Le pop-up tremble et la bordure du champ **mot de passe actuel** devient rouge.
+       - Un texte rouge en dessous de ce champ indique que le mot de passe est incorrecte.
+       - Quand l’utilisateur clique sur le champ **mot de passe actuel** son contenu est effacé et la bordure rouge ainsi que le texte d’erreur disparaissent.
 
-        -   Le label contient l’inscription : *Mot de passe actuel*
-
-        -   Le champ textuel est initialement vide
-
-        -   Le champ textuel est obligatoire
-
-    2.  Un **label** avec en dessous un **champ textuel** :
-
-        -   Le label contient l’inscription : *Nouveau mot de passe*
-
-        -   Le champ textuel est initialement vide
-
-        -   Le champ textuel est obligatoire
-
-    3.  Un **label** avec en dessous un **champ textuel** :
-
-        -   Le label contient l’inscription : *Confirmer nouveau mot de
-            passe*
-
-        -   Le champ textuel est initialement vide
-
-        -   Le champ textuel est obligatoire
-
-    4.  Un **bouton** “Enregistrer”
-
-    5.  Un **bouton** “Annuler” qui ferme le pop-up sans enregistrer les
-        modifcations
-
-    6.  Remarques :
-
-        -   Tant que le nouveau mot de passe ne remplit pas les
-            contraintes minimales, la bordure du champ est rouge et en
-            dessous de celui-ci, un texte affiche les contraintes.
-
-        -   Tant que la confirmation du nouveau mot de passe ne
-            correspond pas au nouveau mot de passe du champ précédent,
-            la bordure de ce champ-ci est rouge et un texte en dessous
-            de ce champ indique que les mots de passes ne coïncident
-            pas.
-
-        -   Lors du clique sur le bouton **enregistrer**, une
-            vérification est faite afin de vérifier que le mot de passe
-            actuel correspond bien au mot de passe encoder dans le champ
-            **mot de passe actuel**
-
-    7.  Validations des champs est OK :
-
-        1.  Le nouveau mot de passe est encrypté et modifier dans la
-            base de données via L’API.
-
-        2.  Le pop-up est fermé
-
-    8.  Validations des champs est NOK :
-
-        1.  Le pop-up tremble et la bordure du champ **mot de passe
-            actuel** devient rouge.
-
-        2.  Un texte rouge en dessous de ce champ indique que le mot de
-            passe est incorrecte.
-
-        3.  Quand l’utilisateur clique sur le champ **mot de passe
-            actuel** son contenu est effacé et la bordure rouge ainsi
-            que le texte d’erreur disparaissent.
-
-#### Todo API
-
--   **GET /api/user/X/** : récupération de toutes les informations
-    personnelles du user X tel que photo, pseudo, nom, prénom, adresse
-    mail.
-
--   **PATCH /api/user/X/** : permet de mettre à jour les informations
-    personnelles de l’utilisateur tel que photo, pseudo, nom, prénom,
-    adresse mail.
-
--   **PATCH /api/user/X/password/** : permet de mettre à jour le mot de
-    passe de l’utilisateur.
-
-
+#### Validation de la US:
+- En tant qu'utilisateur je peux consulter mes données personnelles dans un espace "profil".
+- En tant qu'utilisateur je peux modifier ces données.
+- En tant qu'utilisateur je peux modifier mon mot de passe. 
