@@ -88,7 +88,6 @@
 
 ### (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
 
-
 #### Todo front end
 
 -   Implémenter une page d’accueil sur laquelle on tombera lorsqu’on se
@@ -221,8 +220,11 @@ Le formulaire doit être constitué des éléments suivants :
 
     7.  `EMAIL` : varchar(100) unique
 
+----
+
 ### (US 2) En tant qu’utilisateur j’aimerais pouvoir me connecter afin d’avoir accès à mon compte.
 
+----
 
 ### (US 3) En tant qu’utilisateur j’aimerais avoir accès à mes données personnelles afin de pouvoir les visualiser et modifier au besoin.
 
@@ -304,3 +306,5 @@ Le formulaire doit être constitué des éléments suivants :
 - En tant qu'utilisateur je peux consulter mes données personnelles dans un espace "profil".
 - En tant qu'utilisateur je peux modifier ces données.
 - En tant qu'utilisateur je peux modifier mon mot de passe. 
+
+---
