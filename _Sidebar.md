@@ -8,7 +8,6 @@
             <li><a href="/make-kots-great-again/wiki/wiki/Rapport-Sprint-3">Sprint 3</a></li>
             <li><a href="/make-kots-great-again/wiki/wiki/Rapport-Sprint-4">Sprint 4</a></li>
             <li><a href="/make-kots-great-again/wiki/wiki/Rapport-Sprint-5">Sprint 5</a></li>
-            <li>Sub-page two</li>
         </ul>
     </li>
     <li><a href="/make-kots-great-again/wiki/wiki/Debriefings-Coachings">Débriefing Coachings</a></li>
