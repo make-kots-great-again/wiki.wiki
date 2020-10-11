@@ -246,17 +246,17 @@ Le formulaire doit être constitué des éléments suivants :
     -   Ce champ est obligatoire.
 
 #### Technical Task : Backend API
-    - Envoyez les informations propre à l'utilisateur vers la base de données via la requête API suivante:
+- Envoyez les informations propre à l'utilisateur vers la base de données via la requête API suivante:
     > **POST /api/login** : envoi des identifiants de l'utilisateur (E-mail et Mot de passe)
 
 #### Technical Task : autre
-    - Permettre à l'utilisateur de garder la connection pour un certain temps avec un système de token
-    - rediriger l'utilisateur vers la page d'acceuil lorsqu'il s'est connecté à son compte   
+- Permettre à l'utilisateur de garder la connection pour un certain temps avec un système de token
+- rediriger l'utilisateur vers la page d'acceuil lorsqu'il s'est connecté à son compte   
 
 #### Validation de la US:
-    - En tant qu'utilisateur je peux me connecter à mon compte.
-    - En tant qu'utilisateur je suis rediriger vers la page d'acceuil après ma connection.
-    - En tant qu'utilisateur je peux aller sur mon profil (voir US3). 
+- En tant qu'utilisateur je peux me connecter à mon compte.
+- En tant qu'utilisateur je suis rediriger vers la page d'acceuil après ma connection.
+- En tant qu'utilisateur je peux aller sur mon profil (voir US3). 
 
 ----
 
