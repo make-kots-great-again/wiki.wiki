@@ -331,7 +331,7 @@ Le formulaire doit être constitué des éléments suivants :
           > **PATCH /api/user/password/XXXX/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
        2. Le pop-up est fermé
 
-    2.  Validations des champs est NOK :
+    2. Validations des champs est NOK :
        - Le pop-up tremble et la bordure du champ **mot de passe actuel** devient rouge.
        - Un texte rouge en dessous de ce champ indique que le mot de passe est incorrecte.
        - Quand l’utilisateur clique sur le champ **mot de passe actuel** son contenu est effacé et la bordure rouge ainsi que le texte d’erreur disparaissent.
@@ -347,7 +347,24 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-### (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d’un code QR ou des mon identifiant & mot de passe afin de lier mon application mobile à mon compte (web).
+### (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais de mon identifiant & mot de passe afin de lier mon application mobile à mon compte (web).
+
+---
+
+### (US 5Bis) En tant qu'utilisateur j'aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
+
+  1. Lors d'un appui sur le bouton **Scan QR** de l'activité Login je dois arriver sur un écran me permettant de scanner un code QR
+      - Créer l'activité **Page_Qr**
+      - Modifier le fichier **Manifest.xml** pour permettre l'accès de l'application à la caméra
+      - Modifier le fichier **build.gradle** pour ajouter l'API Google Mobile Vision aux dépendances du projet
+      - Créer un objet **CameraSource** afin d'accéder à la caméra et y lier l'objet BarcodeDetector
+      - Créer un objet **SurfaceView** afin d'afficher ce que capture la caméra dans l'activité Page_Qr
+      - Créer un objet **BarcodeDetector** et le parametrer pour détecter les codes QR afin de détecter tous ceux présents dans le SurfaceView
+      - Implémenter la fonction **launch_Login_Activity** qui permettra de retourner automatiquement sur l'activité Login en cas de problème tel que des exceptions.
+  
+  2. Quand un code QR a été scanner je veux être connecté à mon compte si le code QR était correct
+      - Implémenter la fonction **loginRequest** qui se chargera de vérifier si le token contenu dans le code QR correspond au token de la session actuelle de l'utilisateur
+      - Implémenter la fonction **launch_Page2_Activity** qui lancera une nouvelle activité si le code QR est exact
 
 ---
 
