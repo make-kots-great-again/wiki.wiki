@@ -257,7 +257,7 @@ Le formulaire doit être constitué des éléments suivants :
   1. Vérification de la validité des champs (email unique, ... voir validation lors de la création d'un user)
      - Si la vérification échoue : indiquer les champs qui pose problème ( la bordure du champ est rouge et en dessous de celui-ci, un texte affiche l'excepetion générée).
      - Si la vérification passe, les données sont envoyée à la DB via la requête API suivante :
-    > **PATCH /api/user/XXXX/** : permet de mettre à jour les informations
+    > **PUT /api/user/XXXX/** : permet de mettre à jour les informations
     personnelles de l’utilisateur avec l'id XXXX tel que: photo, pseudo, nom, prénom,
     adresse mail.
 
@@ -294,7 +294,7 @@ Le formulaire doit être constitué des éléments suivants :
     **Validation des camps :**
     1. Validations des champs est OK :
        1. Le nouveau mot de passe est encrypté et modifier dans la base de données via L’API.
-          > **PATCH /api/user/XXXX/password/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
+          > **PUT /api/user/XXXX/password/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
        2. Le pop-up est fermé
 
     2.  Validations des champs est NOK :
