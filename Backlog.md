@@ -328,7 +328,7 @@ Le formulaire doit être constitué des éléments suivants :
     **Validation des camps :**
     1. Validations des champs est OK :
        1. Le nouveau mot de passe est encrypté et modifier dans la base de données via L’API.
-          > **PUT /api/user/XXXX/password/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
+          > **PATCH /api/user/password/XXXX/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
        2. Le pop-up est fermé
 
     2.  Validations des champs est NOK :
