@@ -15,9 +15,9 @@
     QR associé à mon compte afin de me logger rapidement sur l’app
     mobile.
 
-5.  (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter par le
-    biais d’un code QR ou des mon identifiant & mot de passe afin de
-    lier mon application mobile à mon compte (web).
+5.  (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter via un identifiant / adresse mail & mot de passe afin de lier mon application mobile à mon compte (web).
+
+5-Bis (US 5Bis) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
 
 6.  (US 6) En tant que visiteur j’aimerais avoir une page d’accueil afin
     d’avoir plus d’informations sur le service proposé.
@@ -216,7 +216,7 @@ Le formulaire doit être constitué des éléments suivants :
 
     5.  `PASSWORD` : hash512 avec sel
 
-    6.  `SALT` : le sel utilisé pour le password
+    6.  `SALT` : le salage utilisé pour le password
 
     7.  `EMAIL` : varchar(100) unique
 
@@ -347,11 +347,35 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-### (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais de mon identifiant & mot de passe afin de lier mon application mobile à mon compte (web).
+### (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter via un identifiant / adresse mail & mot de passe afin de lier mon application mobile à mon compte (web).
+
+#### Technical Task : page "connection" et formulaire de connection
+
+Le formulaire doit être constitué des éléments suivants :
+
+1.  Un **label** suivit d’un **champ textuel** sur une ligne:
+    -   Le label contient l’inscription : *Email or Username*.
+    - Fixé une limite de 30 charactères.
+    - Ne peut pas être vide.
+
+2.  Un **label** suivit d’un **champ textuel** sur une ligne:
+    -   Le label contient l’inscription : *Password*.
+    -   ce champ ne doit pas être vu en clair (masqué à l'aide des "*").
+    -   Ne peut pas être vide.
+
+3. Un **bouton** "Sign In" permettant de s'authentifier
+    - Une fois clicker, si le pseudo et le mdp sont correcte, l'utilisateur sera redirigé vers la prochaine **_activity_**.
+    - Si le pseudo ou le mdp est incorrecte, l'utilisateur verra un message d'erreur indiquant que le pseudo / mdp est incorrecte.
+
+4. Un **bouton** "QR Scan" permettant de s'authentifier via un code QR.
+    - Une fois clicker dessus, on lance la camera ainsi que le scan QR.
+    - Se lance peu importe des champs de la page de lancement.
+
+![ts5 mock](img/5_mock.png)
 
 ---
 
-### (US 5Bis) En tant qu'utilisateur j'aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
+### (US 5Bis) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
 
   1. Lors d'un appui sur le bouton **Scan QR** de l'activité Login je dois arriver sur un écran me permettant de scanner un code QR
       - Créer l'activité **Page_Qr**
