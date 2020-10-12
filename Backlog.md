@@ -216,7 +216,7 @@ Le formulaire doit être constitué des éléments suivants :
 
     5.  `PASSWORD` : hash512 avec sel
 
-    6.  `SALT` : le sel utilisé pour le password
+    6.  `SALT` : le salage utilisé pour le password
 
     7.  `EMAIL` : varchar(100) unique
 
