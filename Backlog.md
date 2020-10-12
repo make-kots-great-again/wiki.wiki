@@ -342,3 +342,83 @@ Le formulaire doit être constitué des éléments suivants :
 - En tant qu'utilisateur je peux modifier mon mot de passe. 
 
 ---
+
+### (US 4) En tant qu’utilisateur j’aimerais pouvoir consulter le code QR associé à mon compte afin de me logger rapidement sur l’app mobile.
+
+---
+
+### (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d’un code QR ou des mon identifiant & mot de passe afin de lier mon application mobile à mon compte (web).
+
+---
+
+### (US 6) En tant que visiteur j’aimerais avoir une page d’accueil afin d’avoir plus d’informations sur le service proposé.
+
+---
+
+### (US 7) En tant qu’utilisateur j’aimerais pouvoir naviguer entre les différentes fonctionnalités du site afin de pouvoir les consulter/utiliser.
+
+---
+
+### (US 8) En tant qu’utilisateur j’aimerais pouvoir avoir un aperçu de tous les groupes auxquelles j’appartient afin de les consulter.
+
+---
+
+### (US 9) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+---
+
+### (US 10) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
+
+---
+
+### (US 11) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
+
+---
+
+### (US 12) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
+
+---
+
+### (US 13) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
+
+---
+
+### (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
+
+---
+
+### (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
+
+---
+
+### (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
+
+---
+
+### (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
+
+---
+
+### (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
+
+---
+
+### (US 19) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
+
+---
+
+### (US 20) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
+
+---
+
+### (US 21) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
+
+---
+
+### (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
+
+---
+
+### (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
+
+---
