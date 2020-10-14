@@ -163,4 +163,4 @@ Avantages du projet
 
 Schéma explicatif du projet
 ===========================
-![shema explicatif du projet](img/shema_explicatif_proj.png)
+![schema explicatif du projet](img/shema_explicatif_proj.png)
