@@ -91,7 +91,13 @@ Mise en place du prototype de l'application mobile.
 
 vous trouverez ci-dessous un schéma ORM de notre base de donnée dans son état actuel :
 
-![schema ORM de la base de donnée](img/database_schema.png)
+![schema ORM de la base de donnée](img/database_schema2.png)
+
+- *Users* : contient les données relatives aux utilisateurs.
+- *Groups* : contient les données relatives aux groupes.
+- *GroupsUsers* : permet de faire le lien entre les tables Users et Groups, tout en spécifiant le degré de permission de l'utilisateur.
+- *ElementListeCourse* : contient les données relatives à l'introduction d'une ligne d'une liste de course.
+- *Details Element* : contient les données fixes relatives à tout élément d'une course ou du garde-manger.
 
 #### Tests unitaires
     **TODO**
