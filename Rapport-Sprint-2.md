@@ -1,4 +1,3 @@
-
 # Rapport de Sprint
 
 ## Sprint 2
@@ -20,8 +19,6 @@ la partie electronique du projet.
 Nous avons mis en place nos SCRUM meeting afin de respecter les bases de la méthode SCRUM.
 Les corrections et conseils donnés par les professeurs ont été apporté dans les outils organisationnels(Trello, Clockify, ...).
 
-Il reste un certain déséquilibre dans la charge de travail entre l'équipe mobile et l'équipe Web, ceci étant principalement dû au fait que l'équipe mobile ne peut pas avancer temps que le back-end n'est pas plus avancé.
-
 ### Les avancements
 
 **Front-end :**
@@ -40,9 +37,10 @@ Mise en place de la DB:
 
 **Mobile**
 
-Mise en place du prototype de l'application mobile.
--système de connection via "E-mail + mot de passe" 
-- prototypage de l'utilisation de la caméra mobile pour scanner des QR code
+- Page de login
+- Connection via email/pseudo et mdp
+- Envoi de données vers la BDD via l'API
+- Prototypage de l'utilisation de la caméra mobile pour scanner des codes QR
 
 ### Récapitulatif des objectifs du Sprint
 
@@ -60,7 +58,9 @@ Mise en place du prototype de l'application mobile.
 
 -   **User-Story 4:** Obtention code QR de connexion
 
--   **User-Story 5:** Connexion mobile (mail + mdp) + Bonus: Connexion mobile (QR)
+-   **User-Story 5:** Connexion mobile via mail/pseudo et mdp
+
+-   **User-Story 5Bis:** Connexion mobile via un code QR
 
 -   **User-Story 6:** Page d'accueil 
 
@@ -76,8 +76,7 @@ Mise en place du prototype de l'application mobile.
 
 -   **User-Story 3:** Accès & modification données personnelles 
 
--   **User-Story 5:** Connexion mobile (mail + mdp) + ~Bonus: Connexion mobile (QR)~
-    - nous n'avons pas eu le temps de faire le bonus mais la connection sur mobile est terminé
+-   **User-Story 5:** Connexion mobile via mail/pseudo et mdp
 
 -   **User-Story 6:** Page d'accueil 
 
