@@ -89,7 +89,9 @@ Mise en place du prototype de l'application mobile.
 
 #### Schémas et Analyses
 
-    **TODO**
+**vous trouverez ci-dessous un schéma ORM de notre base de donnée dans son état actuel : **
+
+![schema ORM de la base de donnée](img/database_schema.png)
 
 #### Tests unitaires
     **TODO**
