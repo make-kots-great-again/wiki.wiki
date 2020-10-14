@@ -20,6 +20,8 @@ la partie electronique du projet.
 Nous avons mis en place nos SCRUM meeting afin de respecter les bases de la méthode SCRUM.
 Les corrections et conseils donnés par les professeurs ont été apporté dans les outils organisationnels(Trello, Clockify, ...).
 
+Il reste un certain déséquilibre dans la charge de travail entre l'équipe mobile et l'équipe Web, ceci étant principalement dû au fait que l'équipe mobile ne peut pas avancer temps que le back-end n'est pas plus avancé.
+
 ### Les avancements
 
 **Front-end :**
@@ -83,12 +85,19 @@ Mise en place du prototype de l'application mobile.
 
 #### Timesheet
 
+- Voici un lien vers notre [timesheet](https://github.com/make-kots-great-again/wiki/blob/main/Clockify_Summary_Report_01_10_2020-15_10_2020.pdf)
+
 #### Schémas et Analyses
+
+    **TODO**
 
 #### Tests unitaires
 
+    **TODO**
+
 #### Vélocité de l’équipe
 
+Nous avons mis en place le système de points par rapport à la vitesse/difficulté d'une User-Story sur notre Trello.
+Nous nous sommes rendus compte que la partie Web demandait un peu plus de temps que la partie mobile temps que le back-end n'avançait pas.
 
 #### Objectif du prochain Sprint
-
