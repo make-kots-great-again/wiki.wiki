@@ -85,19 +85,30 @@ Mise en place du prototype de l'application mobile.
 
 #### Timesheet
 
-- Voici un lien vers notre [timesheet](https://github.com/make-kots-great-again/wiki/blob/main/Clockify_Summary_Report_01_10_2020-15_10_2020.pdf)
+- Voici un lien vers notre raport [timesheet](https://github.com/make-kots-great-again/wiki/blob/main/Clockify_Summary_Report_01_10_2020-15_10_2020.pdf) pour ce sprint.
 
 #### Schémas et Analyses
 
     **TODO**
 
 #### Tests unitaires
-
     **TODO**
+
+La User-Story 3 à été implémentée et testée aussi bien du coté front-end qu'au back-end. Toutes les fonctionnalités n'ont cependant pas été testées et ce par manque de temps. 
 
 #### Vélocité de l’équipe
 
 Nous avons mis en place le système de points par rapport à la vitesse/difficulté d'une User-Story sur notre Trello.
-Nous nous sommes rendus compte que la partie Web demandait un peu plus de temps que la partie mobile temps que le back-end n'avançait pas.
+Nous nous sommes rendus compte que la partie Web demandait un peu plus de temps que la partie mobile tant que le back-end n'avançait pas.
+
+Récapitulatif des `points` pour ce sprint :
+- Total de points prévus : **102**
+- Total des points implémentés : **62**
+- Total des points toujours en cours : **40**
+- Total des points non entamés : **10** 
+
+Il est à noter que les **40** points en cours sont pour la plupart à moitié terminés. On pourrait donc estimer notre vélocité pour ce sprint à **82** points avec un efficacité de **± 80%** ! 
 
 #### Objectif du prochain Sprint
+
+//TODO ce jeudi
