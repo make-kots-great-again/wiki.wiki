@@ -75,7 +75,7 @@ Mise en place du prototype de l'application mobile.
 -   **User-Story 3:** Accès & modification données personnelles 
 
 -   **User-Story 5:** Connexion mobile (mail + mdp) + ~Bonus: Connexion mobile (QR)~
-    nous n'avons pas eu le temps de faire le bonus mais la connection sur mobile est terminé
+    - nous n'avons pas eu le temps de faire le bonus mais la connection sur mobile est terminé
 
 -   **User-Story 6:** Page d'accueil 
 
