@@ -99,7 +99,7 @@ vous trouverez ci-dessous un schéma ORM de notre base de donnée dans son état
 - *Details Element* : contient les données fixes relatives à tout élément d'une course ou du garde-manger.
 
 #### Tests unitaires
-    **TODO**
+On a quelques test unitaires pour nos services et nos entities. Mocha est le test runner utilisé pour effectuer nos tests. On a également le tests reports et le code coverage pour nos tests. 
 
 La User-Story 3 à été implémentée et testée aussi bien du coté front-end qu'au back-end. Toutes les fonctionnalités n'ont cependant pas été testées et ce par manque de temps. 
 
