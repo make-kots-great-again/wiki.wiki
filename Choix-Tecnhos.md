@@ -1,2 +1,0 @@
-# Choix des technologies
-

@@ -1,7 +1,6 @@
   <ul>
     <li><a href="/make-kots-great-again/wiki/wiki">Home</a></li>
     <li><a href="/make-kots-great-again/wiki/wiki/Backlog">Backlog</a></li>
-    <li><a href="/make-kots-great-again/wiki/wiki/Choix-Tecnhos">Choix Technologies</a></li>
     <li>Rapports de sprints
         <ul>
             <li><a href="/make-kots-great-again/wiki/wiki/Rapport-Sprint-1">Sprint 1</a></li>
