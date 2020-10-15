@@ -2,6 +2,7 @@
 
 ## Sprint 2
 
+Responsables : Anh-Emile Pham & Edwin Autome
 
 ### Lien vers la release
 

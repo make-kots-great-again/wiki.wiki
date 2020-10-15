@@ -251,11 +251,11 @@ Le formulaire doit être constitué des éléments suivants :
 
 #### Technical Task : autre
 - Permettre à l'utilisateur de garder la connection pour un certain temps avec un système de token
-- rediriger l'utilisateur vers la page d'acceuil lorsqu'il s'est connecté à son compte   
+- rediriger l'utilisateur vers la page d'accueil lorsqu'il s'est connecté à son compte   
 
 #### Validation de la US:
 - En tant qu'utilisateur je peux me connecter à mon compte.
-- En tant qu'utilisateur je suis rediriger vers la page d'acceuil après ma connection.
+- En tant qu'utilisateur je suis rediriger vers la page d'accueil après ma connection.
 - En tant qu'utilisateur je peux aller sur mon profil (voir US3). 
 
 ----

@@ -3,6 +3,8 @@
 
 ## Sprint 1
 
+Responsables : Louis Arys & Martin Michotte
+
 ### Lien vers la release
 
 Aucune release n’est actuellement disponible
