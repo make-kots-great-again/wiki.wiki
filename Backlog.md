@@ -2,87 +2,75 @@
 
 ## User-Stories
 
-1.  (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin
-    de pouvoir accéder au service proposé.
+1.  (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé.
 
-2.  (US 2) En tant qu’utilisateur j’aimerais pouvoir me connecter afin
-    d’avoir accès à mon compte.
+2.  (US 2) En tant qu’utilisateur j’aimerais pouvoir me connecter afin d’avoir accès à mon compte.
 
-3.  (US 3) En tant qu’utilisateur j’aimerais avoir accès à mes données
-    personnelles afin de pouvoir les visualiser et modifier au besoin.
+3.  (US 3) En tant qu’utilisateur j’aimerais avoir accès à mes données personnelles afin de pouvoir les visualiser et modifier au besoin.
 
-4.  (US 4) En tant qu’utilisateur j’aimerais pouvoir consulter le code
-    QR associé à mon compte afin de me logger rapidement sur l’app
-    mobile.
+4.  (US 4) En tant qu’utilisateur j’aimerais pouvoir consulter le code QR associé à mon compte afin de me logger rapidement sur l’app mobile.
 
 5.  (US 5) En tant qu’utilisateur j’aimerais pouvoir me connecter via un identifiant / adresse mail & mot de passe afin de lier mon application mobile à mon compte (web).
 
 5-Bis (US 5Bis) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
 
-6.  (US 6) En tant que visiteur j’aimerais avoir une page d’accueil afin
-    d’avoir plus d’informations sur le service proposé.
+6.  (US 6) En tant que visiteur j’aimerais avoir une page d’accueil afin d’avoir plus d’informations sur le service proposé.
 
-7.  (US 7) En tant qu’utilisateur j’aimerais pouvoir naviguer entre les
-    différentes fonctionnalités du site afin de pouvoir les
-    consulter/utiliser.
+7.  (US 7) En tant qu’utilisateur j’aimerais pouvoir naviguer entre les différentes fonctionnalités du site afin de pouvoir les consulter/utiliser.
 
-8.  (US 8) En tant qu’utilisateur j’aimerais pouvoir avoir un aperçu de
-    tous les groupes auxquelles j’appartient afin de les consulter.
+8.  (US 8) En tant qu’utilisateur j’aimerais pouvoir avoir un aperçu de tous les groupes auxquelles j’appartient afin de les consulter.
 
-9.  (US 9) En tant qu’utilisateur j’aimerais avoir accès à une liste de
-    courses personnelle afin que personne ne puisse les voir.
+9.  (US 9) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
 
-10. (US 10) En tant qu’utilisateur j’aimerais pouvoir ajouter des
-    éléments dans une liste de course afin de la remplir.
+10. (US 10) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
 
-11. (US 11) En tant qu’utilisateur j’aimerais pouvoir créer un
-    groupe/une association afin de pouvoir réunir d’autres utilisateurs.
+11. (US 11) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
 
-12. (US 12) En tant qu’admin de groupe j’aimerais pouvoir ajouter des
-    utilisateurs au groupe afin de peupler celui-ci.
+12. (US 12) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
 
-13. (US 13) En tant qu’utilisateur j’aimerais pouvoir consulter la liste
-    de course d’un groupe afin de pouvoir visualiser ce qu’il faut
-    acheter.
+13. (US 13) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
 
-14. (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un
-    mode “achat” afin d’avoir accès à une liste composée de mes courses
-    personnelles et celle de mon groupe actif
+14. (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
 
-15. (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir
-    distinguer mes courses de celles du groupe afin de savoir pour
-    j’achète un éléments de dite liste.
+15. (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
 
-16. (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une
-    liste de courses les éléments que je suis en train d’acheter afin de
-    visualiser ce qu’il me reste à acheter durant ces courses.
+16. (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
 
-17. (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le
-    nom d’un groupe, afin qu’il puisse correspondre à mes envies du
-    moment
+17. (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
-18. (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe
-    afin de ne plus faire partie de celui-ci.
+18. (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
 
-19. (US 19) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un
-    nouvel admin afin de permettre à un autre utilisateur du groupe de
-    devenir le nouvel admin.
+19. (US 19) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
 
-20. (US 20) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer
-    celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque
-    celui-ci n’a plus d’utilité.
+20. (US 20) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
 
-21. (US 21) En tant qu’utilisateur j’aimerais pouvoir modifier la
-    position d’un élément (drag&drop et pour tout type de liste) afin de
-    trier une liste avant de faire mes courses.
+21. (US 21) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 
-22. (US 22) En tant que visiteurs j’aimerais avoir accès à des
-    informations afin de pouvoir contacter les web-masters.
+22. (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
 
-23. (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit
-    non-existant dans l’application afin de pouvoir l’ajouter
-    manuellement à l’application en y ajoutant les informations de ce
-    produit.
+23. (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
+    
+24. (US E1) En tant qu'utilisateur j'aimerais pouvoir connecter le module électronique  au wifi local afin de pouvoir profiter des fonctionnalités du module.  
+
+25. (US E2) En tant qu'utilisateur j'aimerais que le module me propose de se connecter automatiquement au dernier réseau connu afin de me connecter à celui-ci plus rapidement. 
+
+26. (US E3) En tant qu'utilisateur j'aimerais avoir un indicateur de connection afin de m'assurer que celui-ci est bien connecté à internet. 
+
+27. (US E4) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'identification de mon groupe afin de lier le module électronique à ce groupe. 
+
+28. (US E5) En tant qu'utilisateur j'aimerais que le module me propose de me connecter automatiquement au dernier groupe connu afin de me connecter à celui-ci plus rapidement. 
+
+29. (US E6) En tant qu'utilisateur j'aimerais pouvoir voir que le module électronique est prêt à scanner un nouveau produit afin d'être sur qu'il soit fonctionnel. 
+
+30. (US E7) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'un produit afin de pouvoir l'identifier avant de l'ajouter ou l'enlever de ma **réserve** virtuelle.
+
+31. (US E8) En tant qu'utilisateur j'aimerais pouvoir valider visuellement que le produit que je viens de scanner correspond à celui que j'ai en main. 
+
+32. (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci. 
+
+33. (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité. 
+
+34. (US E11) En tant qu'utilisateur j'aimerais pouvoir valider cet ajout ou enlèvement d'article ou annuler l'opération pour cet article afin de pouvoir passer à l'article suivant. 
 
 ## Users-Stories en détails
 
