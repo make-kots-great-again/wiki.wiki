@@ -110,13 +110,19 @@ Nous avons mis en place le système de points par rapport à la vitesse/difficul
 Nous nous sommes rendus compte que la partie Web demandait un peu plus de temps que la partie mobile tant que le back-end n'avançait pas.
 
 Récapitulatif des `points` pour ce sprint :
+
 - Total de points prévus : **102**
 - Total des points implémentés : **62**
 - Total des points toujours en cours : **40**
-- Total des points non entamés : **10** 
+- Total des points non entamés : **10**
 
-Il est à noter que les **40** points en cours sont pour la plupart à moitié terminés. On pourrait donc estimer notre vélocité pour ce sprint à **82** points avec un efficacité de **± 80%** ! 
+Il est à noter que les **40** points en cours sont pour la plupart à moitié terminés. On pourrait donc estimer notre vélocité pour ce sprint à **82** points avec un efficacité de **± 80%** !
 
 #### Objectif du prochain Sprint
 
-//TODO ce jeudi
+- Finir l'US 5Bis due pour le sprint précédent (sprint 2)
+- US 9
+- US 10
+- US 12
+- US 13
+- US 23
