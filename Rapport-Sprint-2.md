@@ -126,6 +126,3 @@ Il est à noter que les **40** points en cours sont pour la plupart à moitié t
 - US 12
 - US 13
 - US 23
-
-
-TEST
