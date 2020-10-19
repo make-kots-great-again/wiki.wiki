@@ -15,62 +15,40 @@
 5-Bis (US 5Bis) En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un code QR afin de lier mon application mobile à mon compte (web).
 
 6.  (US 6) En tant que visiteur j’aimerais avoir une page d’accueil afin d’avoir plus d’informations sur le service proposé.
-
 7.  (US 7) En tant qu’utilisateur j’aimerais pouvoir naviguer entre les différentes fonctionnalités du site afin de pouvoir les consulter/utiliser.
-
 8.  (US 8) En tant qu’utilisateur j’aimerais pouvoir avoir un aperçu de tous les groupes auxquelles j’appartient afin de les consulter.
-
 9.  (US 9) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
-
-10. (US 10) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
-
-11. (US 11) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
-
-12. (US 12) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
-
-13. (US 13) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
-
-14. (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
-
-15. (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
-
-16. (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
-
-17. (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
-
-18. (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
-
-19. (US 19) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
-
-20. (US 20) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
-
-21. (US 21) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
-
-22. (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
-23. (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
-    
-24. (US E1) En tant qu'utilisateur j'aimerais pouvoir connecter le module électronique  au wifi local afin de pouvoir profiter des fonctionnalités du module.  
-
-25. (US E2) En tant qu'utilisateur j'aimerais que le module me propose de se connecter automatiquement au dernier réseau connu afin de me connecter à celui-ci plus rapidement. 
-
-26. (US E3) En tant qu'utilisateur j'aimerais avoir un indicateur de connection afin de m'assurer que celui-ci est bien connecté à internet. 
-
-27. (US E4) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'identification de mon groupe afin de lier le module électronique à ce groupe. 
-
-28. (US E5) En tant qu'utilisateur j'aimerais que le module me propose de me connecter automatiquement au dernier groupe connu afin de me connecter à celui-ci plus rapidement. 
-
-29. (US E6) En tant qu'utilisateur j'aimerais pouvoir voir que le module électronique est prêt à scanner un nouveau produit afin d'être sur qu'il soit fonctionnel. 
-
-30. (US E7) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'un produit afin de pouvoir l'identifier avant de l'ajouter ou l'enlever de ma **réserve** virtuelle.
-
-31. (US E8) En tant qu'utilisateur j'aimerais pouvoir valider visuellement que le produit que je viens de scanner correspond à celui que j'ai en main. 
-
-32. (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci. 
-
-33. (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité. 
-
-34. (US E11) En tant qu'utilisateur j'aimerais pouvoir valider cet ajout ou enlèvement d'article ou annuler l'opération pour cet article afin de pouvoir passer à l'article suivant. 
+10.  (US 10) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
+11.  (US 11) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
+12.  (US 12) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
+13.  (US 13) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
+14.  (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
+15.  (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
+16.  (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
+17.  (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
+18.  (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
+19.  (US 19) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
+20.  (US 20) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
+21.  (US 21) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
+22.  (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
+23.  (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
+24.  (US 24) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
+25.  (US 25) En tant qu'utilisateur, j'aimerais pouvoir valider ce que je veux ajouter ou supprimer de ma réserve via l'interface web, afin de valider les ajouts et retrait via le module électronique.
+26.  (US 26) En tant qu'utilisateur, j'aimerais pouvoir modifier les éléments en attente d'ajout ou de retrait de ma réserve via l'interface web, afin de corriger les éventuelles erreurs faites lors de la création de ces éléments.
+27.  (US 27) En tant qu'utilisateur, j'aimerais que mes éléments en attente d'ajout ou de retrait de ma réserve soit automatiquement ajouté à celle-ci après 24h00, afin de ne pas devoir valider manuellement tous les ajouts et retraits.
+28.  (US 28) En tant qu'utilisateur, j'aimerais pouvoir modifier le délai d'ajout et de retrait automatique à ma réserve afin que ce délais d'ajout colle au mieu à mes besoins.
+29.  (US 29) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique. 
+30.  (US E1) En tant qu'utilisateur j'aimerais pouvoir connecter le module électronique  au wifi local afin de pouvoir profiter des fonctionnalités du module.  
+31.  (US E2) En tant qu'utilisateur j'aimerais que le module me propose de se connecter automatiquement au dernier réseau connu afin de me connecter à celui-ci plus rapidement. 
+32.  (US E3) En tant qu'utilisateur j'aimerais avoir un indicateur de connection afin de m'assurer que celui-ci est bien connecté à internet. 
+33.  (US E4) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'identification de mon groupe afin de lier le module électronique à ce groupe. 
+34.  (US E5) En tant qu'utilisateur j'aimerais que le module me propose de me connecter automatiquement au dernier groupe connu afin de me connecter à celui-ci plus rapidement. 
+35.  (US E6) En tant qu'utilisateur j'aimerais pouvoir voir que le module électronique est prêt à scanner un nouveau produit afin d'être sur qu'il soit fonctionnel. 
+36.  (US E7) En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'un produit afin de pouvoir l'identifier avant de l'ajouter ou l'enlever de ma **réserve** virtuelle.
+37.  (US E8) En tant qu'utilisateur j'aimerais pouvoir valider visuellement que le produit que je viens de scanner correspond à celui que j'ai en main. 
+38.  (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci. 
+39.  (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité. 
+40.  (US E11) En tant qu'utilisateur j'aimerais pouvoir valider cet ajout ou enlèvement d'article ou annuler l'opération pour cet article afin de pouvoir passer à l'article suivant. 
 
 ## Users-Stories en détails
 
@@ -235,6 +213,7 @@ Le formulaire doit être constitué des éléments suivants :
 
 #### Technical Task : Backend API
 - Envoyez les informations propre à l'utilisateur vers la base de données via la requête API suivante:
+    
     > **POST /api/login** : envoi des identifiants de l'utilisateur (E-mail et Mot de passe)
 
 #### Technical Task : autre
@@ -306,19 +285,21 @@ Le formulaire doit être constitué des éléments suivants :
      - Le champ textuel est obligatoire
   4. Un **bouton** “Enregistrer”
   5. Un **bouton** “Annuler” qui ferme le pop-up sans enregistrer les modifications.
-   
+  
 * **Remarques** :
     - Tout clique en dehors du pop-up doit fermer celui-ci sans enregistrer les modifications.
     - Tant que le nouveau mot de passe ne remplit pas les contraintes minimales, la bordure du champ est rouge et en dessous de celui-ci, un texte affiche les contraintes.
     - Tant que la confirmation du nouveau mot de passe ne correspond pas au nouveau mot de passe du champ précédent, la bordure de ce champ-ci est rouge et un texte en dessous de ce champ indique que les mots de passes ne coïncident pas.
     - Lors du clique sur le bouton **enregistrer**, une vérification est faite afin de vérifier que le mot de passe actuel correspond bien au mot de passe encoder dans le champ **mot de passe actuel**
-  
+    
+    
     **Validation des camps :**
     1. Validations des champs est OK :
        1. Le nouveau mot de passe est encrypté et modifier dans la base de données via L’API.
-          > **PATCH /api/user/password/XXXX/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
-       2. Le pop-up est fermé
-
+          
+      > **PATCH /api/user/password/XXXX/** : permet de mettre à jour le mot de passe de l’utilisateur avec l'id XXXX.
+    2. Le pop-up est fermé
+       
     2. Validations des champs est NOK :
        - Le pop-up tremble et la bordure du champ **mot de passe actuel** devient rouge.
        - Un texte rouge en dessous de ce champ indique que le mot de passe est incorrecte.
@@ -426,7 +407,7 @@ Le formulaire doit être constitué des éléments suivants :
 
 ### (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
----
+****
 
 ### (US 18) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
 
