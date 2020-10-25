@@ -50,6 +50,7 @@
 39.  (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité. 
 40.  (US E11) En tant qu'utilisateur j'aimerais pouvoir valider cet ajout ou enlèvement d'article ou annuler l'opération pour cet article afin de pouvoir passer à l'article suivant. 
 41.  (US 30) En tant qu'utilisateur j’aimerais pouvoir sélectionner une liste de course afin de pouvoir visualiser les éléments qui sont présents.
+42. (US 31) En tant qu'utilisateur j’aimerais voir mon username après être logger afin de me sentir plus confortable/ en confiance par rapport à l'application mobile.
 ## Users-Stories en détails
 
 ### (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
@@ -434,5 +435,9 @@ Le formulaire doit être constitué des éléments suivants :
 ---
 
 ### (US 30) En tant qu'utilisateur j’aimerais pouvoir sélectionner une liste de course afin de pouvoir visualiser les éléments qui sont présents.
+
+---
+
+### (US 31) En tant qu'utilisateur j’aimerais voir mon username après être logger afin de me sentir plus confortable/ en confiance par rapport à l'application mobile.
 
 ---
