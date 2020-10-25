@@ -49,7 +49,7 @@
 38.  (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci. 
 39.  (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité. 
 40.  (US E11) En tant qu'utilisateur j'aimerais pouvoir valider cet ajout ou enlèvement d'article ou annuler l'opération pour cet article afin de pouvoir passer à l'article suivant. 
-
+41.  (US 30) En tant qu'utilisateur j’aimerais pouvoir sélectionner une liste de course afin de pouvoir visualiser les éléments qui sont présents.
 ## Users-Stories en détails
 
 ### (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
@@ -430,5 +430,9 @@ Le formulaire doit être constitué des éléments suivants :
 ---
 
 ### (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
+
+---
+
+### (US 30) En tant qu'utilisateur j’aimerais pouvoir sélectionner une liste de course afin de pouvoir visualiser les éléments qui sont présents.
 
 ---
