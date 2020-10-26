@@ -1,12 +1,28 @@
 ### US 5 : Connexion mobile (mail + mdp)
 
+---
+
+### Table des matières
+
+- [Description de la US](#description-de-la-us)
+- [Description detaille](#description-detaille)
+- [Comportement attendu](#comportement-attendu)
+- [Critere acceptation](#critere-acceptation)
+- [Capture ecran de la fonctionnalite](#capture-ecran-de-la-fonctionnalite)
+- [Demo de la fonctionnalite](#demo-de-la-fonctionnalite)
+- [Tests mis en place](#tests-mis-en-place)
+  * [Test 1](#test-1)
+  * [Test 2](#test-2)
+
+---
+
 ### Description de la US
 
 En tant qu'utilisateur j'aimerais pouvoir me connecter via une adresse mail et un mot de passe afin de lier mon application mobile à mon compte (web).
 
 ---
 
-### Description détaillé
+### Description detaille
 
 - La page Login doit être la première page que l'utilisateur doit voir.
 - Il faut un champ de texte pour que l'utilisateur puisse mettre son adresse mail ou bien son pseudo.
@@ -35,7 +51,7 @@ Si la combinaison de pseudo/mail et mot de passe n'est PAS correcte, l'utilisate
 
 ---
 
-### Critère d'acceptation
+### Critere acceptation
 
 Pour le premier champ (Email ou Username) :
 - Doit être soit un pseudo ou une adresse mail d'un utilisateur déjà existant dans la base de donnée.
@@ -45,13 +61,13 @@ Pour le second champ (Password) :
 
 ---
 
-### Capture d'écran de la fonctionnalité
+### Capture ecran de la fonctionnalite
 
 ![](img/5_mock.png)
 
 ---
 
-### Demo de la fonctionnalité
+### Demo de la fonctionnalite
 
 ![](img/morgan_demo1.gif)
 
@@ -59,7 +75,7 @@ Pour le second champ (Password) :
 
 ### Tests mis en place
 
-#### Test n°1
+#### Test 1
 
 **Vérifie si l'utilisateur a saisie une combinaison correcte de mail/pseudo et mot de passe.**
 
@@ -67,7 +83,7 @@ Pour le second champ (Password) :
 
 ![](./img/morgan_demo2.gif)
 
-#### Test n°2
+#### Test 2
 
 1. **Vérifie si l'utilisateur est bien connecté à internet.**
 
