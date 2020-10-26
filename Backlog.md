@@ -441,3 +441,14 @@ Le formulaire doit être constitué des éléments suivants :
 ### (US 31) En tant qu'utilisateur j’aimerais voir mon username après être logger afin de me sentir plus confortable/ en confiance par rapport à l'application mobile.
 
 ---
+
+### (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci.
+
+#### Todo LCD
+
+- implementer un affichage sur le LCD qui permettra d'afficher la quantité que l'utilisateur veut modifier
+
+---
+
+### (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité.
+
