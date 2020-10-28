@@ -241,10 +241,19 @@ d'erreur est affiché.
 
 **Vérifie tous les champs que comporte un utilisateur dans notre système.**
 
-![](./img/US_12_mock.png)
+            <h3 align="center">
+              <a>
+              <img src="./img/US_12_mock.png" width="600" height="400" alt="">
+              </a>
+            </h3>
 
 #### Test unitaire du service User
 
 **Vérifie si la fonction qui permet de créer un utilisateur.**
 
-![](./img/US_13_mock.png)
+            <h3 align="center">
+              <a>
+              <img src="./img/US_13_mock.png" width="490" height="300" alt="">
+              </a>
+            </h3>
+
