@@ -539,6 +539,12 @@ Le formulaire doit être constitué des éléments suivants :
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
 
+#### Validation de la US:
+
+- En tant qu'utilisateur je peux choisir la quantité de produit avec l'affichage sur le LCD
+
+- En tant qu'utilisateur je peux confirmer mon action
+
 ---
 
 #### (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité.
@@ -554,3 +560,9 @@ Le formulaire doit être constitué des éléments suivants :
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la temps moyen de péremption d'un produit. 
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+#### Validation de la US:
+
+- En tant qu'utilisateur je peux choisir le temps moyen de péremption d'un produit.
+
+- En tant qu'utilisateur je peux confirmer mon action.
