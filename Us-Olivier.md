@@ -96,7 +96,7 @@ Le formulaire doit être constitué des éléments suivants :
         *   courrier électronique est valide
             <h3 align="center">
               <a>
-              <img src="./img/US_5_mock.png" width="490" height="70" alt="">
+              <img src="./img/US_5_mock.png" width="490" height="90" alt="">
               </a>
             </h3>
 
@@ -138,7 +138,7 @@ Le formulaire doit être constitué des éléments suivants :
         *   la vérification est fausse
             <h3 align="center">
               <a>
-              <img src="./img/US_2_mock.png" width="490" height="90" alt="">
+              <img src="./img/US_2_mock.png" width="500" height="90" alt="">
               </a>
             </h3> 
              
