@@ -39,9 +39,13 @@ au service proposé.
 -   Quand le bouton est cliqué, un message apparait sur le site "confirmer votre mail" et 
     il doit rediriger vers la page de connexion. 
 
-##### Technical Task : formulaire d’inscription
+##### Technical Task : formulaire d’inscription  
 
-<img src="./img/US_1_mock.png" width="500" height="300" alt="">  
+<h3 style="text-align: center">
+    <a>
+    <img src="./img/US_1_mock.png" width="500" height="370" alt="">
+    </a>
+</h3>
 
 Le formulaire doit être constitué des éléments suivants :
 
