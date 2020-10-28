@@ -39,12 +39,6 @@
 
 10. (**US 12**) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
 
-11. (**US 14**) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
-
-12. (**US 15**) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
-
-13. (**US 16**) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
-
 14. (**US 17**) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
 15. (**US 18**) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
@@ -56,8 +50,6 @@
 18. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 
 19. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
-20. (**US 23**) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
 
 21. (**US 24**) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
 
@@ -86,6 +78,14 @@
 5. (**US M5**) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
 
 6. (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+7. (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+
+8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+
+9. (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
@@ -438,18 +438,6 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
-
----
-
-#### (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
-
----
-
-#### (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
-
----
-
 #### (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
 ---
@@ -471,10 +459,6 @@ Le formulaire doit être constitué des éléments suivants :
 ---
 
 #### (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
----
-
-#### (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
 
 ---
 
@@ -543,6 +527,26 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
+#### (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+---
+
+#### (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+
+---
+
+#### (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+
+---
+
+#### (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+---
+
+#### (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+
+---
+
 ### Electronique
 
 ---
@@ -561,6 +565,12 @@ Le formulaire doit être constitué des éléments suivants :
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
 
+#### Validation de la US:
+
+- En tant qu'utilisateur je peux choisir la quantité de produit avec l'affichage sur le LCD
+
+- En tant qu'utilisateur je peux confirmer mon action
+
 ---
 
 #### (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité.
@@ -576,3 +586,9 @@ Le formulaire doit être constitué des éléments suivants :
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la temps moyen de péremption d'un produit. 
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+#### Validation de la US:
+
+- En tant qu'utilisateur je peux choisir le temps moyen de péremption d'un produit.
+
+- En tant qu'utilisateur je peux confirmer mon action.
