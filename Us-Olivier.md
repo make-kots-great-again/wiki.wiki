@@ -89,7 +89,7 @@ Le formulaire doit être constitué des éléments suivants :
         *   courrier électronique n'est pas valide
             <h3 align="center">
               <a>
-              <img src="./img/US_4_mock.png" width="200" height="200" alt="">
+              <img src="./img/US_4_mock.png" width="250" height="300" alt="">
               </a>
             </h3>
                 
