@@ -102,9 +102,9 @@
   - Back-end :
     - [routes](https://github.com/make-kots-great-again/web/blob/master/server-side/routes/users.js)
     - [services: `listOneUser`, `putUser` et `patchUserPwd`](https://github.com/make-kots-great-again/web/blob/master/server-side/services/userService.js)
-    - [repository: `put`, `patchPwd`et ùfindById`](https://github.com/make-kots-great-again/web/blob/master/server-side/repository/userRepository.js)
+    - [repository: `put`, `patchPwd`et `findById`](https://github.com/make-kots-great-again/web/blob/master/server-side/repository/userRepository.js)
     - [controllers: `getOneUser`, `putOneUser` et `patchUserPwd`](https://github.com/make-kots-great-again/web/blob/master/server-side/controllers/userController.js)
-    - [tests: `list-one-user, `put-one-user`](https://github.com/make-kots-great-again/web/blob/master/server-side/tests/unit-tests/services/user-service.js)
+    - [tests: `list-one-user`, `put-one-user`](https://github.com/make-kots-great-again/web/blob/master/server-side/tests/unit-tests/services/user-service.js)
 
 - **Temps Clockify :**
   - [clocky](https://clockify.me/shared/5f99889db384876263e06d0b)
