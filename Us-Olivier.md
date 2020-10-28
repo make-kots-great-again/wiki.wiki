@@ -43,7 +43,7 @@ au service proposé.
 
 <h3 align="center">
     <a>
-    <img src="./img/US_1_mock.png" width="600" height="400" alt="">
+    <img src="./img/US_1_mock.png" width="670" height="400" alt="">
     </a>
 </h3>
 
