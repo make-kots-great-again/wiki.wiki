@@ -96,7 +96,7 @@ Le formulaire doit être constitué des éléments suivants :
         *   courrier électronique est valide
             <h3 align="center">
               <a>
-              <img src="./img/US_5_mock.png" width="490" height="90" alt="">
+              <img src="./img/US_5_mock.png" width="490" height="85" alt="">
               </a>
             </h3>
 
