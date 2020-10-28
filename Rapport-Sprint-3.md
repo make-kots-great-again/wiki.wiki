@@ -22,7 +22,7 @@ Platforme | Lien & Détails
 
 ### Bilan du Sprint
 
-TODO
+Ce sprint est la continuation du sprint précédent. Nous avons pu récupérer le module électronique et commencer à programmer dessus. Quelques mise à jour dans la base de données (ajout de produits,...). Nous avons ajouter des fonctionnalité au niveau de la gestion des groupes (modification, suppression,...). Pour ce qui est du mobile, on peut visualiser les différentes listes de course d'un utilisateur ainsi que les éléments présents dans celles-ci. On peut également s'authentifier via un code QR.
 
 ---
 
@@ -30,25 +30,31 @@ TODO
 
 **Web** :
 
-- **Front-end** :
-    - ddd
-
-- **Back-end** :
-    - ddd
+- Mise en place de liste personnelle.
+- Modification du nom d'un groupe.
+- Suppresion d'un groupe.
+- Création de groupe.
+- Création d'une liste de course par groupe.
+- Ajout d'un produit dans une liste de course.
+- Suppresion de produit d'une liste de course.
+- Quitter un groupe.
 
 **Mobile** :
-- ddd
+
+- Identification via code QR
+- Accès au listes de groupes
+- Accès au listes individuelle
+- Consultation des éléments de listes (groupes + individuelle)
 
 **Electronique** :
-- ddd
+
+- On a désormais le matériel pour la partie électronique.
+- Connectivité à internet via arduino (de manière automatique ou manuel).
+- Méthodes qui ont été réalisé faisant parti d'un tout (seront utilisé plus tard dans le projet).
 
 ---
 
 ### Récapitulatif des objectifs du Sprint
-
-TODO
-
----
 
 #### Users Stories prévues
 
@@ -78,8 +84,6 @@ TODO
 * **US E9** : Introduire la quantité du produit.
 * **US E10** : Introduire le temps de péremption moyen.
 
----
-
 #### Users Stories terminées
 
 Dans l'ensemble toutes les User-Stories ont été finies dans les temps.
@@ -105,7 +109,7 @@ Lien vers [clockify](https://clockify.me/shared/5f99a71a563e2f3495a3cc5e)
 
 **Web**
 
-* TODO
+* Nous avons pas mis en place d'autres tests pour l'instant, mais sera fait par la suite.
 
 **Mobile**
 
