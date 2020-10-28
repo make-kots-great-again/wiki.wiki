@@ -15,7 +15,7 @@
     > **GET /api/user/XXXX/** : récupération de toutes les informations
     personnelles du user ayant l'id XXXX tel que: photo, pseudo, nom, prénom, adresse
     mail.
-    :warning: en attendant les données du serveur, un `spinner`est affiché.
+    <br>:warning: En attendant les données du serveur, un `spinner`est affiché.
 - Afficher les données personnelles de l’utilisateur. Voir mock-up ci-dessous. (l’image ne représente pas la style finale!)
 - Ajouter un bouton “Modifier” en dessous de ces informations personnelles. Lors d'un clique sur celui-ci l'utilisateur doit, sans changer de page, passer en "mode édition". 
 
