@@ -8,14 +8,14 @@
 
 -   Implémenter une page d’accueil sur laquelle on tombera lorsqu’on se
     connectera au site ***(Voir Mockup 1)***.
--   Mettre comme titre à cette page d'acceuil **Kots app** ***(Voir Mockup 1)***.
+-   Mettre comme titre à cette page d'accueil **Kots app** ***(Voir Mockup 1)***.
 -   Implémenter sur la page d’accueil un bouton dans le coin en haut à
     droite. Le bouton doit porter l’inscription **INSCRIPTION** ***(Voir Mockup 1)***.
 -   Quand le bouton est cliqué, il doit renvoyer vers la page
     d’inscription.
 -   Implémenter une page d’inscription comportant un formulaire
     d’inscription ***(Voir Mockup 2 et Mockup 3)*** .
--   Envoyer les données de l'utilisateur vers la base de donnée lors de la validation du formulaire.
+-   Envoyer les données de l'utilisateur vers la base de données lors de la validation du formulaire.
 
 ## Todo Backend
 
@@ -75,7 +75,7 @@ Le formulaire doit être constitué des éléments suivants :
 
    -   Obligatoire.
    -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Une addresse email est requise* s'affiche en dessous ***Mockup 3***.
+   -   Si le champ n'est pas rempli, le message *Une adresse email est requise* s'affiche en dessous ***Mockup 3***.
    -   Il faut vérifier la validité de l’email : présence d’un “@” dans le mail et d’un “.” après le “@”.
 
 5. Un champ **Mot de passe**
@@ -94,24 +94,24 @@ Le formulaire doit être constitué des éléments suivants :
    -   Obligatoire.
    -   Si le champ n'est pas rempli, il est entouré de rouge.
    -   Si le champ n'est pas rempli, le message *Veuillez confirmer votre mot de passe* s'affiche en dessous ***Mockup 3***.
-   -   il faut vérifier si le contenu du champ est équivalent au contenu du champ **mot de passe**.
+   -   Il faut vérifier si le contenu du champ est équivalent au contenu du champ **mot de passe**.
    -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit être entouré de rouge.
    -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit afficher en-dessous *Les mots de passe ne correspondent pas* .
 
 7. Un bouton **S'INSCRIRE**
 
-   * Si tous les champs obligatoires sont valides, il envoye les données à la base de données à l'aide de la fonction API ***/server/api/signup***
+   * Si tous les champs obligatoires sont valides, il envoie les données à la base de données à l'aide de la fonction API ***/server/api/signup***
    * Si un ou plusieurs champs sont incorrects, il ne fait rien.
 
 ##### Pour tous les champs :
 
-Un champ obligatoire non-remplis doit afficher à sa droite symbole attention rouge ***Mockup 3***.
+Un champ obligatoire non-rempli doit afficher à sa droite un symbole attention rouge ***Mockup 3***.
 
-Un champ remplis doit afficher à sa droit un symbole de **V** vert ***Mockup 3***.
+Un champ rempli doit afficher à sa droite un symbole de **V** vert ***Mockup 3***.
 
 ##### Pour le formulaire :
 
-En vue de la User-story de vérification de l'addresse mail : mettre une ligne de texte *Un compte non-vérifié est supprimé après une semaine*. ***Vers la US ?***
+En vue de la User-story de vérification de l’adresse mail : mettre une ligne de texte *Un compte non-vérifié est supprimé après une semaine*. ***Vers la US ?***
 
 En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper-texte vide avec l'inscription : *Déjà un compte ? connectez-vous*. ***Vers la US 2***
 
@@ -157,8 +157,8 @@ En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper
 ## Critères d'acceptation
 
 	*	Les points des 3 ***TODOs*** doivent être implémentés.
-	*	Les ***Technical Tasks*** doivent être implémentées.
-	*	La documentation doit être faites.
+	*	Les ***Technical Tasks*** doivent être implémentés.
+	*	La documentation doit être faite.
 	*	Les tests unitaires (s'il en faut) doivent être implémentés.
 
 ## Liens utiles
