@@ -138,7 +138,7 @@ Le formulaire doit être constitué des éléments suivants :
         *   la vérification est fausse
             <h3 align="center">
               <a>
-              <img src="./img/US_2_mock.png" width="480" height="90" alt="">
+              <img src="./img/US_2_mock.png" width="480" height="100" alt="">
               </a>
             </h3> 
              
