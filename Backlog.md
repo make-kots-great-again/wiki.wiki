@@ -150,15 +150,15 @@
 
 ##### Mockup 1
 
-![home.png](/home/louis/Documents/wiki.wiki/img/home.png)
+![home.png](img/home.png)
 
 ##### Mockup 2
 
-![signup.png](/home/louis/Documents/wiki.wiki/img/signup.png)
+![signup.png](img/signup.png)
 
 ##### Mockup 3
 
-![signup_error.png](/home/louis/Documents/wiki.wiki/img/signup_error.png)
+![signup_error.png](img/signup_error.png)
 
 #### Technical Tasks
 
@@ -248,11 +248,11 @@ En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper
 
 - **Input de la requête** : JSON avec les attributs suivants : 
 
-  ​														![api_signup.png](/home/louis/Documents/wiki.wiki/img/api_signup.png)
+  ​														![api_signup.png](img/api_signup.png)
 
 -   **Output de la requête** : JSON avec les attributs suivants :
 
-    ![api_signup_output.png](/home/louis/Documents/wiki.wiki/img/api_signup_output.png)
+    ![api_signup_output.png](img/api_signup_output.png)
 
     l'attribut **success** permet de savoir si la requête aboutie ou non.
 
