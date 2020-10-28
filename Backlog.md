@@ -5,9 +5,9 @@
 ## Table des matières
 
 - User-Stories
-  * [US-Web](#web)
-  * [US-Mobile](#mobile)
-  * [US-Electronique](#electronique)
+  * [US-Web](#us-web)
+  * [US-Mobile](#us-mobile)
+  * [US-Electronique](#us-electronique)
 - Users-Stories détaillées
   * [Web](#web)
   * [Mobile](#mobile)
