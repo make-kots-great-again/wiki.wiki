@@ -89,14 +89,14 @@ Le formulaire doit être constitué des éléments suivants :
         *   courrier électronique n'est pas valide
             <h3 align="center">
               <a>
-              <img src="./img/US_4_mock.png" width="500" height="90" alt="">
+              <img src="./img/US_4_mock.png" width="490" height="90" alt="">
               </a>
             </h3>
                 
         *   courrier électronique est valide
             <h3 align="center">
               <a>
-              <img src="./img/US_5_mock.png" width="500" height="70" alt="">
+              <img src="./img/US_5_mock.png" width="490" height="70" alt="">
               </a>
             </h3>
 
@@ -129,10 +129,18 @@ Le formulaire doit être constitué des éléments suivants :
         (la vérification est juste).
         
         *   la vérification est juste
-            ![ts3_1 mock](img/US_3_mock.png) 
+            <h3 align="center">
+              <a>
+              <img src="./img/US_3_mock.png" width="490" height="90" alt="">
+              </a>
+            </h3> 
         
         *   la vérification est fausse
-            ![ts3_1 mock](img/US_2_mock.png) 
+            <h3 align="center">
+              <a>
+              <img src="./img/US_2_mock.png" width="490" height="90" alt="">
+              </a>
+            </h3> 
              
     -   Ce champ est obligatoire.
 
