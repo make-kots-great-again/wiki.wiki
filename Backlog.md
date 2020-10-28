@@ -39,12 +39,6 @@
 
 10. (**US 12**) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
 
-11. (**US 14**) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
-
-12. (**US 15**) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
-
-13. (**US 16**) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
-
 14. (**US 17**) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
 15. (**US 18**) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
@@ -56,8 +50,6 @@
 18. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 
 19. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
-20. (**US 23**) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
 
 21. (**US 24**) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
 
@@ -86,6 +78,14 @@
 5. (**US M5**) En tant qu’utilisateur j’aimerais pouvoir consulter la liste de course d’un groupe afin de pouvoir visualiser ce qu’il faut acheter.
 
 6. (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+7. (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+
+8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+
+9. (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
@@ -119,139 +119,161 @@
 
 ### Web
 
-#### (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
+### (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
 
-##### Todo front end
+#### Prérequis
+
+* **Aucuns**
+
+#### Todo front end
 
 -   Implémenter une page d’accueil sur laquelle on tombera lorsqu’on se
-    connectera au site.
-
+    connectera au site ***(Voir Mockup 1)***.
+-   Mettre comme titre à cette page d'acceuil **Kots app** ***(Voir Mockup 1)***.
 -   Implémenter sur la page d’accueil un bouton dans le coin en haut à
-    droite. Le bouton doit porter l’inscription “s’inscrire”.
-
--   Implémenter une page d’inscription comportant un formulaire
-    d’inscription.
-
+    droite. Le bouton doit porter l’inscription **INSCRIPTION** ***(Voir Mockup 1)***.
 -   Quand le bouton est cliqué, il doit renvoyer vers la page
     d’inscription.
+-   Implémenter une page d’inscription comportant un formulaire
+    d’inscription ***(Voir Mockup 2 et Mockup 3)*** .
+-   Envoyer les données de l'utilisateur vers la base de donnée lors de la validation du formulaire.
+
+#### Todo Backend
+
+* Implémenter la requête API : ***/server/api/signup***
+
+#### Todo Database
+
+ *	Implémenter une table Users
+
+#### Mockups
+
+##### Mockup 1
+
+![home.png](/home/louis/Documents/wiki.wiki/img/home.png)
+
+##### Mockup 2
+
+![signup.png](/home/louis/Documents/wiki.wiki/img/signup.png)
+
+##### Mockup 3
+
+![signup_error.png](/home/louis/Documents/wiki.wiki/img/signup_error.png)
+
+#### Technical Tasks
 
 ##### Technical Task : formulaire d’inscription
 
 Le formulaire doit être constitué des éléments suivants :
 
-1.  Un **label** suivit d’un **champ textuel** sur une ligne:
+1. Un champ **Nom**
 
-    -   Le label contient l’inscription : *Username*.
+   * Limité à 40 caractères maximum.
 
-    -   Le champ textuel est limité à 40 caractères max.
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Un nom est requis* s'affiche en dessous.
 
-    -   Sous le champ doit se trouver l’inscription : “l’identifiant
-        permettant de vous connecter au site”.
+2. Un champ **Prénom**
 
-    -   Ce champ est obligatoire.
+   * Limité à 40 caractères maximum.
 
-2.  Un **label** suivit d’un **champ textuel** sur une ligne:
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Un prénom est requis* s'affiche en dessous voir ***Mockup 3***.
 
-    -   Le label contient l’inscription : *Nom*.
+3. Un champ **Pseudonyme**
 
-    -   Le champ textuel est limité à 40 caractères max.
+   * Limité à 40 caractères maximum.
 
-    -   Sous le champ doit se trouver l’inscription : “Votre nom de
-        famille”.
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Un pseudonyme est requis* s'affiche en dessous ***Mockup 3***.
 
-    -   Ce champ est obligatoire.
+4. Un champ **Adresse Mail**
 
-3.  Un **label** suivit d’un **champ textuel** sur une ligne:
+   * Limité à 100 caractères maximum.
 
-    -   Le label contient l’inscription : *Prénom*.
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Une addresse email est requise* s'affiche en dessous ***Mockup 3***.
+   -   Il faut vérifier la validité de l’email : présence d’un “@” dans le mail et d’un “.” après le “@”.
 
-    -   Le champ textuel est limité à 40 caractères max.
+5. Un champ **Mot de passe**
 
-    -   Sous le champ doit se trouver l’inscription : “Votre Prénom”.
+   * Limité à 30 caractères maximum.
 
-    -   Ce champ est obligatoire.
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Un mot de passe est requis* s'affiche en dessous ***Mockup 3***.
+   -   il faut vérifier si le mot de passe est valide : il doit contenir au moins une **majuscule**, un **chiffre** et il doit faire plus que **8 caractères de long**.
 
-4.  Un **label** suivit d’un **champ textuel** sur une ligne:
+6. Un champ **Confirmez votre mot de passe**
 
-    -   Le label contient l’inscription : *Email*.
+   * Limité à 30 caractères maximum.
 
-    -   Le champ textuel est limité à 100 caractères max.
+   -   Obligatoire.
+   -   Si le champ n'est pas rempli, il est entouré de rouge.
+   -   Si le champ n'est pas rempli, le message *Veuillez confirmer votre mot de passe* s'affiche en dessous ***Mockup 3***.
+   -   il faut vérifier si le contenu du champ est équivalent au contenu du champ **mot de passe**.
+   -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit être entouré de rouge.
+   -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit afficher en-dessous *Les mots de passe ne correspondent pas* .
 
-    -   Sous le champ doit se trouver l’inscription : “Un email valide”.
+7. Un bouton **S'INSCRIRE**
 
-    -   Vérifier la validité de l’email : présence d’un “@” dans le mail
-        et d’un “.” après le “@”.
+   * Si tous les champs obligatoires sont valides, il envoye les données à la base de données à l'aide de la fonction API ***/server/api/signup***
+   * Si un ou plusieurs champs sont incorrects, il ne fait rien.
 
-    -   Ce champ est obligatoire.
+##### Pour tous les champs :
 
-5.  Un **label** suivit d’un **champ textuel** sur une ligne:
+Un champ obligatoire non-remplis doit afficher à sa droite symbole attention rouge ***Mockup 3***.
 
-    -   Le label contient l’inscription : *Mot de passe*.
+Un champ remplis doit afficher à sa droit un symbole de **V** vert ***Mockup 3***.
 
-    -   Le champ textuel est limité à 30 caractères max.
+##### Pour le formulaire :
 
-    -   Sous le champ doit se trouver une zone de texte indiquant l’état
-        de validité du mot de passe. Indique aussi ce qu’il manque pour
-        que le mot de passe soit valide
+En vue de la User-story de vérification de l'addresse mail : mettre une ligne de texte *Un compte non-vérifié est supprimé après une semaine*.
 
-    -   Vérifier si le mot de passe est valide : il doit contenir au
-        moins une **majuscule**, un **chiffre** et il doit faire plus
-        que **8 caractères de long**.
+En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper-texte vide avec l'inscription : *Déjà un compte ? connectez-vous*.
 
-    -   Ce champ est obligatoire.
+##### Technical Task : le bouton Inscription
 
-6.  Un **label** suivit d’un **champ textuel** sur une ligne:
+* Quand le bouton est cliqué, il doit rediriger vers l'url suivante : **/register**.
+* Il doit faire partie de la navbar du site ***Mockup 1, Mockup 2, Mockup 3***
+* Il doit disparaître de la navbar une fois l'utilisateur connecté.
 
-    -   Le label contient l’inscription : *Vérification Mot de passe*.
+##### Technical Task : Requête API /server/api/signup
 
-    -   Le champ textuel est limité à 30 caractères max.
+- **type de la requête** : POST
 
-    -   Juste après le `champ textuel` doit se trouver soit une image
-        d’une croix rouge (la vérification est fausse) ou d’un V vert
-        (la vérification est juste).
+- **Input de la requête** : JSON avec les attributs suivants : 
 
-    -   Ce champ est obligatoire.
+  ​														![api_signup.png](/home/louis/Documents/wiki.wiki/img/api_signup.png)
 
-7.  Un **bouton** portant l’inscription “valider” qui quand il est
-    cliqué:
+-   **Output de la requête** : JSON avec les attributs suivants :
 
-    -   Si tous les champs obligatoires sont remplis, que le mot de
-        passe est valide et que l’email est correct, il enregistre le
-        nouvel utilisateur dans la base de données. Ensuite, il renvoie
-        sur la page d’accueil.
+    ![api_signup_output.png](/home/louis/Documents/wiki.wiki/img/api_signup_output.png)
 
-    -   Si un ou plusieurs champs sont incorrectes : entoure de rouge
-        les champs incorrectes et affiche le message “champs
-        incorrects”.
+    l'attribut **success** permet de savoir si la requête aboutie ou non.
 
-    -   L’enregistrement d’un utilisateur se fera grâce à l’adresse API
-        **/server/api/signup**.
+    l'attribut **message** permet d'avoir une explication textuelle de l'état de l'attribut **success**.
 
-##### Technical Task : Backend API
+    L'attribut **user** contient les données de l'utilisateur telles qu'elles ont été stockées dans la base de données. Si une erreur survient durant l'enregistrement de l'utilisateur, l'attribut **user** ne sera pas dans le JSON.
 
--   **requête /server/api/signup** : méthode POST. Reçois dans le body
-    un jsons avec les paramètres suivant : username, nom, prenom, email,
-    password. Sauvegarde les paramètres dans la base de données. Revois
-    un code 201 indiquant que la requête c’est bien passée.
+    **Attention : ** ne pas faire attention à l'attribut ***personnalGroup*** c'est un ajout dû à une autre User-Story
 
-##### Technical Task : Database
+##### Technical Task : ajout de la table Users
 
--   ajout de la table Users. Cette table doit comporter les colonnes
-    suivantes :
-
-    1.  `ID` : UUIDv4, autoincrement, primary key
-
-    2.  `USERNAME` : varchar(40)
-
-    3.  `NAME` : varchar(40)
-
-    4.  `FIRSTNAME` : varchar(40)
-
-    5.  `PASSWORD` : hash512 avec sel
-
-    6.  `SALT` : le salage utilisé pour le password
-
-    7.  `EMAIL` : varchar(100) unique
+-   Cette table doit comporter les colonnes suivantes :
+    1.  ID : UUIDv4, autoincrement, primary key.
+    2.  USERNAME : varchar(40).
+    3.  NAME : varchar(40).
+    4.  FIRSTNAME : varchar(40).
+    5.  PASSWORD : hash512 avec sel.
+    6.  SALT : le salage utilisé pour le password.
+    7.  EMAIL : varchar(100) unique.
+    8.  UPDATED_AT : champ obligatoire lors de la création d'une table avec PostgreSQL.
+    9.  CREATED_AT : champ obligatoire lors de la création d'une table avec PostgreSQL.
 
 ----
 
@@ -280,7 +302,7 @@ Le formulaire doit être constitué des éléments suivants :
 
 ##### Technical Task : Backend API
 - Envoyez les informations propre à l'utilisateur vers la base de données via la requête API suivante:
-    
+  
     > **POST /api/login** : envoi des identifiants de l'utilisateur (E-mail et Mot de passe)
 
 ##### Technical Task : autre
@@ -416,18 +438,6 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (US 14) En tant qu’utilisateur j’aimerais pouvoir entrer dans un mode “achat” afin d’avoir accès à une liste composée de mes courses personnelles et celle de mon groupe actif
-
----
-
-#### (US 15) En tant qu’utilisateur (en mode achat) j’aimerais pouvoir distinguer mes courses de celles du groupe afin de savoir pour j’achète un éléments de dite liste.
-
----
-
-#### (US 16) En tant qu’utilisateur j’aimerais pouvoir cocher dans une liste de courses les éléments que je suis en train d’acheter afin de visualiser ce qu’il me reste à acheter durant ces courses.
-
----
-
 #### (US 17) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
 
 ---
@@ -449,10 +459,6 @@ Le formulaire doit être constitué des éléments suivants :
 ---
 
 #### (US 22) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
----
-
-#### (US 23) En tant qu’utilisateur je dois pouvoir scanner un produit non-existant dans l’application afin de pouvoir l’ajouter manuellement à l’application en y ajoutant les informations de ce produit.
 
 ---
 
@@ -518,6 +524,26 @@ Le formulaire doit être constitué des éléments suivants :
 ---
 
 #### (US M6) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+---
+
+#### (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+
+---
+
+#### (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+
+---
+
+#### (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+
+---
+
+#### (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+---
+
+#### (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
