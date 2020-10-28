@@ -34,3 +34,32 @@ Le formulaire doit être constitué des éléments suivants :
 - En tant qu'utilisateur je peux me connecter à mon compte.
 - En tant qu'utilisateur je suis rediriger vers la page d'accueil après ma connection.
 - En tant qu'utilisateur je peux aller sur mon profil (voir US3). 
+#### (US E9) En tant qu'utilisateur j'aimerais pouvoir introduire facilement la quantité que j'aimerais ajouter ou enlever à la réserve afin de mettre à jour celle-ci.
+
+##### Todo LCD
+- Implementer un affichage sur le LCD qui permettra d'afficher la quantité que l'utilisateur veut modifier.
+- Implementer un affichage sur le LCD qui permettra d'afficher un système de confirmation.
+
+##### Technical Task 
+- Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la quantité de produit. 
+- Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+#### Validation de la US:
+- En tant qu'utilisateur je peux choisir la quantité de produit avec l'affichage sur le LCD
+- En tant qu'utilisateur je peux confirmer mon action
+
+---
+
+#### (US E10) En tant qu'utilisateur j'aimerais pouvoir modifier le temps de péremption standard du produit (en jour) afin de pouvoir faire correspondre ce temps avec la réalité.
+
+##### Todo LCD
+- Implementer un affichage sur le LCD qui permettra d'afficher le nombre de jour que l'utilisateur veut modifier.
+- Implementer un affichage sur le LCD qui permettra d'afficher un système de confirmation.
+
+##### Technical Task 
+- Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la temps moyen de péremption d'un produit. 
+- Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+#### Validation de la US:
+- En tant qu'utilisateur je peux choisir le temps moyen de péremption d'un produit.
+- En tant qu'utilisateur je peux confirmer mon action.
