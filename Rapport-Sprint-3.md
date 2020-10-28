@@ -15,7 +15,7 @@
 Platforme | Lien & Détails
 ---------|----------|
  **Web** | https://kotsapp.herokuapp.com/ (Héberger sur Héroku)
- **Mobile** | Disponible bientôt !
+ **Mobile** | Bientôt disponible !
  **Electronique** | Disponible à la fin du projet (release matériel)
 
 ---
