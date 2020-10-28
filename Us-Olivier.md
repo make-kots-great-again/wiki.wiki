@@ -7,9 +7,7 @@
 - [Description de la US](#description-de-la-us)
 - [Description detaille](#description-detaille)
 - [Comportement attendu](#comportement-attendu)
-- [Validation de la US](#validation-de-la-US)
-- [Capture ecran de la fonctionnalite](#capture-ecran-de-la-fonctionnalite)
-- [Demo de la fonctionnalite](#demo-de-la-fonctionnalite)
+- [Validation de la US](#Validation-de-la-US)
 - [Tests mis en place](#tests-mis-en-place)
 
 ---
@@ -43,7 +41,7 @@ au service proposé.
 
 ##### Technical Task : formulaire d’inscription
 
-![ts3_1 mock](img/US_1_mock.png)   
+<img src="./img/US_1_mock.png" width="500" height="300" alt="">  
 
 Le formulaire doit être constitué des éléments suivants :
 
@@ -210,7 +208,7 @@ d'erreur est affiché.
 
 ---
 
-#### validation de la US:
+### Validation de la US
 
 - En tant que visiteur du site, j’aimerais pouvoir créer un compte afin de pouvoir accéder 
  au service proposé.e peux créer un compte".
