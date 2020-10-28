@@ -89,12 +89,16 @@ Le formulaire doit être constitué des éléments suivants :
         *   courrier électronique n'est pas valide
             <h3 align="center">
               <a>
-              <img src="./img/US_4_mock.png" width="250" height="300" alt="">
+              <img src="./img/US_4_mock.png" width="350" height="400" alt="">
               </a>
             </h3>
                 
         *   courrier électronique est valide
-            ![ts3_1 mock](img/US_5_mock.png) 
+            <h3 align="center">
+              <a>
+              <img src="./img/US_5_mock.png" width="350" height="400" alt="">
+              </a>
+            </h3>
 
     -   Ce champ est obligatoire.
 
