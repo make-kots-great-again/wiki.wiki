@@ -41,7 +41,7 @@ au service proposé.
 
 ##### Technical Task : formulaire d’inscription  
 
-<h3 style="text-align: center">
+<h3 align="center">
     <a>
     <img src="./img/US_1_mock.png" width="500" height="370" alt="">
     </a>
