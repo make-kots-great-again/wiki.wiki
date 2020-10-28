@@ -243,7 +243,7 @@ d'erreur est affiché.
 
 <h3 align="center">
   <a>
-    <img src="./img/US_12_mock.png" width="600" height="600" alt="">
+    <img src="./img/US_12_mock.png" width="600" height="580" alt="">
   </a>
 </h3>
 
