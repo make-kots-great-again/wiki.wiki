@@ -545,6 +545,8 @@ Le formulaire doit être constitué des éléments suivants :
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
 
+![](./img/setQuantity.gif)
+
 #### Validation de la US:
 
 - En tant qu'utilisateur je peux choisir la quantité de produit avec l'affichage sur le LCD
@@ -566,6 +568,8 @@ Le formulaire doit être constitué des éléments suivants :
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la temps moyen de péremption d'un produit. 
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+![](./img/Peremption.gif)
 
 #### Validation de la US:
 
