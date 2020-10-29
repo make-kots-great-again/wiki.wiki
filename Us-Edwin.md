@@ -58,7 +58,7 @@ En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un cod
 ### Demo de la fonctionnalite
 
 1. Démos de demande de permission
-   
+
 ![](img/edwin_qr_code_perm_granted.gif)
 
 ![](img/edwin_qr_code_perm_not_granted.gif)
@@ -67,7 +67,7 @@ En tant qu’utilisateur j’aimerais pouvoir me connecter par le biais d'un cod
 
 ![](img/edwin_qr_code_valide.gif)
 
-2. Démo avec un code QR invalide
+3. Démo avec un code QR invalide
 
 ![](img/edwin_qr_code_invalide.gif)
 
