@@ -20,48 +20,28 @@
 ### US-Web
 
 1. (**US 1**) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé.
-
 2. (**US 2**) En tant qu’utilisateur j’aimerais pouvoir me connecter afin d’avoir accès à mon compte.
-
 3. (**US 3**) En tant qu’utilisateur j’aimerais avoir accès à mes données personnelles afin de pouvoir les visualiser et modifier au besoin.
-
 4. (**US 4**) En tant qu’utilisateur j’aimerais pouvoir consulter le code QR associé à mon compte afin de me logger rapidement sur l’app mobile.
-
 5. (**US 6**) En tant que visiteur j’aimerais avoir une page d’accueil afin d’avoir plus d’informations sur le service proposé.
-
 6. (**US 7**) En tant qu’utilisateur j’aimerais pouvoir naviguer entre les différentes fonctionnalités du site afin de pouvoir les consulter/utiliser.
-
 7. (**US 8**) En tant qu’utilisateur j’aimerais pouvoir avoir un aperçu de tous les groupes auxquelles j’appartient afin de les consulter.
-
-8. (**US 10**) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
-
-9. (**US 11**) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
-
-10. (**US 12**) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
-
-14. (**US 17**) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
-
-15. (**US 18**) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
-
-16. (**US 19**) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
-
-17. (**US 20**) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
-
-18. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
-
-19. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-
-21. (**US 24**) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
-
-22. (**US 25**) En tant qu'utilisateur, j'aimerais pouvoir valider ce que je veux ajouter ou supprimer de ma réserve via l'interface web, afin de valider les ajouts et retrait via le module électronique.
-
-23. (**US 26**) En tant qu'utilisateur, j'aimerais pouvoir modifier les éléments en attente d'ajout ou de retrait de ma réserve via l'interface web, afin de corriger les éventuelles erreurs faites lors de la création de ces éléments.
-
-24. (**US 27**) En tant qu'utilisateur, j'aimerais que mes éléments en attente d'ajout ou de retrait de ma réserve soit automatiquement ajouté à celle-ci après 24h00, afin de ne pas devoir valider manuellement tous les ajouts et retraits.
-
-25. (**US 28**) En tant qu'utilisateur, j'aimerais pouvoir modifier le délai d'ajout et de retrait automatique à ma réserve afin que ce délais d'ajout colle au mieu à mes besoins.
-
-26. (**US 29**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
+8. (**US 9**) En tant qu'utilisateur j'aimerais avoir accès à une liste de courses personnelle afin de pouvoir être le seul à voir les éléments contenus dans celle-ci.
+9. (**US 10**) En tant qu’utilisateur j’aimerais pouvoir ajouter des éléments dans une liste de course afin de la remplir.
+10. (**US 11**) En tant qu’utilisateur j’aimerais pouvoir créer un groupe/une association afin de pouvoir réunir d’autres utilisateurs.
+11. (**US 12**) En tant qu’admin de groupe j’aimerais pouvoir ajouter des utilisateurs au groupe afin de peupler celui-ci.
+12. (**US 17**) En tant qu’utilisateur admin, j’aimerais pouvoir modifier le nom d’un groupe, afin qu’il puisse correspondre à mes envies du moment
+13. (**US 18**) En tant qu’utilisateur j’aimerais pouvoir quitter un groupe afin de ne plus faire partie de celui-ci.
+14. (**US 19**) En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
+15. (**US 20**) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
+16. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
+17. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
+18. (**US 24**) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
+19. (**US 25**) En tant qu'utilisateur, j'aimerais pouvoir valider ce que je veux ajouter ou supprimer de ma réserve via l'interface web, afin de valider les ajouts et retrait via le module électronique.
+20. (**US 26**) En tant qu'utilisateur, j'aimerais pouvoir modifier les éléments en attente d'ajout ou de retrait de ma réserve via l'interface web, afin de corriger les éventuelles erreurs faites lors de la création de ces éléments.
+21. (**US 27**) En tant qu'utilisateur, j'aimerais que mes éléments en attente d'ajout ou de retrait de ma réserve soit automatiquement ajouté à celle-ci après 24h00, afin de ne pas devoir valider manuellement tous les ajouts et retraits.
+22. (**US 28**) En tant qu'utilisateur, j'aimerais pouvoir modifier le délai d'ajout et de retrait automatique à ma réserve afin que ce délais d'ajout colle au mieu à mes besoins.
+23. (**US 29**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
 
 ---
 
@@ -79,13 +59,15 @@
 
 6. (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
 
-7. (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+7. (**US M7**) En tant qu’utilisateur j’aimerais pouvoir voir qui à ajouter un produit dans une liste dont j'ai accès afin de pouvoir savoir à qui je dois de demander un rembousement.
 
-8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
 
-9. (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+9. (**US M9**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
 
-10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+11. (**US M11**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
@@ -527,23 +509,23 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+#### (US M7) En tant qu’utilisateur j’aimerais pouvoir voir qui à ajouter un produit dans une liste dont j'ai accès afin de pouvoir savoir à qui je dois de demander un rembousement.
 
 ---
 
-#### (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+#### (US M8) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
 
 ---
 
-#### (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+#### (US M9) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
 
 ---
 
-#### (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+#### (US M10) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
 
 ---
 
-#### (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+#### (US M11) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
@@ -564,6 +546,8 @@ Le formulaire doit être constitué des éléments suivants :
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la quantité de produit. 
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+![](./img/setQuantity.gif)
 
 #### Validation de la US:
 
@@ -586,6 +570,8 @@ Le formulaire doit être constitué des éléments suivants :
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que modifier la temps moyen de péremption d'un produit. 
 
 - Implementer une méthode qui permettra à l'utilisateur d'utilisé l'encodeur rotatif pour faire des actions tels que choisir un choix dans la confirmation.
+
+![](./img/Peremption.gif)
 
 #### Validation de la US:
 

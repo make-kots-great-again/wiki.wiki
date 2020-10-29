@@ -1,158 +1,160 @@
-# (US 1) En tant que visiteur j’aimerais pouvoir créer un compte afin de pouvoir accéder au service proposé
+# (US 9) En tant qu'utilisateur j'aimerais avoir accès à une liste de courses personnelle afin de pouvoir être le seul à voir les éléments contenus dans celle-ci.
 
-## Prérequis
+### Prérequis
 
-* **Aucuns**
+* **US1, US 2, US 7, US 8**
 
 ## Todo front end
 
--   Implémenter une page d’accueil sur laquelle on tombera lorsqu’on se
-    connectera au site ***(Voir Mockup 1)***.
--   Mettre comme titre à cette page d'accueil **Kots app** ***(Voir Mockup 1)***.
--   Implémenter sur la page d’accueil un bouton dans le coin en haut à
-    droite. Le bouton doit porter l’inscription **INSCRIPTION** ***(Voir Mockup 1)***.
--   Quand le bouton est cliqué, il doit renvoyer vers la page
-    d’inscription.
--   Implémenter une page d’inscription comportant un formulaire
-    d’inscription ***(Voir Mockup 2 et Mockup 3)*** .
--   Envoyer les données de l'utilisateur vers la base de données lors de la validation du formulaire.
+-   Ajouter un groupe "personal" dans la page listant les groupes d'un utilisateur ***(US 8)*** ***(Mockup 1)***.
+-   Rendre le nom du groupe dans la liste cliquable ***(TS9.1)***.
+-   Quand le nom du groupe dans la liste est cliqué, rediriger l'utilisateur vers l'adresse **/group/:id_group/:role/:name_group** ***(TS9.1)***.
+-   Implémenter la page permettant de visualiser sa liste personnelle de course ***(TS9.2)***.
+-   Implémenter sur la page du groupe personnel une liste permettant de visualiser les éléments contenu dans celle-ci ***(TS9.3)***.
 
 ## Todo Backend
 
-* Implémenter la requête API : ***/server/api/signup***
+* Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'inscrit sur le site ***(TS9.4)***.
+
+* Implémenter la requête API : ***/server/api/shoppingList/:group_id*** ***(TS9.5)***.
+* Implémenter la requête API : ***/server/api/group/:group_id*** ***(TS9.5)***.
 
 ## Todo Database
 
-	*	Implémenter une table Users
-
-## Mockups
-
-### Mockup 1
-
-![home.png](img/home.png)
-
-### Mockup 2
-
-![signup.png](img/signup.png)
-
-### Mockup 3
-
-![signup_error.png](img/signup_error.png)
+* Modifier la table **GroupsUsers** et rajouter ***personal*** comme valeur possible pour la colonne *access_type*.
+* Implémenter la table **ElementsListeCourse** pour contenir les éléments de la liste de course de l'utilisateur ***(TS9.6)***.
+* Implémenter la table **Produits** pour contenir les détails *statiques* des éléments de la liste de course de l'utilisateur ***(TS9.7)***.
 
 ## Technical Tasks
 
-### Technical Task : formulaire d’inscription
+### TS 9.1 : Nom du groupe cliquable + redirection vers page /group
 
-Le formulaire doit être constitué des éléments suivants :
+* Rajouter un fond vert quand les *td* de la colonne name sont survolées ***(Mockup 2)***.
+* Insérer des balises *<a>* dans les td de la colonne name.
+* Implémenter la propriété RouterLink dans chacune de ces balises *<a>*.
+* La redirection du RouterLink doit avoir la forme suivante : ***[routerLink]="['/group', <param_1>, <param_2>, <param_3>"*** où :
+  * **<param_1>** : l'id du groupe.
+  * **<param_2>** : le rôle de l'utilisateur dans le groupe.
+  * **<param_3> **: le nom du groupe
+* Rajouter une animation grossissante quand on survole les balises *<a>* ***(Mockup 2)***.
+* Souligner le texte (le nom du groupe) contenu dans les balises quand on les survoles*<a>* ***(Mockup 2)***. 
 
-1. Un champ **Nom**
+### TS 9.2 : Implémenter la page contenant les détails d'un groupe
 
-   * Limité à 40 caractères maximum.
+* Insérer le nom du groupe en grand et centré au-dessus de la page ***(Mockup 3)***.
+* Insérer un titre **description du groupe** ***(Mockup 3)***.
+* Insérer sous le titre **description du groupe** la description du groupe ***(Mockup 3)***.
+* Afficher la liste des courses d'un utilisateur ***(TS 9.3)***.
+* Récupérer la description du groupe à l'aide de la requête API ***/server/api/group/:group_id***.
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Un nom est requis* s'affiche en dessous.
+### TS 9.3 : Implémenter la liste de course
 
-2. Un champ **Prénom**
+* Implémenter un tableau avec 5 colonnes ***(Mockup 3)***.
+  * colonne 1 : les images représentant l'élément, sans titre dans la *<td>* de la *<th>*.
+  * colonne 2 : le nom des produits, avec le titre **Produit** dans la *<td>* de la *<th>*.
+  * colonne 3 : le pseudonyme de l'utilisateur ayant introduit le produit dans la liste, avec le titre **Username** dans la *<td>* de la *<th>*.
+  * colonne 4 : la quantité d'élément à acheter, avec le titre **Quantité** dans la *<td>* de la *<th>*.
+  * colonne 5 : les actions pouvant être effectuées sur l'élément, avec le titre **Actions** dans la *<td>* de la *<th>*.
+* Récupérer les éléments consitutif de la liste de courses grâce à la requête API ***/server/api/shoppingList/:group_id***
+* Afficher ces éléments dans la liste ***(Mockup 3)***.
+* Si la liste est vide, remplacer le tableau par la phrase : **Ce groupe n'a aucun élément dans sa liste de courses pour le moment !** ***(Mockup 4)***.
 
-   * Limité à 40 caractères maximum.
+### TS 9.4 : Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'inscrit au site
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Un prénom est requis* s'affiche en dessous voir ***Mockup 3***.
+* Modifier la requête api /server/api/signup.
+* Si l'utilisateur est bien enregistré dans la base de données, créer un nouveau groupe et y ajouter le nouvel utilisateur
+  * Générer automatiquement le nom du groupe en concaténant : **"Liste personnelle ** + **<pseudonyme_utilisateur>"**
+  * Générer automatiquement la description du groupe en lui attribuant la phrase suivant : **"Votre groupe personnel. Vous êtes le seul à pouvoir y accéder et en voir le contenu."**
+  * Attribuer à l'utilisateur son groupe personnel.
 
-3. Un champ **Pseudonyme**
+### TS 9.5 : Implémentation des requêtes API
 
-   * Limité à 40 caractères maximum.
+#### requête API : /server/api/shoppingList/:group_id
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Un pseudonyme est requis* s'affiche en dessous ***Mockup 3***.
+* **Type** : GET
+* **Input** : Aucuns, c'est le paramètre **:group_id** dans l'url qui permet de connaître le groupe pour lequel on veut la liste de course.
+* **Output** : JSON avec les attributs suivants :
 
-4. Un champ **Adresse Mail**
+![list_output.png](img/list_output.png)
 
-   * Limité à 100 caractères maximum.
+***success*** : état de la requête API.
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Une adresse email est requise* s'affiche en dessous ***Mockup 3***.
-   -   Il faut vérifier la validité de l’email : présence d’un “@” dans le mail et d’un “.” après le “@”.
+***shoppingList*** : contient tous les éléments de la liste et leur détails :
 
-5. Un champ **Mot de passe**
+* *product_name* : le nom du produit.
+* *quantity* : la quantité de produit à acheter.
+* *code* : le code barre du produit.
+* *username* : le pseudonyme de l'utilisateur qui a introduit la demande d'achat pour ce produit.
+* *id* : l'id du produit dans la table **ElementsListeCourse**.
 
-   * Limité à 30 caractères maximum.
+#### la requête API : /server/api/group/:group_id
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Un mot de passe est requis* s'affiche en dessous ***Mockup 3***.
-   -   il faut vérifier si le mot de passe est valide : il doit contenir au moins une **majuscule**, un **chiffre** et il doit faire plus que **8 caractères de long**.
+* **type** : GET
 
-6. Un champ **Confirmez votre mot de passe**
+* **Input** : Aucuns, c'est le paramètre **:group_id** dans l'url qui permet de connaître le groupe dont on veut les détails.
 
-   * Limité à 30 caractères maximum.
+* **output** : JSON avec les attributs suivants :
 
-   -   Obligatoire.
-   -   Si le champ n'est pas rempli, il est entouré de rouge.
-   -   Si le champ n'est pas rempli, le message *Veuillez confirmer votre mot de passe* s'affiche en dessous ***Mockup 3***.
-   -   Il faut vérifier si le contenu du champ est équivalent au contenu du champ **mot de passe**.
-   -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit être entouré de rouge.
-   -   Si le contenu du champ n'est pas équivalent au champ mot de passe, il doit afficher en-dessous *Les mots de passe ne correspondent pas* .
+  ![personnal_group_output.png](img/personnal_group_output.png)
 
-7. Un bouton **S'INSCRIRE**
+***success*** : état de la requête API.
 
-   * Si tous les champs obligatoires sont valides, il envoie les données à la base de données à l'aide de la fonction API ***/server/api/signup***
-   * Si un ou plusieurs champs sont incorrects, il ne fait rien.
+***groupInfo*** : les informations sur le groupe
 
-##### Pour tous les champs :
+* **groupId** : id du groupe.
+* **groupName** : le nom du groupe.
+* **groupDescription** : la description du groupe.
+* **users** : les utilisateurs ayant accès au groupe, ainsi que leurs informations utiles respective.
+  * *username* : le pseudonyme de l'utilisateur
+  * *email* : son email
+  * *roleInThisGroup* : son rôle (son degré de permission) dans le groupe.
 
-Un champ obligatoire non-rempli doit afficher à sa droite un symbole attention rouge ***Mockup 3***.
+### TS 9.6 : La table ElementsListeCourse
 
-Un champ rempli doit afficher à sa droite un symbole de **V** vert ***Mockup 3***.
+La table doit contenir les colonnes suivantes :
 
-##### Pour le formulaire :
+![element_liste_course.png](img/element_liste_course.png)
 
-En vue de la User-story de vérification de l’adresse mail : mettre une ligne de texte *Un compte non-vérifié est supprimé après une semaine*. ***Vers la US ?***
+* ***id_element*** : **primary key**, l'id d'une ligne de la table.
+* **id_group_user** : *foreign key*, fait le lien avec la table **GroupsUsers**.
+* **id_prod** : *foreign key*, fait le lien avec la table **Produits**
+* **quantite** : *non-null*, la quantité du produit que l'on désire acheter.
+* **date_ajout** : *non-null*, la date à laquelle le produit a été ajouté à la liste.
+* **note** : *facultative*, information supplémentaire ajoutée. 
 
-En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper-texte vide avec l'inscription : *Déjà un compte ? connectez-vous*. ***Vers la US 2***
+### TS 9.7 La table Produits
 
-### Technical Task : le bouton Inscription
+La table doit contenir les colonnes suivantes :
 
-* Quand le bouton est cliqué, il doit rediriger vers l'url suivante : **/register**.
-* Il doit faire partie de la navbar du site ***Mockup 1, Mockup 2, Mockup 3***
-* Il doit disparaître de la navbar une fois l'utilisateur connecté.
+![produits.png](img/produits.png)
 
-### Technical Task : Requête API /server/api/signup
+* ***id_prod*** : **primary key**, l'id d'un produit, c'est son code barre.
+* **nom** : *non-null*, le nom du produit.
+* **temps_d'expiration_moyen** : *non-null*, le temps moyen pour que le produit expire.
+* **allergene** : *facultatif*, si le produit est un allergène.
+* **categorie** : *non-null*, la catégorie d'aliment du produit.
+* **is_new_product** : *non-null*, permet de savoir si le produit est natif de la base de données, ou s'il a été ajouté par un utilisateur.
+* **ingredients** : *non-null*, les éléments constitutif du produit. défini à "none" s'il n'y en a pas.
 
-- **type de la requête** : POST
+## Mockups
 
-- **Input de la requête** : JSON avec les attributs suivants : 
+### Mockup 1 
 
-  ​														![api_signup.png](img/api_signup.png)
+![personnal_attr.png](img/personnal_attr.png)
 
--   **Output de la requête** : JSON avec les attributs suivants :
+### Mockup 2
 
-    ![api_signup_output.png](img/api_signup_output.png)
+![group_highligh.png](img/group_highligh.png)
 
-    l'attribut **success** permet de savoir si la requête aboutie ou non.
+### 
 
-    l'attribut **message** permet d'avoir une explication textuelle de l'état de l'attribut **success**.
+### Mockup 3 
 
-    L'attribut **user** contient les données de l'utilisateur telles qu'elles ont été stockées dans la base de données. Si une erreur survient durant l'enregistrement de l'utilisateur, l'attribut **user** ne sera pas dans le JSON.
+![personnal_list_items.png](img/personnal_list_items.png)
 
-    **Attention : ** ne pas faire attention à l'attribut ***personnalGroup*** c'est un ajout dû à une autre User-Story.
+### Mockup 4 
 
-### Technical Task : ajout de la table Users
-
--   Cette table doit comporter les colonnes suivantes :
-    1.  ID : UUIDv4, autoincrement, primary key.
-2.  USERNAME : varchar(40).
-    3.  NAME : varchar(40).
-4.  FIRSTNAME : varchar(40).
-    5.  PASSWORD : hash512 avec sel.
-6.  SALT : le salage utilisé pour le password.
-    7.  EMAIL : varchar(100) unique.
-8.  UPDATED_AT : champ obligatoire lors de la création d'une table avec PostgreSQL.
-    9.  CREATED_AT : champ obligatoire lors de la création d'une table avec PostgreSQL.
+![personnal_list_empty.png](img/personnal_list_empty.png)
 
 ## Critères d'acceptation
 
@@ -163,9 +165,22 @@ En vue de la User-story de login d'un utilisateur inscrit : mettre un lien hyper
 
 ## Liens utiles
 
-### cartes trellos liées
+### cartes Trello liées
 
-* [US 1](https://trello.com/c/9tKHiSFU/20-us-1-cr%C3%A9ation-de-compte-utilisateur)
-* [TS 1.1](https://trello.com/c/fA7sfoAW/65-ts-11-cr%C3%A9er-la-page-dinscription)
-* [TS 1.2](https://trello.com/c/OvyArKKW/124-ts-12-impl%C3%A9menter-le-requ%C3%AAte-api-server-api-signup)
-* [TS 1.3](https://trello.com/c/Mso3PlFv/64-ts-13-cr%C3%A9er-la-table-user-dans-la-db)
+* [US 9](https://trello.com/c/iZMiTWxS/33-us-9-liste-de-courses-perso)
+
+* [TS 9.1](https://trello.com/c/R8NUXyJh/125-ts-91-nom-du-groupe-cliquable-redirection-vers-page-group)
+
+* [TS 9.2](https://trello.com/c/T41Dcc2G/126-ts-92-impl%C3%A9menter-la-page-contenant-les-d%C3%A9tails-dun-groupe)
+
+* [TS 9.3](https://trello.com/c/AmdlIZxj/127-ts-93-impl%C3%A9menter-la-liste-de-course)
+
+* [TS 9.4](https://trello.com/c/OMhpJ1G1/128-ts-94-attribuer-automatiquement-un-groupe-personnel-lorsquun-utilisateur-sincrit-au-site)
+
+* [TS 9.5](https://trello.com/c/53cfgS8U/129-ts-95-impl%C3%A9mentation-des-requ%C3%AAtes-api)
+
+* [TS 9.6](https://trello.com/c/xVdhiqNd/130-ts-96-la-table-elementslistecourse)
+
+* [TS 9.7](https://trello.com/c/MjsXgMTa/131-ts-97-la-table-produits)
+
+  
