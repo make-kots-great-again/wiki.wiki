@@ -59,13 +59,15 @@
 
 6. (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
 
-7. (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+7. (**US M7**) En tant qu’utilisateur j’aimerais pouvoir voir qui à ajouter un produit dans une liste dont j'ai accès afin de pouvoir savoir à qui je dois de demander un rembousement.
 
-8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+8. (**US M8**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
 
-9. (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+9. (**US M9**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
 
-10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+10. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+
+11. (**US M11**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 
@@ -507,23 +509,23 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (**US M6**) En tant qu’utilisateur j’aimerais avoir accès à une liste de courses personnelle afin que personne ne puisse les voir.
+#### (US M7) En tant qu’utilisateur j’aimerais pouvoir voir qui à ajouter un produit dans une liste dont j'ai accès afin de pouvoir savoir à qui je dois de demander un rembousement.
 
 ---
 
-#### (**US M7**) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+#### (US M8) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
 
 ---
 
-#### (**US M8**) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+#### (US M9) En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
 
 ---
 
-#### (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
+#### (US M10) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
 
 ---
 
-#### (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+#### (US M11) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
 
 ---
 

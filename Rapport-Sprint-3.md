@@ -136,15 +136,22 @@ La répartition des tâches est dans l'ensemble mieux que le sprint précédent.
 
 Dus à certaines fonctionnalités (US) fortement lié ensemble, on va commencer à faire du "pair programming" afin de gagner du temps.
 
+Récapitulatif des **`points`** pour ce sprint :
+
+- Total de points prévus : **`212`**
+- Total des points implémentés : **`192`**
+- US 9 (**20 points**) toujours en cours (**_212-192=20_**)
+
+Il est à noter que les **`20`** points en cours sont à 75% terminés. On pourrait donc estimer notre vélocité pour ce sprint à **`192`** points avec un efficacité de **90,57%** !
+
 ---
 
 #### Objectif du prochain Sprint
 
  US à faire  | Description (courte) | Platforme
 ---------|----------|----------|
- **US M7** | `Ajouter produit dans une liste` | **Mobile**
- **US M8** | `Suppression produit dans une liste` | **Mobile** 
- **US M9** | `Modification quantité produit dans une liste` | **Mobile**
- **US M10** | `Mode Achat` | **Mobile**
-
-(Sera rempli arpès la démo !)
+ **US M7** | `Savoir qui à ajouter un produit dans une liste de course` | **Mobile**
+ **US M8** | `Ajouter produit dans une liste` | **Mobile**
+ **US M9** | `Suppression produit dans une liste` | **Mobile** 
+ **US M10** | `Modification quantité produit dans une liste` | **Mobile**
+ **US M11** | `Mode Achat` | **Mobile**
