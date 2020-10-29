@@ -7,14 +7,14 @@
 ## Todo front end
 
 -   Ajouter un groupe "personal" dans la page listant les groupes d'un utilisateur ***(US 8)*** ***(Mockup 1)***.
--   Rendre le nom du groupe dans la liste clickable ***(TS9.1)***.
--   Quand le nom du groupe dans la liste est cliqué, le rediriger vers l'adresse **/group/:id_group/:role/:name_group** ***(TS9.1)***.
+-   Rendre le nom du groupe dans la liste cliquable ***(TS9.1)***.
+-   Quand le nom du groupe dans la liste est cliqué, rediriger l'utilisateur vers l'adresse **/group/:id_group/:role/:name_group** ***(TS9.1)***.
 -   Implémenter la page permettant de visualiser sa liste personnelle de course ***(TS9.2)***.
 -   Implémenter sur la page du groupe personnel une liste permettant de visualiser les éléments contenu dans celle-ci ***(TS9.3)***.
 
 ## Todo Backend
 
-* Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'incrit au site ***(TS9.4)***.
+* Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'inscrit sur le site ***(TS9.4)***.
 
 * Implémenter la requête API : ***/server/api/shoppingList/:group_id*** ***(TS9.5)***.
 * Implémenter la requête API : ***/server/api/group/:group_id*** ***(TS9.5)***.
@@ -36,7 +36,7 @@
   * **<param_1>** : l'id du groupe.
   * **<param_2>** : le rôle de l'utilisateur dans le groupe.
   * **<param_3> **: le nom du groupe
-* Rajouter une animation grossissante quand survole les balises *<a>* ***(Mockup 2)***.
+* Rajouter une animation grossissante quand on survole les balises *<a>* ***(Mockup 2)***.
 * Souligner le texte (le nom du groupe) contenu dans les balises quand on les survoles*<a>* ***(Mockup 2)***. 
 
 ### TS 9.2 : Implémenter la page contenant les détails d'un groupe
@@ -59,7 +59,7 @@
 * Afficher ces éléments dans la liste ***(Mockup 3)***.
 * Si la liste est vide, remplacer le tableau par la phrase : **Ce groupe n'a aucun élément dans sa liste de courses pour le moment !** ***(Mockup 4)***.
 
-### TS 9.4 : Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'incrit au site
+### TS 9.4 : Attribuer automatiquement un groupe personnel lorsqu'un utilisateur s'inscrit au site
 
 * Modifier la requête api /server/api/signup.
 * Si l'utilisateur est bien enregistré dans la base de données, créer un nouveau groupe et y ajouter le nouvel utilisateur
@@ -104,7 +104,7 @@
 * **groupId** : id du groupe.
 * **groupName** : le nom du groupe.
 * **groupDescription** : la description du groupe.
-* **users** : les utilisateurs ayant accès au groupe, ainsi que leur informations utiles respective.
+* **users** : les utilisateurs ayant accès au groupe, ainsi que leurs informations utiles respective.
   * *username* : le pseudonyme de l'utilisateur
   * *email* : son email
   * *roleInThisGroup* : son rôle (son degré de permission) dans le groupe.
@@ -165,7 +165,7 @@ La table doit contenir les colonnes suivantes :
 
 ## Liens utiles
 
-### cartes trellos liées
+### cartes Trello liées
 
 * [US 9](https://trello.com/c/iZMiTWxS/33-us-9-liste-de-courses-perso)
 
