@@ -36,12 +36,20 @@
 15. (**US 20**) En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
 16. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 17. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
-18. (**US 24**) En tant qu'utilisateur, j'aimerais pouvoir voir la liste des éléments retirés ou ajoutés à ma réserve sur l'interface web afin de voir les détails de ces éléments.
-19. (**US 25**) En tant qu'utilisateur, j'aimerais pouvoir valider ce que je veux ajouter ou supprimer de ma réserve via l'interface web, afin de valider les ajouts et retrait via le module électronique.
-20. (**US 26**) En tant qu'utilisateur, j'aimerais pouvoir modifier les éléments en attente d'ajout ou de retrait de ma réserve via l'interface web, afin de corriger les éventuelles erreurs faites lors de la création de ces éléments.
-21. (**US 27**) En tant qu'utilisateur, j'aimerais que mes éléments en attente d'ajout ou de retrait de ma réserve soit automatiquement ajouté à celle-ci après 24h00, afin de ne pas devoir valider manuellement tous les ajouts et retraits.
-22. (**US 28**) En tant qu'utilisateur, j'aimerais pouvoir modifier le délai d'ajout et de retrait automatique à ma réserve afin que ce délais d'ajout colle au mieu à mes besoins.
-23. (**US 29**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
+    
+18. (**US 23**) En tant qu'utilisateur connecté j’aimerais avoir accès à une **page réserve** propre à chaque groupe afin de pouvoir y consulter l'ensemble des produits se trouvant dans la réserve commun au groupe ainsi que de pouvoir y faire une gestion de la réserve. (La réserve peut être vu comme étant le stock de produit pour un magasin)
+    
+19. (**US 24**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, avoir accès à une **side-bar** afin de switcher entre la `vue de consultation` de la réserve et la `vue de gestion` de la réserve. 
+    
+20. (**US 25**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de consultation**, avoir accès à un tableau reprenant tous les articles se trouvant actuellement dans la réserve et ce afin de savoir ce qu'il me reste. 
+
+21. (**US 26**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de gestion**, avoir accès à un tableau reprenant tous les articles en attente de confirmation afin de pouvoir vérifier un dernière fois mes ajouts à la réserve et d'éventuellement les modifier/supprimer.
+ 
+22. (**US 27**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de gestion**, avoir un bouton **tout valider** afin de pouvoir valider tous les articles se trouvant de le tableau et les envoyer réellement dans la réserve.
+
+23. (**US 28**) En tant qu'utilisateur connecté j’aimerais que les articles se trouvant de la **vue de gestion** de la *page réserve* soient automatiquement ajoutés à la réserve 24h après l'ajout de ceux-ci afin de ne pas devoir obligatoirement les confirmer manuellement. 
+
+24. (**US 29**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
 
 ---
 
