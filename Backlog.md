@@ -49,7 +49,9 @@
 
 23. (**US 28**) En tant qu'utilisateur connecté j’aimerais que les articles se trouvant de la **vue de gestion** de la *page réserve* soient automatiquement ajoutés à la réserve 24h après l'ajout de ceux-ci afin de ne pas devoir obligatoirement les confirmer manuellement. 
 
-24. (**US 29**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
+24. (**US 29**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de gestion**, avoir un bouton **tout configuration** afin de pouvoir modifier le temps d'ajout automatique des produits dans la réserve. 
+
+25. (**US 30**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
 
 ---
 
