@@ -37,7 +37,7 @@
 16. (**US 21**) En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 17. (**US 22**) En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
     
-18. (**US 23**) En tant qu'utilisateur connecté j’aimerais avoir accès à une **page réserve** propre à chaque groupe afin de pouvoir y consulter l'ensemble des produits se trouvant dans la réserve commun au groupe ainsi que de pouvoir y faire une gestion de la réserve. (La réserve peut être vu comme étant le stock de produit pour un magasin)
+18. (**US 23**) En tant qu'utilisateur connecté j’aimerais avoir accès à une **page réserve** propre à chaque groupe afin de pouvoir y consulter l'ensemble des produits se trouvant dans la réserve commun au groupe et de pouvoir y faire une gestion de la réserve. (La réserve peut être vu comme étant le stock de produit pour un magasin)
     
 19. (**US 24**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, avoir accès à une **side-bar** afin de switcher entre la `vue de consultation` de la réserve et la `vue de gestion` de la réserve. 
     
@@ -52,6 +52,22 @@
 24. (**US 29**) En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de gestion**, avoir un bouton **tout configuration** afin de pouvoir modifier le temps d'ajout automatique des produits dans la réserve. 
 
 25. (**US 30**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
+
+26. (**US 31**) En tant qu'utilisateur, j'aimerais pouvoir générer un code barre pour mon groupe, afin de lier celui-ci à mon module électronique.
+
+27. (**US 32**) En tant qu'utilisateur du module électronique, j'aimerais pouvoir scanner le code-barre d'un groupe depuis l'interface web afin de lier ce module électronique à ce groupe. 
+
+28. (**US 33**) En tant qu'utilisateur du module électronique, j'aimerais que, lorsque mon module est lié à un groupe, les produits scannés soient ajoutés à la réserve de ce groupe afin de profiter des fonctionnalités de l'interface web.
+
+29. (**US 34**) En tant qu'utilisateur, j'aimerais pouvoir ajouter des produits "commun" à mes listes de courses afin d'indiquer quel produit doivent être acheter pour le commun.
+
+30. (**US 35**) En tant qu'utilisateur, j'aimerais pouvoir différencier les produits individuels des produits communs dans les listes de courses afin de choisir plus facilement ce que je dois acheter.
+
+31. (**US 36**) En tant qu'utilisateur, j'aimerais pouvoir créer mes propres produits afin de les ajouter à mes liste de courses.
+
+32. (**US 37**) En tant qu'utilisateur, j'aimerais pouvoir ajouter mes produits personnalisés à la base de données du site afin que les autres utilisateurs puissent les utiliser.
+
+33. (**US 38**) En tant qu'administrateur, j'aimerais pouvoir modérer les produits personnalisés ajouté à la base de données afin de garantir le sérieux des ajouts.
 
 ---
 
