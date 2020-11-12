@@ -1,4 +1,4 @@
-### US 5 : Connexion mobile (mail + mdp)
+### US M5 : Connexion mobile (mail + mdp)
 
 ---
 
