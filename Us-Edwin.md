@@ -145,11 +145,21 @@ En tant qu'utilisateur j’aimerais pouvoir ajouter un produit existant dans la 
 
 ---
 
-### Comportement attendu
+### Comportement attendug
+
+L'utilisateur appuiera sur le bouton "Ajouter produit" de l'activité Page2 pour faire apparaitre le popup lui permettant de choisir un produit à ajouter et d'en paramétrer la quantité ainsi que le propriétaire de ce produit (lui ou le groupe)
+
+Dans le popup, l'utilisateur rentre le nom du produit dans le champ de texte prévu à cet effet. Il sélectionne la quantité et coche le bouton pour choisir si ce produit est pour lui ou pour le groupe.
+
+Quand il a fini de "paramétrer le nouveau produit", il appuie sur le bouton "Ajouter".
+
+Le popup se ferme et l'utilisateur peut voir un message apparaitre en bas de l'écran lui indiquant l'issue de la requête (succès ou l'erreur reçues par la requête).
 
 ---
 
 ### Critères d'acception
+
+- Lorsque l'utilisateur appuie sur le bouton "Ajouter produit" dans l'activité Page2, le popup apparait.
 
 - Lorsque l'utilisateur franchi le seuil de l'AutoCompleteTextView, la liste des produits potentiels correspondants au pattern s'affichent.
 
@@ -165,29 +175,39 @@ En tant qu'utilisateur j’aimerais pouvoir ajouter un produit existant dans la 
 
 1. Bouton "Ajouter produit"
 
-  ![photo page2]()
+  ![](img/page2_addProductBtn.png)
 
 2. Popup
 
-  ![photo popup]()
+  ![](img/addProduct_popup.png)
 
 3. Recherche produit
 
+  ![](img/addProcutPopup_autocomplettextview.png)
+  
 ---
 
 ### Démo de la fonctionnalité
 
-1. Ajout de produit dans une liste de groupe
+1. Ajout de produit dans une liste de groupe pour l'utilisateur
+   
+   ![](img/addProduct_group_owner.gif)
 
-  ![gif ajout produit dans liste de groupe]()
+2. Ajout de produit dans une liste de groupe pour le groupe
 
-2. Ajout de produit dans une liste personnelle
+  ![](img/addProduct_group_.gif)
 
-  ![gif ajout prduit dans list perso]()
+3. Ajout de produit dans une liste personnelle
 
-3. Produit inconnu
+  ![](img/addProduct_personal.gif)
 
-  ![gif erreur écriture produit]()
+4. Produit inconnu
+
+  ![](img/addProduct_unknownProduct.gif)
+
+5. Produit déjà présent dans la liste
+
+  ![](img/addProduct_alreadyExist.gif)
 
 ---
 
