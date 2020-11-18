@@ -22,7 +22,7 @@ Platforme | Lien & Détails
 
 ### Bilan du Sprint
 
-Ce sprint est la continuation du sprint précédent. Nous avons pu récupérer le module électronique et commencer à programmer dessus. Quelques mise à jour dans la base de données (ajout de produits,...). Nous avons ajouter des fonctionnalité au niveau de la gestion des groupes (modification, suppression,...). Pour ce qui est du mobile, on peut visualiser les différentes listes de course d'un utilisateur ainsi que les éléments présents dans celles-ci. On peut également s'authentifier via un code QR.
+Ce sprint est la continuation du sprint précédent. Nous avons levé le pieds durant ce sprint 4 comme conseiller par nos professeurs. Nous avons ainsi donc tenter de lever la charge de travail pour le projet durant ce sprint afin de pouvoir travailler sur d'autres projets. Nous avons surtout débugger notre application sur toutes ses branches (Front-end, Back-end, Mobile et Electronique). Il y a eu la réalisation de plusieurs tests unitaires pour la partie web et quelques ajouts de fonctionnalité sur le mobile. Il y a eu des mises à jours au niveau des schémas de la DB et du module électronique qui ont été réalisé.
 
 ---
 
