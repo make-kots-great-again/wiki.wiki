@@ -5,8 +5,8 @@
 
 ##### Responsables : 
 
-* **ddd**
-* **ddd**
+* **_Edwin Autome_**
+* **_Anh-Emile Pham_**
 
 ---
 
@@ -22,7 +22,7 @@ Platforme | Lien & Détails
 
 ### Bilan du Sprint
 
-ddd
+Ce sprint est la continuation du sprint précédent. Nous avons pu récupérer le module électronique et commencer à programmer dessus. Quelques mise à jour dans la base de données (ajout de produits,...). Nous avons ajouter des fonctionnalité au niveau de la gestion des groupes (modification, suppression,...). Pour ce qui est du mobile, on peut visualiser les différentes listes de course d'un utilisateur ainsi que les éléments présents dans celles-ci. On peut également s'authentifier via un code QR.
 
 ---
 
@@ -30,15 +30,21 @@ ddd
 
 **Web** :
 
-- ddd
+- Mise à jours de la documentation de l'API
+- Débugging d'erreur Front-end et Back-end
+- Réalisation de tests unitaires
 
 **Mobile** :
 
-- ddd
+- Mise en place des requêtes API
+- Création du pop up pour ajouter des produits à la liste
+- Création du pop up pour effacer des produits de la liste
+- Correction de bug 
 
 **Electronique** :
 
-- ddd
+- Réalisation du schéma Eagle
+- Retouche sur le code-barre (connection)
 
 ---
 
@@ -48,47 +54,57 @@ ddd
 
 ##### Web
 
-* **US x** : ddd
+* **US 9** : Liste de courses perso
+* **US 30** : Génération du code barre de groupe
+* **US 31** : produits COMMUN dans la liste de course
+* **US 32** : différence dans les liste de course entre produits COMMUN et PERSO
 
 ##### Mobile
 
-* **US Mx** : ddd
+* **US M7** : Savoir qui à ajouter un produit dans une liste de course
+* **US M8** : Ajouter produit dans une liste
+* **US M9** : Suppression produit dans une liste
+* **US M10** : Modification quantité produit dans une liste
 
 ##### Electronique
 
-* **US Ex** : ddd
+* **US E4** : Connection groupe
+* **US E5** : Connection auto groupe
+* **US E7** : Scanner code-barre produit
+* **US E8** : Consulter le produit scanné
 
 #### Users Stories terminées
 
-ddd
+Pour ce sprint-ci, nous avions prévu de faire beaucoup de US mais nous avons peut-être vu trop gros et en avons pris trop pour ce sprint. Malgré cela, nous avons réussi à mettre en place la majorité des US story que nous avions prévu. 
 
 ---
 
 #### Timesheet
 
-ddd
+Lien vers [clockify](https://clockify.me/shared/5fb575d52bc1cb18627b6156)
 
 ---
 
 #### Schémas et Analyses
 
-ddd
-
+![](img/database_Sprint_4.png)
 ---
 
 #### Tests unitaires
 
 **Web**
 
-* ddd
+* Test pour les differentes entitées (groups, shopping list, products).
+    * Service Shopping list: ajout et retrait de produit.
 
 **Mobile**
 
-* ddd
+* Quelques tests sont déjà mis en place, mais pas encore de test "robuste".
+* Sera fait au prochain sprint.
 
 **Electronique**
 
-* ddd
+* Pas de tests unitaires encore implémentés, mais sera fait par la suite.
 
 ---
 
@@ -96,16 +112,20 @@ ddd
 
 Observation :
 
-* ddd
+* Meilleur communication entre les groupes 
+* Meilleur connaissance de nos limites en terme de travail et moral
 
-ddd
+Nous avons commencé à lever le pieds sur le projet afin de ne pas trop nous surmener mais nous avons quand même vu trop gros sur les tâches à faire cette semaine.
 
 Récapitulatif des **`points`** pour ce sprint :
 
-- ddd
+- Total de points prévus : **`129`**
+- Total des points implémentés : **`72`**
+
+Nous pouvons estimer notre vélocité à environ **56%** durant le sprint 4.
 
 ---
 
 #### Objectif du prochain Sprint
 
-ddd
+//ToDo
