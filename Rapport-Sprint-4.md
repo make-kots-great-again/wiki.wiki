@@ -36,7 +36,6 @@ Ce sprint est la continuation du sprint précédent. Nous avons levé le pieds d
 
 **Mobile** :
 
-- Mise en place des requêtes API
 - Création du pop up pour ajouter des produits à la liste
 - Création du pop up pour effacer des produits de la liste
 - Correction de bug 
@@ -119,13 +118,13 @@ Nous avons commencé à lever le pieds sur le projet afin de ne pas trop nous su
 
 Récapitulatif des **`points`** pour ce sprint :
 
-- Total de points prévus : **`129`**
-- Total des points implémentés : **`72`**
+- Total de points prévus : **`146`**
+- Total des points implémentés : **`89`**
 
-Nous pouvons estimer notre vélocité à environ **56%** durant le sprint 4.
+Nous pouvons estimer notre vélocité à environ **60,96%** durant le sprint 4.
 
 ---
 
 #### Objectif du prochain Sprint
 
-//ToDo
+A discuter !
