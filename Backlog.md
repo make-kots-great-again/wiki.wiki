@@ -541,7 +541,58 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (US M8) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit dans une liste afin de la remplir.
+#### (US M8) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit existant dans la db dans une liste afin de la remplir.
+
+- L'activité Page2 affiche un popup lorsque l'utilisateur presse le bouton "Add product".
+
+- Le popup contient:
+
+  - Un AutoCompleteTextView permettant de rechercher un produit en particulier.
+  - Le seuil de l'AutoCompleteTextView vaut 3.
+  - Un Textview affichant "Quantité :".
+  - Un NumberPicker permettant de choisir la quantité de produit à ajouter dans la liste.
+  - Ce NumberPicker peut aller de 1 à 20.
+  - Un TextView affichant "Propriétaire :".
+  - Un RadioGroup pour grouper les deux RadioButton suivant:.
+  - Un RadioButton affichant "Moi". Ce bouton est coché par défaut.
+  - Un RadioButton affichant "Groupe".
+  - Un Button affichant "Ajouter"
+
+- Quand l'utilisateur écrit dans l'AutoCompleteTextView et qu'il a franchi le seuil, l'application fera la requête API pour récupérer la liste des produit contenant le pattern écrit par l'utilisateur.
+
+  - Route de la requête : "http://kotsapp.herokuapp.com/server/api/products/:pattern"
+  - Le header contiendra la clé "Authorization" ayant pour valeur le token de l'utilisateur.
+  - Il n'y a pas de body.
+  - Les informations utilent de la réponses sont le nom et le code des produits.
+
+- Si l'utilisateur se trouve dans sa liste personnelle, les boutons de type Radio ne seront pas affiché.
+
+- Lors de l'utilisation du bouton "Ajouter", l'application fera la requête API pour ajouter le produit dans la liste
+
+  - Route de la requête : "http://kotsapp.herokuapp.com/server/api/shoppingList/addProduct/:groupID".
+
+  - Le header contiendra la clé "Authorization" ayant pour valeur le token de l'utilisateur.
+
+  - Le body contiendra un JsonObject de la forme suivante:
+ 
+    - La propriété "code" correspond au code du produit écrit dans l'AutoCompleteTextView
+    - La propriété "quantity" correspond à la valeur du NumberPicker
+    - La propriété "groupProduct" vaudra true si le bouton radio correspondant est coché, sinon la propriété n'est pas mise dans le JsonObject
+
+        ```json
+        {
+            "code": 18192,
+            "quantity": 2,
+            "groupProduct": true
+        }
+        ```
+
+        nb: l'API assume que le produit est pour l'utilisateur de base si la propriété "groupProduct" n'est pas "true".
+
+- Une fois la réponse de l'API reçue, le popup se fermera et l'application affichera un Toast contenant le message de la réponse de la requête afin d'informer l'utilisateur du résultat de la requête.
+---
+
+#### (US M8 Bis) En tant qu'utilisateur j’aimerais pouvoir ajouter un produit non existant dans la db dans une liste afin de la remplir.
 
 ---
 
