@@ -36,9 +36,11 @@ Ce sprint est la continuation du sprint précédent. Nous avons levé le pieds d
 
 **Mobile** :
 
-- Création du pop up pour ajouter des produits à la liste
-- Création du pop up pour effacer des produits de la liste
-- Correction de bug 
+- Possibilité d'ajout de produit (existant dans la DB) à la liste (vue)
+- Possibilité d'ajout de produit (existant dans la DB) dans la DB (via une requête API)
+- Correction de bug
+- On peut désormais voir le propriétaire des différents produits
+- Release d'une permière version de l'application (en **```.apk```**)
 
 **Electronique** :
 
