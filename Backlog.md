@@ -95,7 +95,15 @@
 
 11. (**US M10**) : En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
 
-12. (**US M11**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+12. (**US M11**) : En tant qu'utilisateur, j'aimerais pouvoir distinguer les produits de groupes afin de mieux m'organiser.
+
+13. (**US M12**) : En tant qu'utilisateur, j'aimerais pouvoir distinguer les produits dont j'ai moi même ajouter afin d'y voir plus claire.
+
+14. (**US M13**) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+
+15. (**US M14**) : En tant qu'utilisateur j'aimerais (dans le mode achat) voir une sorte de liste comprenant une checkbox suivi du nom du produit, de sa marque, de son propriétaire et de sa quantité afin de mieux m'organiser.
+
+16. (**US M15**) : En tant qu'utilisateur, j'aimerais pouvoirs visualiser les différents produits du mode achat trié selon le propriétaire du produit (Group / Moi / autres) afin d'y voir plus claire.
 
 ---
 
@@ -604,7 +612,23 @@ Le formulaire doit être constitué des éléments suivants :
 
 ---
 
-#### (US M11) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+#### (US M11) : En tant qu'utilisateur, j'aimerais pouvoir distinguer les produits de groupes afin de mieux m'organiser.
+
+---
+
+#### (US M12) : En tant qu'utilisateur, j'aimerais pouvoir distinguer les produits dont j'ai moi même ajouter afin d'y voir plus claire.
+
+---
+
+#### (US M13) : En tant qu'utilisateur j’aimerais pouvoir accéder au mode achat afin de pouvoir utiliser les fonctionnalités de ce mode.
+
+---
+
+#### (US M14) : En tant qu'utilisateur j'aimerais (dans le mode achat) voir une sorte de liste comprenant une checkbox suivi du nom du produit, de sa marque, de son propriétaire et de sa quantité afin de mieux m'organiser.
+
+---
+
+#### (US M15) : En tant qu'utilisateur, j'aimerais pouvoirs visualiser les différents produits du mode achat trié selon le propriétaire du produit (Group / Moi / autres) afin d'y voir plus claire.
 
 ---
 
