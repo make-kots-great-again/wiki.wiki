@@ -21,6 +21,8 @@
 - [Instrumented Android Tests](#instrumented-android-tests)
   * [Tests special android mis en place](#tests-special-android-mis-en-place)
     + [Fonction original](#fonction-original)
+  * [Resultat des tests](#resultat-des-tests)
+    + [Demo](#demo)
 - [Liens](#liens)
 
 ---
@@ -95,9 +97,9 @@ Lors d'une réponse incorrecte (pseudo/mail et mot de passe incorrecte)
 }
 ```
 
-Donc pour savoir si l'utilisateur a entrée la bonne combinaison de pseudo/mail et mot de passe, on regarder le champs "success" :
-- Si celui-ci est à "false" => Mauvaise combiaison.
-- Si celui-ci est à "true" => On le redirige vers la prochaine page (activité).
+Donc pour savoir si l'utilisateur a entrée la bonne combinaison de pseudo/mail et mot de passe, on regarder le champs "**`success`**" :
+- Si celui-ci est à "**false**" => Mauvaise combiaison.
+- Si celui-ci est à "**true**" => On le redirige vers la prochaine page (activité).
 
 ---
 
@@ -139,24 +141,26 @@ Pour le second champ (Password) :
 
 **L'utilisateur a saisie une combinaison incorrecte de mail/pseudo et mot de passe.**
 
-![](./img/morgan_demo2.gif)
+![](./img/morgan_test1.gif)
 
 #### Test 2
 
-1. **Vérifie si l'utilisateur est bien connecté à internet.**
+**Vérifie si l'utilisateur est bien connecté à internet.**
 
 > J'ai désactivé la connection internet (intentionelement) afin de pouvoir visualiser le message d'erreur correspondant.
 - Message d'erreur : **`"⚠️ No internet connection !"`**
+
+![](./img/morgan_test2.gif)
 
 ---
 
 ### Instrumented Android Tests
 
 Il y a 2 types de test sous android :
-1. Junit :
+1. **Junit** :
     - Le classic, c'est les tests qui permettent de tester une fonction qui ne dépend pas d'un **`context`** particulier ou d'une **`activité`**.
     - Ce qu'on utilise souvent dans la programmation JAVA.
-2. Instrumented Android Test
+2. **Instrumented Android Test** :
     - Des tests un peu spéciaux, qui permettent de tester une fonction se trouvant dans une **`activité`** ou qui dépendent d'une **`activité`**.
     - Pour notre application mobile, la plupart des tests seront de ce types.
 
@@ -225,12 +229,20 @@ public class TestLogin {
 
 ```
 
+---
+
+#### Resultat des tests
+
+![](./img/morgan_test_result.png)
+
+##### Demo
+
+![](./img/morgan_test_result.gif)
 
 ---
 
 ### Liens
 
 - [Carte trello](https://trello.com/c/PmvKBpp4)
-- [Test special android - TestLogin.java](https://github.com/make-kots-great-again/mobile/blob/USM18_noteProduit/makekotsgreatagain/app/src/androidTest/java/com/morgan/make_kots_great_again/TestLogin.java)
 - [Login.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/main/java/com/morgan/make_kots_great_again/Login.java)
-- [TestLogin.java](https://github.com/make-kots-great-again/mobile/blob/USM18_noteProduit/makekotsgreatagain/app/src/androidTest/java/com/morgan/make_kots_great_again/TestLogin.java)
+- [Test special android - TestLogin.java](https://github.com/make-kots-great-again/mobile/blob/USM18_noteProduit/makekotsgreatagain/app/src/androidTest/java/com/morgan/make_kots_great_again/TestLogin.java)
