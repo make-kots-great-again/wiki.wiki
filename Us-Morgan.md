@@ -245,4 +245,4 @@ public class TestLogin {
 
 - [Carte trello](https://trello.com/c/PmvKBpp4)
 - [Login.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/main/java/com/morgan/make_kots_great_again/Login.java)
-- [Test special android - TestLogin.java](https://github.com/make-kots-great-again/mobile/blob/USM18_noteProduit/makekotsgreatagain/app/src/androidTest/java/com/morgan/make_kots_great_again/TestLogin.java)
+- [Test special android - TestLogin.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/androidTest/java/com/morgan/make_kots_great_again/TestLogin.java)
