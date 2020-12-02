@@ -71,7 +71,9 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 
 - Lors de ce sprint, nous avons terminé la page 2 du mobile et bien avancé dans la page 3 qui concerne le "mode achat".
     * Mise en évidence de produit de groupe, de produit qui nous appartient.
-    * 
+    * Mise à jour des quantités lors de la modifications de ceux-ci, suppression de produit d'une liste.
+    * Structure de la page 3.
+    * Concept de note de produit,...
 
 **Electronique** :
 
@@ -164,8 +166,6 @@ Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 
 Observation :
 
-* ddd
-
 ddd
 
 Récapitulatif des **`points`** pour ce sprint :
@@ -179,23 +179,7 @@ Nous pouvons estimer notre vélocité à environ **81,48%** durant le sprint 5.
 
 #### Notes Scrum Meeting
 
-* Edwin
-    * ddd
-
-* Emile
-    * ddd
-
-* Louis
-    * ddd
-
-* Martin
-    * ddd
-
-* Morgan
-    * ddd
-
-* Olivier
-    * ddd
+ddd
 
 ---
 
