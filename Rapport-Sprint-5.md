@@ -169,7 +169,7 @@ Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 
 **Web**
 
-* ddd
+* Mise en place de tests basiques pour la partie réserve.
 
 **Mobile**
 
@@ -208,7 +208,11 @@ ddd
     * Passage d'anglais à français de l'application mobile.
 
 * Du côté Web :
-    * ddd
-
+    * Refactoring du code.
+* Correction des bugs.
+    * modification des messages de retour du backend.
+    * conversion des écritures en anglais vers le français.
+    * Amélioration de la documentation du code.
+    
 * Du côté Electronique :
-    * ddd
+    * Correction des bugs.
