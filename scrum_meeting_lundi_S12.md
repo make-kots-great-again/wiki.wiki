@@ -1,4 +1,5 @@
 <center> <h1> Scrum Meeting lundi 30 novembre </h1> </center>
+
 ### Daniel
 * **Rapport : ** Ajout de la navigation rapide dans le groupe. Les pages réserve et réserve management existe déjà, mais les données affichées ne sont pas encore correctement affichées. 
 * **Problèmes : ** On drop les tables en production quand on veut ajouter une nouvelles tables. Ce n'est pas propre en production car on perd à chaque fois les données stockées dans la database. 

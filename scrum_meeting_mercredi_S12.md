@@ -1,4 +1,5 @@
 <center> <h1> Scrum Meeting Mercredi 2 décembre </h1> </center>
+
 ### Daniel
 * **Rapport : ** Il a implémenté la fonctionnalité permettant d'ajouter des éléments dans la réserve pour la partie électronique. 
 * **Problèmes : ** Il essaye d'avoir l'intégration continue pour les tests, mais il y a des soucis au niveau des githubs actions et plus particulièrement du build.

@@ -1,5 +1,7 @@
 <center> <h1> Scrum Meeting mercredi 25/11/2020  </h1> </center>
+
 ### Daniel
+
 * **Rapport : ** Il a mis en place quelques routes API pour la team mobile. Il a ajouté une route pour obtenir la marque des produits dans une route existante.
 * **Problèmes : ** /
 * **Améliorations : ** /
