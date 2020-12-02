@@ -5,14 +5,19 @@
 
 ##### Responsables : 
 
-* **ddd**
-* **ddd**
+* **Morgan Valentin**
+* **Louis Arys**
 
 ---
 
 ### Lien vers la release
 
-- [Vidéo](https://www.youtube.com/watch?v=MRyMc7qnhNM&fbclid=IwAR0ariD-_xdMMduXAzQil11WMy_isJZu5U_sSJDhCNQbUQG96cy0OArouxk) de présentation du module électronique.
+Platforme | Lien & Détails
+---------|----------|
+ **Web** | https://kotsapp.herokuapp.com/ (Héberger sur Héroku)
+ **Mobile** | [Make-kots-great-again.apk](https://github.com/make-kots-great-again/mobile/blob/master/release/make-kots-great-again_v1.apk) (***Version 1.0***)
+ **Electronique** | [Vidéo](https://www.youtube.com/watch?v=MRyMc7qnhNM&fbclid=IwAR0ariD-_xdMMduXAzQil11WMy_isJZu5U_sSJDhCNQbUQG96cy0OArouxk) de présentation du module électronique.
+
 
 ### Bilan du Sprint
 
