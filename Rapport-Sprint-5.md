@@ -68,12 +68,16 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 
 **Mobile** :
 
-- ddd
+- Lors de ce sprint, nous avons terminé la page 2 du mobile et bien avancé dans la page 3 qui concerne le "mode achat".
+    * Mise en évidence de produit de groupe, de produit qui nous appartient.
+    * 
 
 **Electronique** :
-Lors de ce sprint nous avons terminé la conception du prototype du module électronique. Concrètement nous avons donc :
-- Ajouté la fonctionnalité d'ajout de produit dans la réserve: il est désormais possible de scanner le code-barre d'un produit, d'encoder la quantité à ajouter/retirer de ce produit, d'ajouter le délais de péremption du produit et de confirmer l'envoie à la réserve du groupe. 
-- Créé une vidéo de présentation du fonctionnement complet du module électronique. 
+
+* Lors de ce sprint nous avons terminé la conception du prototype du module électronique. Concrètement nous avons donc :
+    * Ajouté la fonctionnalité d'ajout de produit dans la réserve: il est désormais possible de scanner le code-barre d'un produit, d'encoder la quantité à ajouter/retirer de ce produit, d'ajouter le délais de péremption du produit et de confirmer l'envoie à la réserve du groupe.
+
+    * Créé une vidéo de présentation du fonctionnement complet du module électronique.
 
 ---
 
@@ -87,12 +91,23 @@ Lors de ce sprint nous avons terminé la conception du prototype du module élec
 
 ##### Mobile
 
-* **ddd** : ddd
+* **US M9** : Suppression produit dans une liste.
+* **US M10** : Modification quantité produit dans une liste.
+* **US M11** : Mise en evidance des produits de groupe.
+* **US M12** : Mettre en evidence les produits dont l'utilisateur actuellement logger à ajouter.
+* **US M13** : Boutton pour mener a la page 3 (Mode Achat).
+* **US M14** : Liste avec les produits à acheter (checkbox|produit+marque+quantite).
+* **US M15** : Systeme de trie des produits affichee (group=1|autre=2|moi=3).
+* **US M17** : Boutton ne pas ajouter à la reserve.
+* **US M16** : Boutton ajouter produit à la reserve.
+* **US M18** : Afficher note produit.
+
 ##### Electronique
-* **US E7** : Scanner code-barre produit
-* **US E8** : Consulter le produit scanné
-* **US E11** : Valider ou annuler l'ajout d'un produit 
-* **US E13** : Ajouté produit scanné à la réserve
+
+* **US E7** : Scanner code-barre produit.
+* **US E8** : Consulter le produit scanné.
+* **US E11** : Valider ou annuler l'ajout d'un produit.
+* **US E13** : Ajouté produit scanné à la réserve.
 
 #### Users Stories terminées
   
@@ -102,9 +117,18 @@ Lors de ce sprint nous avons terminé la conception du prototype du module élec
 
 ##### Mobile
 
-* **ddd** : ddd
+* **US M9** : Suppression produit dans une liste.
+* **US M10** : Modification quantité produit dans une liste.
+* **US M11** : Mise en evidance des produits de groupe.
+* **US M12** : Mettre en evidence les produits dont l'utilisateur actuellement logger à ajouter.
+* **US M13** : Boutton pour mener a la page 3 (Mode Achat).
+* **US M14** : Liste avec les produits à acheter (checkbox|produit+marque+quantite).
+* **US M15** : Systeme de trie des produits affichee (group=1|autre=2|moi=3).
+* **US M17** : Boutton ne pas ajouter à la reserve.
+* **US M18** : Afficher note produit.
 
 ##### Electronique
+
 * **US E7** : Scanner code-barre produit
 * **US E8** : Consulter le produit scanné
 * **US E11** : Valider ou annuler l'ajout d'un produit 
@@ -133,7 +157,7 @@ Lien vers [clockify](https://clockify.me/shared/5fb575d52bc1cb18627b6156)
 
 **Mobile**
 
-* ddd
+* Mise en place de quelques test spéciaux android (Instrumented tests).
 
 ---
 
@@ -147,13 +171,44 @@ ddd
 
 Récapitulatif des **`points`** pour ce sprint :
 
-- Total de points prévus : ddd
-- Total des points implémentés : ddd
+- Total de points prévus : **`243`**
+- Total des points implémentés : **`198`**
 
-Nous pouvons estimer notre vélocité à environ ddd durant le sprint 5.
+Nous pouvons estimer notre vélocité à environ **81,48%** durant le sprint 5.
+
+---
+
+#### Notes Scrum Meeting
+
+* Edwin
+    * ddd
+
+* Emile
+    * ddd
+
+* Louis
+    * ddd
+
+* Martin
+    * ddd
+
+* Morgan
+    * ddd
+
+* Olivier
+    * ddd
 
 ---
 
 #### Objectif du prochain Sprint
 
-A discuter !
+* Du côté Mobile :
+    * Optimisation du code.
+    * Correction de certains bugs.
+    * Passage d'anglais à français de l'application mobile.
+
+* Du côté Web :
+    * ddd
+
+* Du côté Electronique :
+    * ddd
