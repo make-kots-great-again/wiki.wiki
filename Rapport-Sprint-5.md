@@ -7,6 +7,7 @@
 
 * **Morgan Valentin**
 * **Louis Arys**
+* **Martin Michotte**
 
 ---
 
