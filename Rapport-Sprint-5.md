@@ -43,7 +43,8 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 - ❌ Aucun test n'étais effectué.
 - ❌ Impossibilité pour les développeurs n'ayant pas accès au compte Heroku de voir si le code était correctement déployé. (pas d'accès au logs, ...)
 - ✅ Workflow assez simple à comprendre
-   
+  
+
 **Intégration continue (après) :**
 1. `PUSH` sur master déclenche un workflow `github-actions` :
    1. exécution simultané des :
@@ -110,7 +111,7 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 * **US E13** : Ajouté produit scanné à la réserve.
 
 #### Users Stories terminées
-  
+
 ##### Web
 
 * **ddd** : ddd
@@ -138,14 +139,12 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 
 #### Timesheet
 
-//UPDATE
-Lien vers [clockify](https://clockify.me/shared/5fb575d52bc1cb18627b6156)
+Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 
 ---
 
 #### Schémas et Analyses
 
-//UPDATE
 ![](img/database_Sprint_4.png)
 ---
 
