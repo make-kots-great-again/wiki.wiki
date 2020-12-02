@@ -160,6 +160,10 @@ Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 
 * Mise en place de quelques test spéciaux android (Instrumented tests).
 
+**Electronique**
+
+* Malheureusement nous n'avons pas eu le temps d'implémenter des tests unitaires pour l'électronique. Il aurait que nous nous familiarisions avec un environnement de test comportant du hardware externe et cela n'est pas quelque chose de commun. Nous avons dès lors décidé de mettre cela de coté et avons réaliser des tests manuellement. 
+
 ---
 
 #### Vélocité de l’équipe
