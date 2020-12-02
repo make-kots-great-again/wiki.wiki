@@ -3,6 +3,13 @@
 
 ## Sprint 5
 
+##### Responsables : 
+
+* **ddd**
+* **ddd**
+
+---
+
 ### Lien vers la release
 
 - [Vidéo](https://www.youtube.com/watch?v=MRyMc7qnhNM&fbclid=IwAR0ariD-_xdMMduXAzQil11WMy_isJZu5U_sSJDhCNQbUQG96cy0OArouxk) de présentation du module électronique.
@@ -41,17 +48,36 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 - ✅ Logs et statut du déploiement accessible à tous. 
 - ✅ Workflow simple à comprendr, bien que plus compliqué que le précédent.
 
+---
+
 ### Les avancements
+
+**Web** :
+
+- ddd
+
+**Mobile** :
+
+- ddd
 
 **Electronique** :
 Lors de ce sprint nous avons terminé la conception du prototype du module électronique. Concrètement nous avons donc :
 - Ajouté la fonctionnalité d'ajout de produit dans la réserve: il est désormais possible de scanner le code-barre d'un produit, d'encoder la quantité à ajouter/retirer de ce produit, d'ajouter le délais de péremption du produit et de confirmer l'envoie à la réserve du groupe. 
 - Créé une vidéo de présentation du fonctionnement complet du module électronique. 
 
+---
+
 ### Récapitulatif des objectifs du Sprint
 
 #### Users Stories prévues
 
+##### Web
+
+* **ddd** : ddd
+
+##### Mobile
+
+* **ddd** : ddd
 ##### Electronique
 * **US E7** : Scanner code-barre produit
 * **US E8** : Consulter le produit scanné
@@ -59,19 +85,65 @@ Lors de ce sprint nous avons terminé la conception du prototype du module élec
 * **US E13** : Ajouté produit scanné à la réserve
 
 #### Users Stories terminées
+  
+##### Web
+
+* **ddd** : ddd
+
+##### Mobile
+
+* **ddd** : ddd
 
 ##### Electronique
 * **US E7** : Scanner code-barre produit
 * **US E8** : Consulter le produit scanné
 * **US E11** : Valider ou annuler l'ajout d'un produit 
 * **US E13** : Ajouté produit scanné à la réserve
-  
+
+---
+
 #### Timesheet
+
+//UPDATE
+Lien vers [clockify](https://clockify.me/shared/5fb575d52bc1cb18627b6156)
+
+---
 
 #### Schémas et Analyses
 
+//UPDATE
+![](img/database_Sprint_4.png)
+---
+
 #### Tests unitaires
+
+**Web**
+
+* ddd
+
+**Mobile**
+
+* ddd
+
+---
 
 #### Vélocité de l’équipe
 
+Observation :
+
+* ddd
+
+ddd
+
+Récapitulatif des **`points`** pour ce sprint :
+
+- Total de points prévus : ddd
+- Total des points implémentés : ddd
+
+Nous pouvons estimer notre vélocité à environ ddd durant le sprint 5.
+
+---
+
 #### Objectif du prochain Sprint
+
+A discuter !
