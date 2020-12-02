@@ -20,6 +20,16 @@
             <li><a href="/make-kots-great-again/wiki/wiki/Us-Louis">Louis Arys</a></li>
         </ul>
     </li>
+    <li> Rapports de scrum meeting
+        <ul>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S10">Scrum Meeting Lundi S10</a></li>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S10">Scrum Meeting Mercredi S10</a></li>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S11">Scrum Meeting Lundi S11</a></li>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S11">Scrum Meeting Mercredi S11</a></li>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S12">Scrum Meeting Lundi S12</a></li>
+            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S12">Scrum Meeting Mercredi S12</a></li>
+        </ul>
+    </li>
     <li><a href="/make-kots-great-again/wiki/wiki/Debriefings-Coachings">Débriefing Coachings</a></li>
     <li><a href="/make-kots-great-again/wiki/wiki/Liens">Liens</a></li>
     <li><a href="/make-kots-great-again/wiki/wiki/References">References</a></li>
