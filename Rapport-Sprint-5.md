@@ -24,7 +24,11 @@ Platforme | Lien & Détails
 
 Coté électronique, le sprint fu assez intense car un problème de réseau chez un membre du groupe entravait le bon fonctionnement du module. On pensait avoir fait des erreurs dans la programmation de celui-ci mais après de longues heures de débuggage, il s'est avéré que cela ne venait pas du module mais du firewall du réseau. Nous avons finalement échangé nos taches afin de travailler sur le module dans un réseau où celui-ci n'était pas bloqué par le firewall.
 
-Nous avons aussi complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait avant et celle qu'on a implémenté maintenant. 
+Nous avons aussi complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait avant et celle qu'on a implémenté maintenant.
+
+---
+
+## Intégration continue
 
 **Intégration continue (avant) :**
 1. `PUSH` sur master déclenche un workflow `github-actions` :
