@@ -69,6 +69,7 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 - Mise en place d'une navigation intra-groupe.
 - Débugging d'erreurs Front-end et Backend.
 - Réalisation de tests-unitaires.
+- Larges améliorations de la documentation du backend. 
 
 **Mobile** :
 
@@ -91,8 +92,9 @@ Lors de ce sprint nous avons terminé la conception du prototype du module élec
 * **US 24** : Side-bar page Réserve
 * **US 25** : Vue de consultation de la réserve
 * **US 26** : Vue de gestion de la réserve
-* **TS 26.1** : popup de modification d'un article avant confirmation
+* **TS 26.1** : Popup de modification d'un article avant confirmation
 * **US 27** : Validation élément en attente dans la réserve
+* **US 28** : Ajout auto articles en réserve après 24h00
 
 ##### Mobile
 
@@ -107,7 +109,12 @@ Lors de ce sprint nous avons terminé la conception du prototype du module élec
 
 ##### Web
 
-* **ddd** : ddd
+* **US 23**: Page réserve de groupe
+* **US 24** : Side-bar page Réserve
+* **US 25** : Vue de consultation de la réserve
+* **US 26** : Vue de gestion de la réserve
+* **TS 26.1** : Popup de modification d'un article avant confirmation
+* **US 27** : Validation élément en attente dans la réserve
 
 ##### Mobile
 
@@ -149,8 +156,6 @@ Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 Observation :
 
 * ddd
-
-ddd
 
 Récapitulatif des **`points`** pour ce sprint :
 
