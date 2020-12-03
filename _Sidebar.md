@@ -12,8 +12,8 @@
     </li>
     <li>US Personnelles
         <ul>
-            <li><a href="/make-kots-great-again/wiki/wiki/us-personnelle/Us-Martin">Martin Michotte</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/us-personnelle/Us-Olivier">Olivier Niyonkuru</a></li>
+            <li><a href="./us-personnelle/Us-Martin">Martin Michotte</a></li>
+            <li><a href="./us-personnelle/Us-Olivier">Olivier Niyonkuru</a></li>
             <li><a href="/make-kots-great-again/wiki/wiki/us-personnelle/Us-Morgan">Morgan Valentin</a></li>
             <li><a href="/make-kots-great-again/wiki/wiki/us-personnelle/Us-Emile">Anh-Emile Pham</a></li>
             <li><a href="/make-kots-great-again/wiki/wiki/us-personnelle/Us-Edwin">Edwin Autome</a></li>
