@@ -12,22 +12,22 @@
     </li>
     <li>US Personnelles
         <ul>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Martin">Martin Michotte</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Olivier">Olivier Niyonkuru</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Morgan">Morgan Valentin</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Emile">Anh-Emile Pham</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Edwin">Edwin Autome</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/Us-Louis">Louis Arys</a></li>
+            <li><a href="/us-personnelle/Us-Martin">Martin Michotte</a></li>
+            <li><a href="/us-personnelle/Us-Olivier">Olivier Niyonkuru</a></li>
+            <li><a href="/us-personnelle/Us-Morgan">Morgan Valentin</a></li>
+            <li><a href="/us-personnelle/Us-Emile">Anh-Emile Pham</a></li>
+            <li><a href="/us-personnelle/Us-Edwin">Edwin Autome</a></li>
+            <li><a href="/us-personnelle/Us-Louis">Louis Arys</a></li>
         </ul>
     </li>
     <li> Rapports de scrum meeting
         <ul>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S10">Scrum Meeting Lundi S10</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S10">Scrum Meeting Mercredi S10</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S11">Scrum Meeting Lundi S11</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S11">Scrum Meeting Mercredi S11</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_lundi_S12">Scrum Meeting Lundi S12</a></li>
-            <li><a href="/make-kots-great-again/wiki/wiki/scrum_meeting_mercredi_S12">Scrum Meeting Mercredi S12</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_lundi_S10">Scrum Meeting Lundi S10</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_mercredi_S10">Scrum Meeting Mercredi S10</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_lundi_S11">Scrum Meeting Lundi S11</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_mercredi_S11">Scrum Meeting Mercredi S11</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_lundi_S12">Scrum Meeting Lundi S12</a></li>
+            <li><a href="/scrum-meetings/scrum_meeting_mercredi_S12">Scrum Meeting Mercredi S12</a></li>
         </ul>
     </li>
     <li><a href="/make-kots-great-again/wiki/wiki/Debriefings-Coachings">Débriefing Coachings</a></li>
