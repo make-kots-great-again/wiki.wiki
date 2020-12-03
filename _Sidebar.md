@@ -21,7 +21,5 @@
     * [Morgan Valentin](https://github.com/make-kots-great-again/wiki/wiki/scrum-meetings/scrum_meeting_lundi_S12)
     * [Olivier Niyonkuru](https://github.com/make-kots-great-again/wiki/wiki/scrum-meetings/scrum_meeting_mercredi_S12)
 * [Débriefing Coachings](https://github.com/make-kots-great-again/wiki/wiki/Debriefings-Coachings)
-* [Liens](https://github.com/make-kots-great-again/wiki/wiki/Liens)
-* [Références](https://github.com/make-kots-great-again/wiki/wiki/References)
-
-* [Test](./rapports/Rapport-Sprint-1)
+* [Liens](Liens)
+* [Références](References)
