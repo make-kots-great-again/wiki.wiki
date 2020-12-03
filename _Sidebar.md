@@ -23,3 +23,5 @@
 * [Débriefing Coachings](https://github.com/make-kots-great-again/wiki/wiki/Debriefings-Coachings)
 * [Liens](https://github.com/make-kots-great-again/wiki/wiki/Liens)
 * [Références](https://github.com/make-kots-great-again/wiki/wiki/References)
+
+* [Test](./img/5_mock.png)
