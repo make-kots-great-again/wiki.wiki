@@ -233,7 +233,7 @@ Nous pourrions aussi faire en sorte de mieux documenter le code, pour que sa pri
 
 * Du côté Web :
     * Refactoring du code.
-* Correction des bugs.
+    * Correction des bugs.
     * modification des messages de retour du backend.
     * conversion des écritures en anglais vers le français.
     * Amélioration de la documentation du code.
