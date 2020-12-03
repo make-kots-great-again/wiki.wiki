@@ -24,4 +24,4 @@
 * [Liens](https://github.com/make-kots-great-again/wiki/wiki/Liens)
 * [Références](https://github.com/make-kots-great-again/wiki/wiki/References)
 
-* [Test](./img/5_mock.png)
+* [Test](./rapports-sprint/Rapport-Sprint-1.md)
