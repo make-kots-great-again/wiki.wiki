@@ -22,6 +22,8 @@ Platforme | Lien & Détails
 
 ### Bilan du Sprint
 
+Côté web, le sprint a été assez chargé, car il a fallu implémenter la page de la réserve, ainsi que les multiples fonctionnalités qui allait avec. Comme nous voulions implémenter un maximum des fonctionnalités de celle-ci avant la présentation, nous avons passé beaucoup de temps dessus. Globalement la programmation de cette page s'est passé correctement, moyennant la correction de quelques bugs. Au final, toutes les fonctionnalités n'ont pas pu être implémentées, mais la plupart des essentielles sont faites.
+
 Coté électronique, le sprint fu assez intense car un problème de réseau chez un membre du groupe entravait le bon fonctionnement du module. On pensait avoir fait des erreurs dans la programmation de celui-ci mais après de longues heures de débuggage, il s'est avéré que cela ne venait pas du module mais du firewall du réseau. Nous avons finalement échangé nos taches afin de travailler sur le module dans un réseau où celui-ci n'était pas bloqué par le firewall.
 
 Nous avons aussi complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait avant et celle qu'on a implémenté maintenant.
@@ -31,6 +33,7 @@ Nous avons aussi complètement revu notre système d'intégration continue. Voic
 ## Intégration continue
 
 **Intégration continue (avant) :**
+
 1. `PUSH` sur master déclenche un workflow `github-actions` :
    1. `build` du frontend
    2. `push` dans la branche master
@@ -185,6 +188,11 @@ Lien vers [clockify](https://clockify.me/shared/5fc7ff1358c3285b1a06b79a)
 
 Observation :
 
+* Petits problèmes avec les horaires de travail des membres du groupe.
+* Nécessité de beaucoup travailler pour obtenir un résultat correct pour la démo
+
+Nous pensions avoir un peu plus de temps pour avancer dans notre application (un sprint de plus). Nous avons donc dû mettre les bouchées double par rapport au sprint précédant pour finir les fonctionnalités principales dans les temps. Notre seul regret pour ce sprint final c'est de ne pas avoir pu implémenter toutes les fonctionnalitées prévues pour notre application. La quantité de travail était trop importante pour pouvoir mettre toutes nos idées en place. 
+
 Récapitulatif des **`points`** pour ce sprint :
 
 - Total de points prévus : **`243`**
@@ -192,9 +200,11 @@ Récapitulatif des **`points`** pour ce sprint :
 
 Nous pouvons estimer notre vélocité à environ **81,48%** durant le sprint 5.
 
+
+
 ---
 
-#### Notes Scrum Meeting
+#### Notes Scrum MeetingNous n'avons pu malheureusement pas implémenter toutes les fonctionnalités de notre application
 
 * Problèmes rencontrés : La plupart des problèmes que nous avons rencontrés lors de ce sprint étaient souvent dû au fait que nous reprennons de plus en plus le code des autres, et qu'il faut un peu de temps pour comprendre ce que les autres ont fait de leur côté. Nous avons aussi eu quelques soucis de communication entre les différents membres de l'équipe. Il faut que nous prévenions les autres membres quand des changements de nom d'attributs ou des modifications de la base de données sont faites au niveau du frontend.
 * Améliorations : Nous avons fait beaucoup plus de pair-programming durant ce sprint, surtout sur des parties critiques/compliqués du code. De plus, nous comprenons de plus en plus facilement le code écrit par les autres membres de l'équipe. 
