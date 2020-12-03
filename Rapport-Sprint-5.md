@@ -16,7 +16,7 @@
 Platforme | Lien & Détails
 ---------|----------|
  **Web** | https://kotsapp.herokuapp.com/ (Héberger sur Héroku)
- **Mobile** | [Make-kots-great-again.apk](https://github.com/make-kots-great-again/mobile/blob/master/release/make-kots-great-again_v1.apk) (***Version 1.0***)
+ **Mobile** | [Make-kots-great-again.apk](https://github.com/make-kots-great-again/mobile/blob/master/release/make-kots-great-again_v2.apk) (***Version 2.0***)
  **Electronique** | [Vidéo](https://www.youtube.com/watch?v=MRyMc7qnhNM&fbclid=IwAR0ariD-_xdMMduXAzQil11WMy_isJZu5U_sSJDhCNQbUQG96cy0OArouxk) de présentation du module électronique.
 
 
@@ -27,6 +27,11 @@ Côté web, le sprint a été assez chargé, car il a fallu implémenter la page
 Coté électronique, le sprint fu assez intense car un problème de réseau chez un membre du groupe entravait le bon fonctionnement du module. On pensait avoir fait des erreurs dans la programmation de celui-ci mais après de longues heures de débuggage, il s'est avéré que cela ne venait pas du module mais du firewall du réseau. Nous avons finalement échangé nos taches afin de travailler sur le module dans un réseau où celui-ci n'était pas bloqué par le firewall.
 
 Nous avons aussi complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait avant et celle qu'on a implémenté maintenant.
+
+Côté mobile, ce fut un spring intense également. Etant donné qu'on pensais qu'on aurait un sprint supplémentaire qui finalement n'a pas été le cas, on a dû faire un trie dans les fonctionnalités les plus importantes à mettre en place. 
+
+C'est le sprint où il y a eu le plus de nouvelles fonctionnalités (côté mobile).
+On a également une nouvelle release de l'application mobile (on est à la version 2).
 
 ---
 
