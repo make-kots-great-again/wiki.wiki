@@ -26,8 +26,9 @@ Coté électronique, le sprint fu assez intense car un problème de réseau chez
 
 Nous avons aussi complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait avant et celle qu'on a implémenté maintenant.
 
-Côté mobile, ce fut un spring intense également. Etant donné qu'on pensais qu'on aurait un sprint supplémentaire qui finalement n'a pas été le cas, on a dû faire un trie dans les fonctionnalités les plus importantes à mettre en place. C'est le sprint où il y a eu le plus de nouvelles fonctionnalités (côté mobile).
+Côté mobile, ce fut un spring intense également. Etant donné qu'on pensais qu'on aurait un sprint supplémentaire qui finalement n'a pas été le cas, on a dû faire un trie dans les fonctionnalités les plus importantes à mettre en place. 
 
+C'est le sprint où il y a eu le plus de nouvelles fonctionnalités (côté mobile).
 On a également une nouvelle release de l'application mobile (on est à la version 2).
 
 ---
