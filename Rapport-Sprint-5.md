@@ -213,9 +213,9 @@ Nous pouvons estimer notre vélocité à environ **81,48%** durant le sprint 5.
 
 Nous n'avons pu malheureusement pas implémenter toutes les fonctionnalités de notre application
 
-* Problèmes rencontrés : 
+* **Problèmes rencontrés** : 
    * La plupart des problèmes que nous avons rencontrés lors de ce sprint étaient souvent dû au fait que nous reprennons de plus en plus le code des autres, et qu'il faut un peu de temps pour comprendre ce que les autres ont fait de leur côté. Nous avons aussi eu quelques soucis de communication entre les différents membres de l'équipe. Il faut que nous prévenions les autres membres quand des changements de nom d'attributs ou des modifications de la base de données sont faites au niveau du frontend.
-* Améliorations : 
+* **Améliorations** : 
    * Nous avons fait beaucoup plus de pair-programming durant ce sprint, surtout sur des parties critiques/compliqués du code. De plus, nous comprenons de plus en plus facilement le code écrit par les autres membres de l'équipe. 
 
 Ainsi, pour éviter de rencontrer les problèmes de ce sprint, nous avons convenus de mettre un message sur notre groupe de discussion lorsque des changements, au niveau de l'API, risquent d'impacter le frontend et/ou le mobile.
