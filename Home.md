@@ -21,7 +21,7 @@ Description des problèmes rencontrer dans les communautaires :
     quoi ou ce qu’il faut acheter. Résultat parfois plus de PQ, du
     produit vaiselle manquant, ...
 
--   Manque d’originalité dans les repas $\rightarrow$ peu ou pas d’idées
+-   Manque d’originalité dans les repas ➡ peu ou pas d’idées
     dans les plats faciles à faire. Ce qui donne pas mal de redondance
     dans les repas commus. Et chercher une idée originale mais pas chers
     peu prendre du temps, il faut aussi s’adapter au régime alimentaire
