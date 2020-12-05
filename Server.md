@@ -4,7 +4,7 @@ dddd
 dddd
 ## Clean Architecture
 dddd
-## Heroku 
+## Web hosting service (Heroku)
 dddd
-## Github Actions
+## Github Actions / Continuous Integration (CI) 
 dddd
