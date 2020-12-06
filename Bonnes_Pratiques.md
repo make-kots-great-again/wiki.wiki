@@ -14,10 +14,10 @@ Toutes questions ou annonces sont faite dans les salons textuel approprié et al
 ## Linters 
 La mise en forme du code dépend fortement des configuration de l'éditeur de texte préféré de chaque développeur. Afin d'uniformiser tout cela, nous avons décider d'utiliser les linters suivant en fonction de technologies :
 
-**Frontend :** [TSLint](https://palantir.github.io/tslint/) (pré-installé avec Angular)
-**Backend :** [ESLint](https://eslint.org)
-**Mobile :** [Gradle Lint](https://github.com/nebula-plugins/gradle-lint-plugin)
-**Electronics :** [C/C++ Auto-formatter](https://code.visualstudio.com/docs/languages/cpp)
+- **Frontend :** [TSLint](https://palantir.github.io/tslint/) (pré-installé avec Angular)
+- **Backend :** [ESLint](https://eslint.org)
+- **Mobile :** [Gradle Lint](https://github.com/nebula-plugins/gradle-lint-plugin)
+- **Electronics :** [C/C++ Auto-formatter](https://code.visualstudio.com/docs/languages/cpp)
 
 Nous avons également mis en place un Github-Action ([voir ici](https://github.com/make-kots-great-again/web/blob/sprint-6/.github/workflows/Linting.yml)) pour la partie `web` qui, lors de chaque `push` (peu importe la branche), applique les règles lint au code et met à jour les fichiers modifiés. Ainsi tout le code sur le répository distant (Github) est toujours linté correctement. 
 
