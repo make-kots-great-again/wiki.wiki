@@ -8,10 +8,6 @@
   * [US-Web](#us-web)
   * [US-Mobile](#us-mobile)
   * [US-Electronique](#us-electronique)
-- Users-Stories détaillées
-  * [Web](#web)
-  * [Mobile](#mobile)
-  * [Electronique](#electronique)
 
 ---
 
@@ -47,17 +43,17 @@
 
 14. (**US 19**) : En tant qu’admin d’un groupe j’aimerais pouvoir désigner un nouvel admin afin de permettre à un autre utilisateur du groupe de devenir le nouvel admin.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 15. (**US 20**) : En tant qu’admin d’un groupe j’aimerais pouvoir supprimer celui-ci afin de pouvoir l’enlever de mes groupes personnels lorsque celui-ci n’a plus d’utilité.
 
 16. (**US 21**) : En tant qu’utilisateur j’aimerais pouvoir modifier la position d’un élément (drag&drop et pour tout type de liste) afin de trier une liste avant de faire mes courses.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 17. (**US 22**) : En tant que visiteurs j’aimerais avoir accès à des informations afin de pouvoir contacter les web-masters.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
     
 18. (**US 23**) : En tant qu'utilisateur connecté j’aimerais avoir accès à une **page réserve** propre à chaque groupe afin de pouvoir y consulter l'ensemble des produits se trouvant dans la réserve commun au groupe et de pouvoir y faire une gestion de la réserve. (La réserve peut être vu comme étant le stock de produit pour un magasin)
     
@@ -71,11 +67,11 @@
 
 23. (**US 28**) : En tant qu'utilisateur connecté j’aimerais que les articles se trouvant de la **vue de gestion** de la *page réserve* soient automatiquement ajoutés à la réserve 24h après l'ajout de ceux-ci afin de ne pas devoir obligatoirement les confirmer manuellement.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 24. (**US 29**) : En tant qu'utilisateur connecté j’aimerais, dans la *page réserve*, dans la **vue de gestion**, avoir un bouton **tout configuration** afin de pouvoir modifier le temps d'ajout automatique des produits dans la réserve.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 25. (**US 30**) : En tant qu'utilisateur, j'aimerais pouvoir générer un code barre unique pour mon groupe, afin de pouvoir lier celui-ci au module électronique.
 
@@ -85,15 +81,15 @@
 
 28. (**US 33**) : En tant qu'utilisateur du module électronique, j'aimerais que, lorsque mon module est lié à un groupe, les produits scannés soient ajoutés à la réserve de ce groupe afin de profiter des fonctionnalités de l'interface web.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 29. (**US 34**) : En tant qu'utilisateur, j'aimerais pouvoir ajouter des produits "commun" à mes listes de courses afin d'indiquer quel produit doivent être acheter pour le commun.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 30. (**US 35**) : En tant qu'utilisateur, j'aimerais pouvoir différencier les produits individuels des produits communs dans les listes de courses afin de choisir plus facilement ce que je dois acheter.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 31. (**US 36**) : En tant qu'utilisateur, j'aimerais pouvoir créer mes propres produits afin de les ajouter à mes liste de courses.
 
@@ -103,19 +99,19 @@
 
 34. (**US 39**) : En tant qu'utilisateur j'aimerais pouvoir rechercher de manière efficaces un produits afin de le trouver plus facilement.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 35. (**US 40**) : En tant que visiteur j'aimerais recevoir un mail de confirmation une fois que je me suis inscrit afin de pouvoir être certain que mon inscription a été validée.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 36. (**US 41**) : En tant qu'utilisateur j'aimerais qu'un email soit envoyé à un autre utilisateur afin de l'inviter dans mon groupe.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 37. (**US 42**) : En tant qu'utilisateur j'aimerais recevoir une notification lorsque un autre utilisateur m'a envoyé une invitation pour rejoindre un groupe afin d'en être averti sur le site web.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 ---
 
@@ -139,7 +135,7 @@
 
 9. (**US M8 Bis**) : En tant qu'utilisateur j’aimerais pouvoir ajouter un produit non existant dans la db dans une liste afin de la remplir.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 10. (**US M9**) : En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
 
@@ -157,7 +153,7 @@
 
 17. (**US M16**) : En tant qu'utilisateur, j'aimerais pouvoir ajouter un produit à la réserve via la caméra de mon gsm (utilisé en tant que scanner de code barre) afin d'ajouter les produits que je souhaite à la réserve.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 18. (**US M17**) : En tant qu'utilisateur, j'aimerais pouvoir retirer tous les éléments de la liste courante, c'est à dire de ne pas ajouter ces éléments à la réserve, afin de juste ajouter les éléments que je désire.
 
@@ -165,7 +161,7 @@
 
 20. (**US M19**) : En tant qu'utilisateur, j'aimerais pouvoir changer l'ordre des éléments de la liste afin de les mettres dans l'ordre que je souhaite.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 ---
 
@@ -177,7 +173,7 @@
 
 3. (**US E3**) : En tant qu'utilisateur j'aimerais avoir un indicateur de connection afin de m'assurer que celui-ci est bien connecté à internet.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 4. (**US E4**) : En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'identification de mon groupe afin de lier le module électronique à ce groupe. 
 
@@ -185,7 +181,7 @@
 
 6. (**US E6**) : En tant qu'utilisateur j'aimerais pouvoir voir que le module électronique est prêt à scanner un nouveau produit afin d'être sur qu'il soit fonctionnel.
 
-    * > US Non implémentée.
+    * > ***US Non implémentée.***
 
 7. (**US E7**) : En tant qu'utilisateur j'aimerais pouvoir scanner le code barre d'un produit afin de pouvoir l'identifier avant de l'ajouter ou l'enlever de ma **réserve** virtuelle.
 
