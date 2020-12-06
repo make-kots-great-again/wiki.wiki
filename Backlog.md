@@ -11,6 +11,8 @@
 
 ---
 
+NOTE : Le backlog est trié par ***ordre de création*** des User Stories.
+
 ## User-Stories
 
 ### US-Web
