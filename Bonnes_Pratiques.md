@@ -19,6 +19,6 @@ La mise en forme du code dépend fortement des configuration de l'éditeur de te
 **Mobile :** [Android Lint](https://developer.android.com/studio/write/lint)
 **Electronics :** [C/C++ Auto-formatter](https://code.visualstudio.com/docs/languages/cpp)
 
-Nous avons également mis en place un Github-Action pour la partie `web` qui, lors de chaque `push` (peu importe la branche), applique les règles lint au code et met à jour les fichiers modifiés. Ainsi tout le code sur le répository distant (Github) est toujours linté correctement. 
+Nous avons également mis en place un Github-Action ([voir ici](https://github.com/make-kots-great-again/web/blob/sprint-6/.github/workflows/Linting.yml)) pour la partie `web` qui, lors de chaque `push` (peu importe la branche), applique les règles lint au code et met à jour les fichiers modifiés. Ainsi tout le code sur le répository distant (Github) est toujours linté correctement. 
 
 ![Web_linting](img/Web_linting.png)
