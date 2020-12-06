@@ -4,14 +4,14 @@
 
 //TODO - 10 décembre
 
-- [ ] 1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger (//TODO EVERYONE - Morgan)
+- [ ] [1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](Bugs) (//TODO EVERYONE - Morgan
 - [ ] 1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers (//TODO EVERYONE - Emile)
 - [X] [2.1 Description du projet](Description-projet)
 - [ ] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog) (//TODO JUSTIFIER - modifier //Morgan)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
 - [ ] 2.6 La listes des technologies utilisées et intégrées dans votre projet (//TODO Edwin)
 - [ ] 2.7 documentation et schémas (//TODO Louis - Martin)
-- [ ] 3 Le lien vers les rétrospectives réalisées (//TODO Morgan)
+- [X] [3 Le lien vers les rétrospectives réalisées](Retrospectives)
 - [ ] 3.2 Explication de la façon dont vous avez utilisé git (//TODO - Louis) 
 - [X] [3.3 lien trello](https://trello.com/b/i9E8e5WZ/projet-dintégration) 
 - [ ] [3.4 liens clockify vers graphes pertinents](Clockify) (//TODO Louis)
