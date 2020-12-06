@@ -7,7 +7,7 @@
 - [ ] [1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](Bugs) (//TODO EVERYONE - Morgan
 - [ ] 1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers (//TODO EVERYONE - Emile)
 - [X] [2.1 Description du projet](Description-projet)
-- [ ] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog) (//TODO JUSTIFIER - modifier //Morgan)
+- [X] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog) (//TODO JUSTIFIER - modifier //Morgan)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
 - [ ] 2.6 La listes des technologies utilisées et intégrées dans votre projet (//TODO Edwin)
 - [ ] 2.7 documentation et schémas (//TODO Louis - Martin)
