@@ -10,7 +10,7 @@ dddd
 - web
 - db
 
-## Github Actions / Continuous Integration (CI) 
+## Github Actions / Intégration Continue (CI) 
 Comme expliqué ci-dessus, nous hébergeons notre site-web ainsi que notre base de données sur Heroku. Initialement nous avions configuré manuellement l'application Heroku (variables d'environnement, lien vers le repository-github, ...) et celle-ci surveillait notre répository Github afin de déployer notre application lors d'un push dans la master. Lors de le mise en place de l'intégration continue avancée (ajout des tests, ...), nous nous sommes vites rendu comptes des désavantages que que notre méthode procurait. Nous avons dès lors complètement revu notre système d'intégration continue. Voici un comparatif de la méthode qu'on utilisait initialement et celle qu'on a utilisé pour les 2 derniers sprints.
 
 **Intégration continue (avant) :**

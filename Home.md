@@ -17,7 +17,7 @@
 - [ ] [3.4 liens clockify vers graphes pertinents](Clockify) (//TODO Louis)
 - [X] [3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé](Bonnes_Pratiques)
 - [X] [4.3 Lien vers documentation de l'API](https://make-kots-great-again.github.io/web/)
-- [ ] [4.8 Explications de ce qui a été réalisé pour la configuration serveur](Server) (//TODO Martin)
+- [ ] [4.8 Explications de ce qui a été réalisé pour la configuration serveur](Server) (//TODO Daniel)
 - [ ] 5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place  (//TODO Daniel ??)
 - [ ] [6.1-2-3 Explications de ce qui a été réalisé pour les tests](Tests&Security) (//TODO Daniel - Martin)
 - [ ] [7.1-2-3 Explications de ce qui a été réalisé pour la sécurité](Tests&Security) (//TODO Daniel)
