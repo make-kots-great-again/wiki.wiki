@@ -20,7 +20,7 @@ Lors de l’implémentation de cette architecture dans notre projet, il existe d
 
 ## Docker 
 
-Nous avons utilisé **Docker** dans notre projet pour pouvoir travailler avec la team mobile car ils communiquent régulièrement avec l'api. Le backend et la base de données sont **_`dockerized`_**. Voici le [docker-compose.yml](https://github.com/make-kots-great-again/web/blob/master/docker-compose.yml "docker-compose.yml")
+Nous avons utilisé **Docker** dans notre projet pour pouvoir travailler avec la team mobile car ils communiquent régulièrement avec l'api. Le backend et la base de donnée sont **_`dockerized`_**. Voici le [docker-compose.yml](https://github.com/make-kots-great-again/web/blob/master/docker-compose.yml "docker-compose.yml")
 
 ## Serveur Discord
 Afin de faciliter l'organisation générale, les réunions, et la communication entre les différents développeurs, bous avons créé un serveur discord dédié à ce projet. (Vous trouverez la structure de celui-ci ci-dessous)
