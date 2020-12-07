@@ -65,7 +65,7 @@ To achieve that we used a npm library **`Bcrypt`**. Bcrypt allows us to choose t
 
 2. **Website only available via HTTPS**
 
-If a website accepts a connection through HTTP and redirects to HTTPS, visitors may initially communicate with the non-encrypted version of the site before being redirected, if, for example, the visitor types `http://devwebapp.herokuapp.com` or even just `devwebapp.herokuapp.com`. This creates an opportunity for a man-in-the-middle attack. The redirect could be exploited to direct visitors to a malicious site instead of the secure version of the site.
+If a website accepts a connection through HTTP and redirects to HTTPS, visitors may initially communicate with the non-encrypted version of the site before being redirected, if, for example, the visitor types `https://kotsapp.herokuapp.com/home` or even just `https://kotsapp.herokuapp.com`. This creates an opportunity for a man-in-the-middle attack. The redirect could be exploited to direct visitors to a malicious site instead of the secure version of the site.
 
 We added the HTTP `Strict-Transport-Security` header that informs the browser that it should never load a site using HTTP and should automatically convert all attempts to access the site using HTTP to HTTPS requests instead. Once a browser sees this header, it will only visit the site over HTTPS for the next 60 days:
 
@@ -83,7 +83,7 @@ app.use(helmet.hsts({
 
 - **The attack**
 
-When you visit a URL, your browser has to look up the domain’s IP address. For example, it has to resolve devwebapp.herokuapp.com to 93.184.216.34. This process is called DNS.
+When you visit a URL, your browser has to look up the domain’s IP address. For example, it has to resolve https://kotsapp.herokuapp.com to 93.184.216.34. This process is called DNS.
 
 Browsers can start these DNS requests before the user even clicks a link or loads a resource from somewhere. This improves performance when the user clicks the link, but has privacy implications for users. It can appear as if a user is visiting things they aren’t visiting.
 
