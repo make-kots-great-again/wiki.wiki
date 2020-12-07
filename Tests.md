@@ -62,7 +62,7 @@ Istanbul is a great JavaScript test coverage tool that helped us add some covera
 
 **Step 2**: Run `docker-compose up -d` while in the root directory
 
-**Step 3**: Run `npm run cover:unit:nyc` which runs all backend integration tests.
+**Step 3**: Run `npm run cover:unit:nyc` which runs all backend unit tests.
 
 **Step 3**: Create a testing database and connect to it if the app is running in a testing environment.
 
@@ -151,4 +151,5 @@ It's important to note that Puppeteer is not a testing tool. It doesn't come wit
 
 ## Continuous Integration
 
-The tests are also executed during a `push` in the master branch and this within our pipeline of continuous integration. If all the tests do not pass, the code is not deployed to production. For more information see [Configuration-Server] (Server).
+The tests are also executed during a `push` in the master branch and this within our pipeline of continuous integration. If all the tests do not pass, the code is not deployed to production. For more information see [here](https://github.com/make-kots-great-again/wiki/wiki/Server "C/I test info")
+
