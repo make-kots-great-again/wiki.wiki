@@ -9,7 +9,7 @@
 - [X] [2.1 Description du projet](Description-projet)
 - [X] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
-- [ ] 2.6 La listes des technologies utilisées et intégrées dans votre projet (//TODO Edwin)
+- [x] 2.6 La listes des technologies utilisées et intégrées dans votre projet (//TODO Edwin)
 - [ ] 2.7 documentation et schémas (//TODO Louis - Martin)
 - [X] [3 Le lien vers les rétrospectives réalisées](Retrospectives)
 - [ ] 3.2 Explication de la façon dont vous avez utilisé git (//TODO - Louis) 
