@@ -10,6 +10,7 @@
 6. [Cross Site Scripting](#Cross-Site-Scripting)
 7. [Strict Transport Security](#Strict-Transport-Security) 
 8. [X Frame Options](#X-Frame-Options)
+9. [Insufficient Logging And Monitoring](#Insufficient-Logging-And-Monitoring)
 
 ---
 
