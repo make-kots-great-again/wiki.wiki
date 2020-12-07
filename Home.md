@@ -15,7 +15,7 @@
 - [ ] 3.2 Explication de la façon dont vous avez utilisé git (//TODO - Louis) 
 - [X] [3.3 lien trello](https://trello.com/b/i9E8e5WZ/projet-dintégration) 
 - [ ] [3.4 liens clockify vers graphes pertinents](Clockify) (//TODO Louis)
-- [X] [3.6 Règles de bonne pratiques que vous avez décidées, nom du linter utilisé](Bonnes_Pratiques)
+- [X] [3.6 Règles de bonne pratiques que vous avez décidées](Bonnes_Pratiques)
 - [X] [4.3 Lien vers documentation de l'API](https://make-kots-great-again.github.io/web/)
 - [ ] [4.8 Explications de ce qui a été réalisé pour la configuration serveur](Server) (//TODO Daniel)
 - [ ] 5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place  (//TODO Daniel ??)
