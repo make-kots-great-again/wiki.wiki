@@ -268,6 +268,13 @@ app.use(helmet.frameguard({ action: 'sameorigin' }))
 ```
 This will prevent anyone from putting the page in an iframe unless it’s on the same origin. That generally means that we can put our own pages in iframes, but nobody else can.
 
+## Insufficient Logging And Monitoring
+
+This helps the us detect easily where and when something went wrong which saves a lot time. We set up as well an **_uptimerobot_** to monitor our website and send us a message just in case the website went down. 
+
+<h1 align="center">
+    <a><img width="1025" height="962" src="./img/monitor.PNG" alt="monitor" /></a>
+</h1>
 
 ## References
 
