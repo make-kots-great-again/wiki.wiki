@@ -4,14 +4,14 @@
 
 ## Web - Frontend
 
-- Langage : HTML, CSS, JavaScript, TypeScript
 - Framework: Angular
+- Framework CSS: Bootstrap
 
 ---
 
 ## Web - Backend
 
-- Base de données : Postgre
+- Base de données : Postgres
 - Langage : Node.js
 
 ---
@@ -36,7 +36,7 @@
 - Discord
 - Trello
 - CLockify
-- github
+- Github
 
 ---
 
