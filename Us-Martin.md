@@ -86,6 +86,17 @@
 - En tant qu'utilisateur je peux modifier ces données.
 - En tant qu'utilisateur je peux modifier mon mot de passe. 
 
+#### Tests: 
+
+**Backend :**
+![BEnd_UserService_UTests](img/BEnd_UserService_UTests.png)
+![BEnd_Routes_ITests](img/BEnd_Routes_ITests.png)
+
+**Fronted :**
+![FEnd_ProfileComp_UTests](img/FEnd_ProfileComp_UTests.png)
+![FEnd_ProfileService_UTests](img/FEnd_ProfileService_UTests.png)
+![FEnd_QrGen_UTests](img/FEnd_QrGen_UTests.png)
+
 ---
 
 ### Liens utiles :
