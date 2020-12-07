@@ -1,5 +1,9 @@
 # Configurations Serveur
 
+On a **Node.js** en backend et nous avons décidé d'utiliser **Express** comme serveur. Express le framework d'application Web gratuit et open-source Node.js. Construit sur le [httpmodule](https://nodejs.org/api/http.html) intégré Node.js , Express nous aide à configurer le routage et gère le cycle de demande / réponse. Express (et les autres frameworks Web de l'écosystème Node.js) rend le développement et la maintenance d'un serveur Web beaucoup plus convivial que de le faire à l'aide des utilitaires intégrés Node.js.
+
+L'écosystème pris en charge par la communauté autour d'Express fournit d'innombrables extensions sous forme de **middleware** pour ajouter tout type de fonctionnalité comme les id des requêtes, le module [passport](http://www.passportjs.org/) pour gérer l'authentication etc...
+
 ## Web hosting service (Heroku)
 
 La mise en production se déroule sur les serveurs d'Heroku, une plateforme en tant que service (PaaS) permettant de déployer des applications sur le Cloud très facilement. Heroku se base sur le contenu de notre projet pour configurer les serveurs.
