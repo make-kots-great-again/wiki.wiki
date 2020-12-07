@@ -276,4 +276,7 @@ This will prevent anyone from putting the page in an iframe unless it’s on the
 - https://www.cloudflare.com/learning/security/what-is-web-application-security/
 - https://github.com/helmetjs/helmet
 - https://scotthelme.co.uk/ 
+- https://www.guru99.com/web-security-vulnerabilities.html
+- https://www.ptsecurity.com/ww-en/analytics/web-vulnerabilities-2020/
+- https://securityboulevard.com/2020/11/top-10-web-application-vulnerabilities-and-how-to-mitigate-them/
 
