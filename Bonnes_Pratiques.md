@@ -8,7 +8,7 @@ Nous avons dès lors, en plus de git/github et du workflow en feature-branch & d
 
 Une application composée de code sale/mal organisé peut très bien fonctionner. Le problème se posera le jour où elle ne fonctionnera plus, où l’infrastructure l’hébergeant changera, ou bien où elle devra évoluer. Le temps gaspillé et les ressources nécessaires à l’analyse du code, à son nettoyage ou à sa réécriture seront à même de mettre en péril le projet, voire même l’entreprise dans les cas les plus graves.
 
-Un code propre assurera la qualité et la stabilité de l’application. On mesure la stabilité d’une application ou d’un logiciel au coût de l’ajout d’une fonctionnalité qui reste stable dans le temps. Avec un code mal organisé et mal écrit, la dette technique va s’accumuler et l’application deviendra de plus en plus complexe à faire évoluer. La Clean Architecture fait le point sur les bonnes pratiques de développement permettant d’aboutir à un code source de qualité, clair, bien construit et organisé, testé et par conséquent maintenable et évolutif.
+Avoir un code propre assurera la qualité et la stabilité de l’application. On mesure la stabilité d’une application ou d’un logiciel au coût de l’ajout d’une fonctionnalité qui reste stable dans le temps. Avec un code mal organisé et mal écrit, la dette technique va s’accumuler et l’application deviendra de plus en plus complexe à faire évoluer. La Clean Architecture fait le point sur les bonnes pratiques de développement permettant d’aboutir à un code source de qualité, clair, bien construit et organisé, testé et par conséquent maintenable et évolutif.
 
 Lors de l’implémentation de cette architecture dans notre projet, il existe des règles ayant toutes pour maître-mot « l’indépendance » qu'on a du respecter : 
 
