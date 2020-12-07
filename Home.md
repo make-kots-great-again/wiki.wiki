@@ -19,7 +19,7 @@
 - [X] [4.3 Lien vers documentation de l'API](https://make-kots-great-again.github.io/web/)
 - [ ] [4.8 Explications de ce qui a été réalisé pour la configuration serveur](Server) (//TODO Daniel)
 - [ ] 5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place  (//TODO Daniel ??)
-- [ ] [6.1-2-3 Explications de ce qui a été réalisé pour les tests](Tests&Security) (//TODO Daniel)
+- [ ] [6.1-2-3 Explications de ce qui a été réalisé pour les tests](Tests) (//TODO Daniel)
 - [ ] [7.1-2-3 Explications de ce qui a été réalisé pour la sécurité](Tests&Security) (//TODO Daniel)
 - [ ] 7.4 Outil et compte-rendu pour tester la sécurité du site (//TODO Daniel)
 - [ ] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr) (//TODO Daniel - Louis)
