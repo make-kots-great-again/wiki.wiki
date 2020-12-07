@@ -77,3 +77,8 @@ En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afi
 ### Tests mis en place
 
 ---
+
+### Liens
+
+- [Carte Trello](https://trello.com/c/MopHvPcT)
+- [deleteProductPopup.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/main/java/com/morgan/make_kots_great_again/deleteProductPopup.java)
