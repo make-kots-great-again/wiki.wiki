@@ -12,7 +12,7 @@ Avoir un code propre assurera la qualité et la stabilité de l’application. O
 
 Lors de l’implémentation de cette architecture dans notre projet, il existe des règles ayant toutes pour maître-mot « l’indépendance » qu'on a du respecter : 
 
-- Être **indépendante des frameworks** : les frameworks et librairies doivent être des outils, sans pour autant vous contraindre. 
+- Être **indépendante des frameworks** : les frameworks et librairies doivent être des outils, sans pour autant nous contraindre. 
 - Être **testable** indépendamment : les tests doivent pouvoir être réalisés sans éléments externes (interface utilisateur, base de données ...)
 - Être **indépendante de l’interface utilisateur** : l’interface utilisateur doit pouvoir changer de forme (console, interface web ...)
 - Être **indépendante de la base de données** : il doit être possible de changer de SGBD.
