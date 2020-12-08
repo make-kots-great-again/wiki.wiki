@@ -48,7 +48,7 @@ We go through each section to see how to interpret these scores.
   </a>
 </h3>
 
-The above is the performance scorecard, which is composed of six metrics:
+The above is the performance scorecard, which is made up of six metrics:
 
 - **First Contentful Paint**: It marks the time at which the first text or image is painted.
 - **Speed Index**: It shows how quickly the contents of a page are visibly populated.
