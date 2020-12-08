@@ -118,6 +118,8 @@ Same tools as used in unit tests were used for integration tests.
 
 - `npm test:e2e` - switchs to a testing environment and then runs all e2e tests & uses **mochawesome** as a custom reporter
 
+### E2E Tests Report
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/5678df6f-cbba-4ad4-b24f-658f617704ad/deploy-status)](https://app.netlify.com/sites/e2e-tests/deploys)
 
 E2E tests report available [here](https://e2e-tests.netlify.app/ "e2e tests")
