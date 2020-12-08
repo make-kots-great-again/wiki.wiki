@@ -70,12 +70,13 @@ This is a list of passed audits:
 </h3>
 
 The above is the best practices scorecard, which checks opportunities to improve the overall code health of webpages.
-It points out two issues: Some cross-origin destinations are unsafe, and there are a number of browser errors.
+It points out one issue: Missing source maps for large first-party JavaScript.
+
 The passed audits show what other things are verified against best practices:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse5.png" width="640" height="700" alt="security report">
+    <img src="./img/lighthouse5.png" width="660" height="700" alt="security report">
   </a>
 </h3>
 
