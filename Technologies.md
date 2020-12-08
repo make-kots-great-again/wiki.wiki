@@ -4,7 +4,7 @@
 
 ## Web - Frontend
 
-- Framework: Angular
+- Framework: Angular 10
 
   > * NgRx
   > * RxJS
