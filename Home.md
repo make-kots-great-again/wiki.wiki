@@ -21,7 +21,7 @@
 - [ ] 5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place  (//TODO Daniel ??)
 - [ ] [6.1-2-3 Explications de ce qui a été réalisé pour les tests](Tests) (//TODO Daniel)
 - [ ] [7.1-2-3 Explications de ce qui a été réalisé pour la sécurité](Security) (//TODO Daniel)
-- [ ] [7.4 Outil et compte-rendu pour tester la sécurité du site](Security Tools) (//TODO Daniel)
+- [ ] [7.4 Outil et compte-rendu pour tester la sécurité du site](Security-Tools) (//TODO Daniel)
 - [ ] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr) (//TODO Daniel - Louis)
 - [ ] ~~8.1 (optionnel) modèle financier de votre projet~~
 - [ ] 9.1  Outil et compte-rendu pour tester l'accessibilité du site (//TODO Daniel)
