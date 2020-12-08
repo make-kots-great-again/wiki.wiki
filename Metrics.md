@@ -1,6 +1,6 @@
 ## Lighthouse
  
-Lighthouse is a website audit tool that run web pages through a series of audits and tests.
+Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time etc...).
 
 <h3 align="center">
   <a>
@@ -16,7 +16,42 @@ It generates separate scores for different aspects on a web page, like:
 * performance
 * PWA
 
-In other words: it evaluates precisely the factors with the strongest impact on the user experience (page load time etc...).
+The scores are colored according to these ranges:
+- 0 - 49 (red): Poor
+- 50 - 89 (orange): Needs improvement
+- 90 - 100 (green): Good
+
+To provide a good user experience, it's often advised to strive for a score above 90.
+
+We go through each section to see how to interpret these scores.
+
+## Performance score
+
+<h3 align="center">
+  <a>
+    <img src="./img/lightHouse.PNG" width="820" height="260" alt="security report">
+  </a>
+</h3>
+
+
+## Accessibility score
+
+## Best practices score
+
+## SEO score
+
+## PWA Score
+
+
+
+
+
+
+
+
+
+
+
 
 ## Lighthouse Report
 
