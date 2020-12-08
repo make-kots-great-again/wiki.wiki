@@ -30,9 +30,9 @@
 
 ## Mobile
 
-- Langage : Java, XML
-- Builds : Gradle
-- Plateforme : Android
+- Langage: Java, XML
+- Build tool: Gradle
+- Plateforme: Android
 
 ---
 
