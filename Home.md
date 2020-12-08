@@ -5,7 +5,7 @@
 //TODO - 10 décembre
 
 - [ ] 1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger (//TODO EVERYONE - Morgan)
-- [ ] 1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers (//TODO EVERYONE - Emile)
+- [x] [1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](Rapport_de_groupe)
 - [X] [2.1 Description du projet](Description-projet)
 - [ ] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog) (//TODO JUSTIFIER - modifier //Morgan)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
