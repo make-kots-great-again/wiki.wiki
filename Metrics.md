@@ -119,7 +119,7 @@ The image below is the progressive web app scorecard, which provides insights an
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse8.png" width="800" height="790" alt="security report">
+    <img src="./img/lighthouse8.png" width="800" height="830" alt="security report">
   </a>
 </h3>
 
