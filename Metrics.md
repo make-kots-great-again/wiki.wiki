@@ -50,12 +50,12 @@ We go through each section to see how to interpret these scores.
 
 The above is the performance scorecard, which is composed of six metrics:
 
-- First Contentful Paint: It marks the time at which the first text or image is painted.
-- Speed Index: It shows how quickly the contents of a page are visibly populated.
-- Largest Contentful Paint: It marks the time at which the largest text or image is painted.
-- Time to Interactive: It is the amount of time it takes for the page to become fully interactive.
-- Total Blocking Time: It is the sum of all time periods between First Contentful Paint and Time to Interactive.
-- Cumulative Layout Shift: It measures the movement of visible elements within the viewport.
+- **First Contentful Paint**: It marks the time at which the first text or image is painted.
+- **Speed Index**: It shows how quickly the contents of a page are visibly populated.
+- **Largest Contentful Paint**: It marks the time at which the largest text or image is painted.
+- **Time to Interactive**: It is the amount of time it takes for the page to become fully interactive.
+- **Total Blocking Time**: It is the sum of all time periods between First Contentful Paint and Time to Interactive.
+- **Cumulative Layout Shift**: It measures the movement of visible elements within the viewport.
 
 
 ## Accessibility score
