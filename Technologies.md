@@ -29,7 +29,7 @@
 
 ---
 
-## Electronique
+## Electronics
 
 - Langage : C++
 - Plateforme : Arduino
