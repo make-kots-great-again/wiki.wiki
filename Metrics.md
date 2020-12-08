@@ -1,1 +1,14 @@
-dddd
+## ## Lighthouse 
+
+
+<h1 align="center">
+  <a>
+    <img src="./img/lightHouse.PNG" width="800" height="260" alt="security report">
+  </a>
+</h1>
+
+## Lighthouse Report
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/aabf3813-34ac-41ac-9281-e0755ea5e502/deploy-status)](https://app.netlify.com/sites/lighthouse-metrics/deploys)
+
+Lighthouse report available [here](https://lighthouse-metrics.netlify.app/ "lighthouse report")
