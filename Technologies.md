@@ -23,7 +23,7 @@
 
 ## Database
 
-- Base de données : PostgreSQL
+- SGBD: PostgreSQL
 - ORM: Sequelize 
 - Migrations: Sequelize CLI
 
