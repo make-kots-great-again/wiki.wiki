@@ -4,7 +4,7 @@ Lighthouse is a website audit tool that run web pages through a series of audits
 
 <h3 align="center">
   <a>
-    <img src="./img/lightHouse.PNG" width="800" height="290" alt="security report">
+    <img src="./img/lightHouse.PNG" width="800" height="260" alt="security report">
   </a>
 </h3>
 
