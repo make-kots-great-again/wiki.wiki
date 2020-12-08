@@ -1,3 +1,18 @@
+---
+
+## Table of contents
+ 
+1. [Lighthouse](#Lighthouse)
+2. [Performance score](#Performance-score)
+3. [Accessibility score](#Accessibility-score)
+4. [Best practices score](#Best-practices-score)
+5. [SEO score](#SEO-score)
+6. [CPWA score](#PWA-score)
+7. [Lighthouse report](#Lighthouse-report) 
+
+---
+
+
 ## Lighthouse
  
 Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time etc...).
@@ -98,9 +113,9 @@ These are criteria used by Lighthouse:
   </a>
 </h3>
 
-## PWA Score
+## PWA score
 
-The above is the progressive web app scorecard, which provides insights and feedback on a web app for PWA features. It provides a set of metrics to help build a PWA for the full application-like experience.
+The image below is the progressive web app scorecard, which provides insights and feedback on a web app for PWA features. It provides a set of metrics to help build a PWA for the full application-like experience.
 
 <h3 align="center">
   <a>
@@ -109,13 +124,7 @@ The above is the progressive web app scorecard, which provides insights and feed
 </h3>
 
 
-
-
-
-
-
-
-## Lighthouse Report
+## Lighthouse report
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/aabf3813-34ac-41ac-9281-e0755ea5e502/deploy-status)](https://app.netlify.com/sites/lighthouse-metrics/deploys)
 
