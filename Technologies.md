@@ -11,8 +11,13 @@
 
 ## Web - Backend
 
-- Base de données : Postgres
-- Langage : Node.js
+- Langage : JavaScript 
+- Runtime Environment : Node JS
+- Web Framework : Express.js
+
+## Database
+
+- Base de données : PostgreSQL
 
 ---
 
