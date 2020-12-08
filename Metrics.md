@@ -45,6 +45,22 @@ The above is the performance scorecard, which is composed of six metrics:
 
 ## Accessibility score
 
+The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows two ARIA improvement recommendations and one suggestion for contrast colors.
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse2.png" width="680" height="480" alt="security report">
+  </a>
+</h3>
+
+This is a list of passed audits:
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse3.png" width="680" height="480" alt="security report">
+  </a>
+</h3>
+
 ## Best practices score
 
 ## SEO score
