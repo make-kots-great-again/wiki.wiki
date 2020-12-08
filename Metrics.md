@@ -29,7 +29,7 @@ We go through each section to see how to interpret these scores.
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse1.png" width="600" height="700" alt="security report">
+    <img src="./img/lighthouse1.png" width="680" height="700" alt="security report">
   </a>
 </h3>
 
