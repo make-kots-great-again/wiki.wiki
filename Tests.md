@@ -19,7 +19,7 @@ Here is some useful commands to setup a test environoment:
 
 ### Useful Commands
 
-- `npm run test:db:setup` - switchs to a test environoment and drops an existing `testing database` then create it & finally run all migrations.
+- `npm run test:db:setup` - switchs to a test environoment and drops an existing `testing database` then create it & finally runs all migrations.
 
 ## Unit Tests
  
