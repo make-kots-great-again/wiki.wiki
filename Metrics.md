@@ -64,7 +64,7 @@ The image below is the accessibility scorecard, which displays accessibility opp
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse2.png" width="570" height="480" alt="security report">
+    <img src="./img/lighthouse2.png" width="570" height="420" alt="security report">
   </a>
 </h3>
 
