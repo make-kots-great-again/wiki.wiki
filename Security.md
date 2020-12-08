@@ -14,16 +14,6 @@
 
 ---
 
-
-## Security Report Summary by [securityheaders.com](https://securityheaders.com "security report")
-
-
-<h1 align="center">
-  <a>
-    <img src="./img/security headers.jpg" width="780" height="260" alt="security report">
-  </a>
-</h1>
-
 ## Sensitive Data Exposure
 
 As the name suggests, this security threat occurs when the web application doesn’t adequately protect sensitive information like session tokens, passwords, banking information, location, health data, or any other similar crucial data whose leak can be critical for the user.
