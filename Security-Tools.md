@@ -3,6 +3,6 @@
 
 <h1 align="center">
   <a>
-    <img src="./img/security headers.jpg" width="800" height="200" alt="security report">
+    <img src="./img/security headers.jpg" width="750" height="200" alt="security report">
   </a>
 </h1>
