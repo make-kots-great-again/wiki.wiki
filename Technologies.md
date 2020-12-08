@@ -24,6 +24,7 @@
 ## Database
 
 - Base de données : PostgreSQL
+- ORM: Sequelize 
 
 ---
 
