@@ -7,7 +7,7 @@
 3. [Accessibility score](#Accessibility-score)
 4. [Best practices score](#Best-practices-score)
 5. [SEO score](#SEO-score)
-6. [CPWA score](#PWA-score)
+6. [PWA score](#PWA-score)
 7. [Lighthouse report](#Lighthouse-report) 
 
 ---
