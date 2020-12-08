@@ -1,4 +1,4 @@
-## ## Lighthouse 
+## Lighthouse 
 
 
 <h1 align="center">
