@@ -4,7 +4,7 @@ Lighthouse is a website audit tool that run web pages through a series of audits
 
 <h3 align="center">
   <a>
-    <img src="./img/lightHouse.PNG" width="820" height="300" alt="security report">
+    <img src="./img/lightHouse.PNG" width="800" height="290" alt="security report">
   </a>
 </h3>
 
@@ -45,7 +45,7 @@ The above is the performance scorecard, which is composed of six metrics:
 
 ## Accessibility score
 
-The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows two ARIA improvement recommendations and one suggestion for contrast colors.
+The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows two ARIA (Accessible Rich Internet Applications) improvement recommendations and one suggestion for contrast colors.
 
 <h3 align="center">
   <a>
