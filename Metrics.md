@@ -86,7 +86,7 @@ The image below is the search engine optimization scorecard, which checks whethe
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse6.png" width="660" height="700" alt="security report">
+    <img src="./img/lighthouse6.png" width="660" height="620" alt="security report">
   </a>
 </h3>
 
@@ -94,7 +94,7 @@ These are criteria used by Lighthouse:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse7.png" width="660" height="700" alt="security report">
+    <img src="./img/lighthouse7.png" width="660" height="620" alt="security report">
   </a>
 </h3>
 
