@@ -25,7 +25,7 @@
 
 - Base de données : PostgreSQL
 - ORM: Sequelize 
-- Migrations : Sequelize CLI
+- Migrations: Sequelize CLI
 
 ---
 
