@@ -65,7 +65,7 @@ This is a list of passed audits:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse4.png" width="680" height="440" alt="security report">
+    <img src="./img/lighthouse4.png" width="680" height="400" alt="security report">
   </a>
 </h3>
 
