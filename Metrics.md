@@ -75,7 +75,7 @@ The passed audits show what other things are verified against best practices:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse5.png" width="480" height="700" alt="security report">
+    <img src="./img/lighthouse5.png" width="600" height="700" alt="security report">
   </a>
 </h3>
 
