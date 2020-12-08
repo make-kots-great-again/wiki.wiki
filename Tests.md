@@ -100,9 +100,9 @@ E2E tests report available [here](https://e2e-tests.netlify.app/ "e2e tests")
 
 **`npm install --save-dev puppeteer`**
 
-**Puppeteer** is a browser automation Node library from the Google Chrome team which enables us to control a Chrome or Chromium and execute common actions, much like in a real browser - _programmatically_, through a decent API. Put simply, it’s a super useful and easy tool for automating, testing and scraping web pages. It runs headless by default, but can be configured to run full non-headless Chrome or Chromium which helps while debugging.
+**Puppeteer** is a browser automation Node library from the Google Chrome team which enables us to control _programmatically_ Chrome/Chromium and execute common actions much like in a real browser through a decent API. Put simply, it’s a super useful and easy tool for automating, testing and scraping web pages. It runs headless by default, but can be configured to run full non-headless Chrome or Chromium which helps while debugging.
 
-It's important to note that Puppeteer is not a testing tool. It doesn't come with built in testing assertions, it's just a tool for controlling the browser. But if it's used along with real testing tools such as Mocha & Chai, we get a really interesting framework that allows us to test our app as if it was being used by a user. In another words the combination of Puppeteer, Mocha & Chai helps us test our app from the user's perspective.
+It's important to note that Puppeteer is not a testing tool. It doesn't come with built-in testing assertions, it's just a tool for controlling the browser. But if it's used along with real testing tools such as Mocha & Chai, we get a really interesting framework that allows us to test our app as if it was being used by a user. In another words the combination of Puppeteer, Mocha & Chai helps us test our app from the user's perspective.
 
 - **Example of an E2E Test**
 
