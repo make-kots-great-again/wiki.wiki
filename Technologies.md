@@ -11,9 +11,9 @@
 
 ## Web - Backend
 
-- Langage : JavaScript 
-- Runtime Environment : Node JS
-- Web Framework : Express.js
+- Langage: JavaScript 
+- Runtime Environment: Node JS
+- Web Framework: Express.js
 
 ## Database
 
