@@ -175,5 +175,5 @@ It's important to note that Puppeteer is not a testing tool. It doesn't come wit
 
 ## Continuous Integration
 
-The tests are also executed during a `push` in the master branch and this within our pipeline of continuous integration. If all the tests do not pass, the code is not deployed to production. For more information see [here](https://github.com/make-kots-great-again/wiki/wiki/Server "C/I test info")
+Unit & integration tests are also executed during a `push` on the master branch and this within our continuous integration pipeline . If all the tests do not pass, the application is not deployed to production. For more information see [here](https://github.com/make-kots-great-again/wiki/wiki/Server "C/I test info")
 
