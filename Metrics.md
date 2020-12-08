@@ -33,7 +33,7 @@ It generates separate scores for different aspects on a web page, like:
 
 The scores are colored according to these ranges:
 - 0 - 49 (red): Poor
-- 50 - 89 (orange): Needs improvement
+- 50 - 89 (yellow): Needs improvement
 - 90 - 100 (green): Good
 
 To provide a good user experience, it's often advised to strive for a score above 90.
