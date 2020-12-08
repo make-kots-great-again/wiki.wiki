@@ -100,9 +100,13 @@ These are criteria used by Lighthouse:
 
 ## PWA Score
 
+The above is the progressive web app scorecard, which provides insights and feedback on a web app for PWA features. It provides a set of metrics to help build a PWA for the full application-like experience.
 
-
-
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse8.png" width="720" height="600" alt="security report">
+  </a>
+</h3>
 
 
 
