@@ -36,23 +36,26 @@
 
 ---
 
+## Hosting services
+
+- Website : Heroku 
+- Database: Heroku Postgres
+---
+
+## CI pipeline
+
+- Linting: GitHub Actions 
+- Unit Tests: GitHub Actions 
+- Integration tests: GitHub Actions
+- Automatic deploy to Heroku: GitHub Actions
+
+---
+
 ## Communication, plannification & organisation
 
 - Discord
 - Trello
 - CLockify
 - Github
-
----
-
-## Hosting services
-
-- Website : Heroku 
-- Database: Heroku Postgres
-
-## Github actions (workflows)
-
-- Linting
-- Continuous Integration
 
 ---
