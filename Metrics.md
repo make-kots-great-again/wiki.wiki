@@ -45,7 +45,7 @@ The above is the performance scorecard, which is composed of six metrics:
 
 ## Accessibility score
 
-The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for contrast colors.
+The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for contrast colors.
 
 <h3 align="center">
   <a>
@@ -62,6 +62,22 @@ This is a list of passed audits:
 </h3>
 
 ## Best practices score
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse4.png" width="680" height="480" alt="security report">
+  </a>
+</h3>
+
+The above is the best practices scorecard, which checks opportunities to improve the overall code health of webpages.
+It points out two issues: Some cross-origin destinations are unsafe, and there are a number of browser errors.
+The passed audits show what other things are verified against best practices:
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse5.png" width="480" height="700" alt="security report">
+  </a>
+</h3>
 
 ## SEO score
 
