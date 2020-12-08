@@ -3,6 +3,7 @@
 <table>
   <thead>
     <tr>
+      <th><a href="#Test-Environoment-Setup">Test Environoment Setup</a></th>
       <th><a href="#Unit-Tests">Unit Tests</a></th>
       <th><a href="#Integration-Tests">Integration Tests</a></th>
       <th><a href="#End-to-End-Tests">End to End Tests</a></th>
@@ -10,6 +11,15 @@
    </tr>
   </thead>
 </table>
+
+
+## Test Environoment Setup
+
+Here is some useful commands to setup a test environoment: 
+
+### Useful Commands
+
+- `npm run test:db:setup` - switchs to a test environoment and drops an existing `testing database` then create it & finally run all migrations.
 
 ## Unit Tests
  
@@ -62,6 +72,13 @@ Istanbul is a great JavaScript test coverage tool that helped us add some covera
 
 **Step 3**: Run `npm run cover:unit:nyc` which runs all backend unit tests.
 
+### Useful Commands
+
+- `npm run test:unit` - switchs to a test environoment and then runs all unit tests with no coverage 
+- `npm run test:unit:watch` - switchs to a testing environment and then runs all unit tests with no coverage in _`watch`_ mode 
+- `npm run cover:unit:nyc` - switchs to a testing environment and then runs all unit tests & uses **Istanbul** as a code coverage reporter
+- `npm run cover:unit:mocha` - switchs to a testing environment and then runs all  unit tests & uses **mochawesome** as a custom reporter
+
 ## Integration Tests
 
 ### Integration Test Code Coverage 
@@ -88,7 +105,18 @@ Same tools as used in unit tests were used for integration tests.
 
 **Step 3**: Run `npm run cover:integration:nyc` which runs all backend integration tests.
 
+### Useful Commands
+
+- `npm run test:integration` - switchs to a test environoment and then runs all integration tests with no coverage 
+- `npm run test:integration:watch` - switchs to a testing environment and then runs all integration tests with no coverage in _`watch`_ mode 
+- `npm run cover:integration:nyc` - switchs to a testing environment and then runs all integration tests & uses **Istanbul** as a code coverage reporter
+- `npm run cover:integration:mocha` - switchs to a testing environment and then runs all integration tests & uses **mochawesome** as a custom reporter
+
 ## End to End Tests
+
+### Useful Commands
+
+- `npm test:e2e` - switchs to a testing environment and then runs all e2e tests & uses **mochawesome** as a custom reporter
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/5678df6f-cbba-4ad4-b24f-658f617704ad/deploy-status)](https://app.netlify.com/sites/e2e-tests/deploys)
 
