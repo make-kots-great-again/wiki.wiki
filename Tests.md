@@ -27,7 +27,7 @@ Unit tests report available [here](https://unit-tests-report.netlify.app/ "unit 
 
 ### Prerequisites & Tools
 
-Node.js running endpoints are the prereqs and here are some tools we used:
+Backend `services` and `domain` layers are the prerequisites here.
 
 - **Mocha**
 
@@ -39,9 +39,7 @@ Node.js running endpoints are the prereqs and here are some tools we used:
 
 **`npm install chai --save-dev`**
 
-**`npm install chai-http --save-dev`**
-
-**Chai** shines on the freedom of choosing the interface we prefer: **should**, **expect**, **assert** they are all available. We personally used _**should**_ for integration Tests cause it works well with nest objects. Lastly Chai HTTP addon allows Chai library to easily use assertions on HTTP requests which suits our needs.
+**Chai** shines on the freedom of choosing the interface we prefer: **should**, **expect**, **assert** they are all available. We personally used _**should**_ for integration Tests cause it works well with nested objects.
 
 - **Istanbul**
 
@@ -63,8 +61,6 @@ Istanbul is a great JavaScript test coverage tool that helped us add some covera
 **Step 2**: Run `docker-compose up -d` while in the root directory
 
 **Step 3**: Run `npm run cover:unit:nyc` which runs all backend unit tests.
-
-**Step 3**: Create a testing database and connect to it if the app is running in a testing environment.
 
 ## Integration Tests
 
@@ -91,8 +87,6 @@ Same tools as used in unit tests were used for integration tests.
 **Step 2**: Run `docker-compose up -d` while in the root directory
 
 **Step 3**: Run `npm run cover:integration:nyc` which runs all backend integration tests.
-
-**Step 3**: Create a testing database and connect to it if the app is running in a testing environment.
 
 ## End to End Tests
 
