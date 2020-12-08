@@ -1,11 +1,18 @@
 ## Lighthouse 
 
-
 <h1 align="center">
   <a>
-    <img src="./img/lightHouse.PNG" width="800" height="260" alt="security report">
+    <img src="./img/lightHouse.PNG" width="820" height="260" alt="security report">
   </a>
 </h1>
+
+It generates separate scores for different aspects on a web page, like:
+
+* SEO
+* rundown of best practices
+* accessibility
+* performance
+* PWA
 
 ## Lighthouse Report
 
