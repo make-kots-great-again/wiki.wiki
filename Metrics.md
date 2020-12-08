@@ -29,7 +29,7 @@ We go through each section to see how to interpret these scores.
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse1.png" width="680" height="780" alt="security report">
+    <img src="./img/lighthouse1.png" width="680" height="800" alt="security report">
   </a>
 </h3>
 
@@ -45,7 +45,7 @@ The above is the performance scorecard, which is composed of six metrics:
 
 ## Accessibility score
 
-The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows two ARIA (Accessible Rich Internet Applications) improvement recommendations and one suggestion for contrast colors.
+The above is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for contrast colors.
 
 <h3 align="center">
   <a>
