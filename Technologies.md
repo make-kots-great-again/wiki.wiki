@@ -45,6 +45,11 @@
 
 ---
 
+## Hosting services
+
+- Website : Heroku 
+- Database: Heroku Postgres
+
 ## Github actions (workflows)
 
 - Linting
