@@ -116,7 +116,7 @@ Same tools as used in unit tests were used for integration tests.
 
 ### Useful Commands
 
-- `npm test:e2e` - switchs to a testing environment and then runs all e2e tests & uses **mochawesome** as a custom reporter
+- `npm run test:e2e` - switchs to a testing environment and then runs all e2e tests & uses **mochawesome** as a custom reporter
 
 ### E2E Tests Report
 
