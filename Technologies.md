@@ -5,7 +5,13 @@
 ## Web - Frontend
 
 - Framework: Angular
-- Framework CSS: Bootstrap
+
+  > * NgRx
+  > * RxJS
+  > * Angular Material
+  > * Lazy-loading feature module
+
+- Framework CSS: Bootstrap 4
 
 ---
 
