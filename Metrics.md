@@ -82,6 +82,22 @@ The passed audits show what other things are verified against best practices:
 
 ## SEO score
 
+The image below is the search engine optimization scorecard, which checks whether the page is optimized for search engine results ranking.
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse6.png" width="660" height="700" alt="security report">
+  </a>
+</h3>
+
+These are criteria used by Lighthouse:
+
+<h3 align="center">
+  <a>
+    <img src="./img/lighthouse7.png" width="660" height="700" alt="security report">
+  </a>
+</h3>
+
 ## PWA Score
 
 
