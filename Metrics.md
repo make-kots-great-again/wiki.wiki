@@ -94,7 +94,7 @@ These are criteria used by Lighthouse:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse7.png" width="660" height="570" alt="security report">
+    <img src="./img/lighthouse7.png" width="700" height="600" alt="security report">
   </a>
 </h3>
 
