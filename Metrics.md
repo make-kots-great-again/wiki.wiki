@@ -65,7 +65,7 @@ This is a list of passed audits:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse4.png" width="680" height="480" alt="security report">
+    <img src="./img/lighthouse4.png" width="680" height="440" alt="security report">
   </a>
 </h3>
 
@@ -75,7 +75,7 @@ The passed audits show what other things are verified against best practices:
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse5.png" width="620" height="700" alt="security report">
+    <img src="./img/lighthouse5.png" width="640" height="700" alt="security report">
   </a>
 </h3>
 
