@@ -1,8 +1,8 @@
-# Overview 
+## Overview 
 
 Google Dev Tools offers a very easy to use and extremely sophisticated Audit feature for Accessibility. We used this accessibility audit feature to see if all users can access content and navigate our site effectively.
 
-### Tool used
+## Tool used
 
 Lighthouse is an open-source, free automated scanning tool built into the Google Chrome browser for testing accessibility of a web page. 
 
