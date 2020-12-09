@@ -4,30 +4,58 @@
 
 ## Web - Frontend
 
-- Langage : HTML, CSS, JavaScript, TypeScript
-- Framework: Angular
+- Framework: Angular 10
+
+  > * NgRx
+  > * RxJS
+  > * Angular Material
+  > * Lazy-loading feature module
+
+- Framework CSS: Bootstrap 4
 
 ---
 
 ## Web - Backend
 
-- Base de données : Postgre
-- Langage : Node.js
+- Langage: JavaScript 
+- Runtime Environment: Node JS
+- Web Framework: Express.js
+
+## Database
+
+- SGBD: PostgreSQL
+- ORM: Sequelize 
+- Migrations: Sequelize CLI
 
 ---
 
 ## Mobile
 
-- Langage : Java, XML
-- Builds : Gradle
-- Plateforme : Android
+- Langage: Java, XML
+- Build tool: Gradle
+- Plateforme: Android
 
 ---
 
-## Electronique
+## Electronics
 
 - Langage : C++
 - Plateforme : Arduino
+
+---
+
+## Hosting services
+
+- Website : Heroku 
+- Database: Heroku Postgres
+---
+
+## CI pipeline
+
+- Linting: GitHub Actions 
+- Unit Tests: GitHub Actions 
+- Integration tests: GitHub Actions
+- Automatic deploy to Heroku: GitHub Actions
 
 ---
 
@@ -36,13 +64,6 @@
 - Discord
 - Trello
 - CLockify
-- github
-
----
-
-## Github actions (workflows)
-
-- Linting
-- Continuous Integration
+- Github
 
 ---
