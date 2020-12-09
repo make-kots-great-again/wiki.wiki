@@ -2,6 +2,12 @@
 
 Google Dev Tools offers a very easy to use and extremely sophisticated Audit facility for Accessibility testing. The suggestions offered to improve accessibility are very relevant and presented in a manner which is easy to implement.
 
+#### Lighthouse report
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/aabf3813-34ac-41ac-9281-e0755ea5e502/deploy-status)](https://app.netlify.com/sites/lighthouse-metrics/deploys)
+
+Lighthouse report available [here](https://lighthouse-metrics.netlify.app/ "lighthouse report")
+
 ## Accessibility score
 
 The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for **contrast colors**.
