@@ -2,10 +2,8 @@
 
 # Liens vers les éléments de rapports demandés :
 
-//TODO - 10 décembre
-
-- [x] [1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](Rapport_de_groupe)
 - [x] [1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](Bugs)
+- [x] [1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](Rapport_de_groupe)
 - [X] [2.1 Description du projet](Description-projet)
 - [X] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
@@ -24,4 +22,4 @@
 - [X] [7.4 Outil et compte-rendu pour tester la sécurité du site](Security-Tools)
 - [x] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr)
 - [ ] ~~8.1 (optionnel) modèle financier de votre projet~~ 
-- [ ] [9.1  Outil et compte-rendu pour tester l'accessibilité du site](Accessibility)
+- [x] [9.1  Outil et compte-rendu pour tester l'accessibilité du site](Accessibility)
