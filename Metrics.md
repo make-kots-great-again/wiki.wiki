@@ -15,7 +15,7 @@
 
 ## Lighthouse
  
-Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time etc...).
+Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time, accessibility etc...).
 
 <h3 align="center">
   <a>
