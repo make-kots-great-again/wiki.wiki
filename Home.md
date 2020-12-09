@@ -5,7 +5,7 @@
 //TODO - 10 décembre
 
 - [x] [1.5 La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](Rapport_de_groupe)
-- [ ] [1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](Bugs) (//TODO EVERYONE - Morgan
+- [x] [1.2 La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](Bugs)
 - [X] [2.1 Description du projet](Description-projet)
 - [X] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
@@ -22,6 +22,6 @@
 - [X] [6.1-2-3 Explications de ce qui a été réalisé pour les tests](Tests)
 - [X] [7.1-2-3 Explications de ce qui a été réalisé pour la sécurité](Security)
 - [X] [7.4 Outil et compte-rendu pour tester la sécurité du site](Security-Tools)
-- [ ] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr) (//TODO Daniel - Louis)
+- [x] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr)
 - [ ] ~~8.1 (optionnel) modèle financier de votre projet~~ 
 - [ ] [9.1  Outil et compte-rendu pour tester l'accessibilité du site](Accessibility)
