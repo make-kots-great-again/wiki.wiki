@@ -60,7 +60,7 @@ The above is the performance scorecard, which is made up of six metrics:
 
 ## Accessibility score
 
-The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for contrast colors.
+The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for **contrast colors**.
 
 <h3 align="center">
   <a>
