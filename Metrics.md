@@ -38,7 +38,7 @@ The scores are colored according to these ranges:
 
 To provide a good user experience, it's often advised to strive for a score above 90.
 
-We go through each section to see how to interpret these scores.
+The following is an overview of each section and how we interpreted these scores.
 
 ## Performance score
 
