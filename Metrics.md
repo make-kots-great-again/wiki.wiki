@@ -15,7 +15,7 @@
 
 ## Lighthouse
  
-Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time etc...).
+Lighthouse is a website audit tool that run web pages through a series of audits and tests. In other words, it evaluates precisely the factors with the strongest impact on the user experience (page load time, accessibility etc...).
 
 <h3 align="center">
   <a>
@@ -38,7 +38,7 @@ The scores are colored according to these ranges:
 
 To provide a good user experience, it's often advised to strive for a score above 90.
 
-We go through each section to see how to interpret these scores.
+The following is an overview of each section and how we interpreted these scores.
 
 ## Performance score
 
@@ -60,7 +60,7 @@ The above is the performance scorecard, which is made up of six metrics:
 
 ## Accessibility score
 
-The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for contrast colors.
+The image below is the accessibility scorecard, which displays accessibility opportunities. Here it shows one **Names and labels** improvement recommendation and one suggestion for **contrast colors**.
 
 <h3 align="center">
   <a>
@@ -101,7 +101,7 @@ The image below is the search engine optimization scorecard, which checks whethe
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse6.png" width="660" height="510" alt="security report">
+    <img src="./img/lighthouse6.png" width="660" height="600" alt="security report">
   </a>
 </h3>
 

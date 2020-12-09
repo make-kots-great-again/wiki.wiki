@@ -23,5 +23,5 @@
 - [X] [7.1-2-3 Explications de ce qui a été réalisé pour la sécurité](Security)
 - [X] [7.4 Outil et compte-rendu pour tester la sécurité du site](Security-Tools)
 - [ ] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr) (//TODO Daniel - Louis)
-- [ ] ~~8.1 (optionnel) modèle financier de votre projet~~
-- [ ] 9.1  Outil et compte-rendu pour tester l'accessibilité du site (//TODO Daniel)
+- [ ] ~~8.1 (optionnel) modèle financier de votre projet~~ 
+- [ ] [9.1  Outil et compte-rendu pour tester l'accessibilité du site](Accessibility)

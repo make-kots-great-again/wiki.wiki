@@ -8,9 +8,9 @@ Néanmoins, nos conventions étaient légèrement différentes entre les différ
 
 Nous avons séparé notre github en 3 parties principales :
 
-* **La branche Master** : la branche de release. Tout ce qui se trouve dedans est voué à être déployer directement sur notre site en ligne, en production.  
+* **La branche Master** : la branche de release. Tout ce qui se trouve dedans est voué à être déployé directement sur notre site en ligne, en production.  
 * **Les branches Sprint** : les branches principales de chacun des sprints. C'est de ces branches que sont créer les branches de développement. Ce sont aussi dans ces branches que sont mergées les branches de développement. Ces branches permettent aussi de faire les tests finaux avant la mise en production
-* **Les branches de développement** :  on en créé une par user-story devant être implémentée. C'est majoritairement dans ces branches que s'effectue le développement de l'application. Une branche de développement n'est mergé dans sa branche de sprint qu'une fois la fonctionnalité finie à 100%, la documentation faite, les tests unitaires implémentés et que tous les tests unitaires passent. Cela permet de garantir un minimum de bugs dans les branches de sprint.
+* **Les branches de développement** :  on en créé une par user-story devant être implémentée. C'est majoritairement dans ces branches que s'effectue le développement de l'application. Une branche de développement n'est mergée dans sa branche de sprint qu'une fois la fonctionnalité finie à 100%, la documentation faite, les tests unitaires implémentés et que tous les tests unitaires passent. Cela permet de garantir un minimum de bugs dans les branches de sprint.
 
 Ainsi, le développement d'une User-Story se fait de la manière suivante :
 
@@ -25,7 +25,7 @@ Ainsi, le développement d'une User-Story se fait de la manière suivante :
 
 Le workflow utilisé du côté mobile a été légèrement simplifié par rapport au web, car nous n'avions pas de déploiement continu de ce côté. Ainsi donc, les deux types de branche utilisé étaient :
 
-* **La branche Master** : la branche de release. On ne retrouve dedans que les fonctionnalités complètement implémentées. C'est à partir de cette branche que sera faites les versions de l'application   
+* **La branche Master** : la branche de release. On ne retrouve dedans que les fonctionnalités complètement implémentées. C'est à partir de cette branche que sera faites les versions de l'application.   
 * **Les branches de développement** :  on en créé une par user-story devant être implémentée. C'est majoritairement dans ces branches que s'effectue le développement de l'application. Une branche de développement n'est mergé dans la branche master qu'une fois la fonctionnalité finie à 100%, la documentation faite, les tests unitaires implémentés et que tous les tests unitaires passent. Cela permet de garantir un minimum de bugs dans les branches de sprint.
 
 Ainsi, le développement d'une User-Story se fait de la manière suivante :
