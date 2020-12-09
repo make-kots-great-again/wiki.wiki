@@ -21,7 +21,12 @@
 
 ### Ameliorations - Bugs restants
 
-ddd
+Il reste beaucoup d'améliorations à faire au niveau du frontend :
+
+* Améliorer globalement les CSS des différentes pages du site web. Pour le moment notre CSS est largement minimaliste.
+* Améliorer l'affichage de certaines données venant de la database : les données étant stokées en anglais dans la base de données, puisqu'elles sont directement affichées sur certaines parties du web, on a quelques termes anglais qui ressortent.
+* Améliorer l'affichage de la table de la réserve : rendre la table plus user friendly.
+* Résoudre le bug de la multi sélection de la table réserve : quand il n'y a qu'un élément dans la table réserve management, et qu'on coche la checkbox, la colonne de la checkbox se valide entièrement.
 
 ---
 
@@ -29,7 +34,7 @@ ddd
 
 ### Ameliorations - Bugs restants
 
-ddd
+Pour le moment, nous n'avons pas encore relevé de bugs ou d'améliorations qu'il reste à faire au niveau du backend.
 
 ---
 
