@@ -1,6 +1,6 @@
 ## Overview 
 
-Google Dev Tools offers a very easy to use and extremely sophisticated Audit feature for Accessibility. We used this accessibility audit feature to see if all users can access content and navigate our site effectively.
+Google Dev Tools offers a very easy to use and extremely sophisticated audit feature for accessibility. We used this accessibility audit feature to see if all users can access content and navigate our site effectively.
 
 ## Tool used
 
