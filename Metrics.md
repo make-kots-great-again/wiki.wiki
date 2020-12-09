@@ -101,7 +101,7 @@ The image below is the search engine optimization scorecard, which checks whethe
 
 <h3 align="center">
   <a>
-    <img src="./img/lighthouse6.png" width="660" height="510" alt="security report">
+    <img src="./img/lighthouse6.png" width="660" height="680" alt="security report">
   </a>
 </h3>
 
