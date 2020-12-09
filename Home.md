@@ -10,7 +10,7 @@
 - [X] [2.2 Backlog avec US ordonnées par ordre d'importance](Backlog)
 - [ ] ~~2.5 (optionnel si pertinent) interactions avec le client s'il y en avait un~~
 - [x] [2.6 La listes des technologies utilisées et intégrées dans votre projet](Technologies)
-- [ ] 2.7 documentation et schémas (//TODO Louis - Martin)
+- [ ] [2.7 documentation et schémas](documentation_et_schemas) (//TODO Louis - Martin)
 - [X] [3 Le lien vers les rétrospectives réalisées](Retrospectives)
 - [x] 3.2 [Explication de la façon dont vous avez utilisé git](utilisation_git)
 - [X] [3.3 lien trello](https://trello.com/b/i9E8e5WZ/projet-dintégration) 
