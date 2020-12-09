@@ -12,7 +12,7 @@
 - [x] [2.6 La listes des technologies utilisées et intégrées dans votre projet](Technologies)
 - [ ] 2.7 documentation et schémas (//TODO Louis - Martin)
 - [X] [3 Le lien vers les rétrospectives réalisées](Retrospectives)
-- [ ] 3.2 Explication de la façon dont vous avez utilisé git (//TODO - Louis) 
+- [ ] 3.2 [Explication de la façon dont vous avez utilisé git](utilisation_git) (//TODO - Louis) 
 - [X] [3.3 lien trello](https://trello.com/b/i9E8e5WZ/projet-dintégration) 
 - [ ] [3.4 liens clockify vers graphes pertinents](Clockify) (//TODO Louis)
 - [X] [3.6 Règles de bonne pratiques que vous avez décidées](Bonnes_Pratiques)
