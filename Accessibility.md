@@ -1,13 +1,10 @@
 # Overview 
 
-Google Dev Tools offers a very easy to use and extremely sophisticated Audit facility for Accessibility. We used accessibility audits
-to see if all users can access content and navigate our site effectively.
+Google Dev Tools offers a very easy to use and extremely sophisticated Audit feature for Accessibility. We used this accessibility audit feature to see if all users can access content and navigate our site effectively.
 
-#### Lighthouse report
+### Tool used
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/aabf3813-34ac-41ac-9281-e0755ea5e502/deploy-status)](https://app.netlify.com/sites/lighthouse-metrics/deploys)
-
-Lighthouse report available [here](https://lighthouse-metrics.netlify.app/ "lighthouse report")
+Lighthouse is an open-source, free automated scanning tool built into the Google Chrome browser for testing accessibility of a web page. 
 
 ## Accessibility score
 
