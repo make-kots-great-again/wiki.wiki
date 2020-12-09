@@ -1,6 +1,7 @@
 # Overview 
 
-Google Dev Tools offers a very easy to use and extremely sophisticated Audit facility for Accessibility testing. The suggestions offered to improve accessibility are very relevant and presented in a manner which is easy to implement.
+Google Dev Tools offers a very easy to use and extremely sophisticated Audit facility for Accessibility. We used accessibility audits
+to see if all users can access content and navigate our site effectively.
 
 #### Lighthouse report
 
