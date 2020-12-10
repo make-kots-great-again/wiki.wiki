@@ -1,84 +1,142 @@
-## US M9 : Supprimer un produit dans une liste
+## US M10 : Modification de la quantité d'un produit dans une liste
 
 ---
 
 ### Description de la US
 
-En tant qu'utilisateur j’aimerais pouvoir supprimer un produit d'une liste afin de mettre à jour ma liste.
+En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit d'une liste afin de mettre à jour ma liste.
 
 ---
 
 ### Description détaillée
 
-- Popup
-  - Il faut un text demandant à l'utilisateur s'il est sur de vouloir supprimer le produit
+- Chaque élement de la liste doit disposer d'un bouton "+" et d'un bouton "-" pour modifier la quantité du produit lui correspondant.
+- Le bouton "Mode achat" permettant de lancer la page 3 vérifiera si des produits ont été modifiés et enverra une requête API afin de mettre à jour la liste dans la db et l'application.
+  - Route API : **_https://kotsapp.herokuapp.com/server/api/shoppingList/updateQuantity/{productUID}_**
+  - Header de la requête : **Authorization: token**
+  - Corps de la requête :
 
-  - Il faut un bouton "NON"
-    - Lorsque l'on clique sur le bouton, le popup se ferme.
-    - On remet la vue à jour pour être sûr des données affichées.
+    ```json
+    {
+      "quantity": 2
+    }
+    ```
 
-  - Il faut un bouton "OUI"
-    - Lorsque l'on clique sur le bouton, une requête API est envoyé pour supprimer le produit.
-    - Route API : "**_https://kotsapp.herokuapp.com/server/api/shoppingList/removeProduct/{itemId}_**".
-    - "**_{itemId}_**" correspond à l'id du produit dans la liste, permettant de savoir qu'il s'agit de ce produit dans cette liste.
-    - Un Toast apparaît affichant le message contenu dans la réponse de la requête API
-    - On remet la vue à jour pour être sûr des données affichées (s'assurer de la suppression du produit).
+  - Type de la requête : **_POST_**
 
 ---
 
 ### Comportement attendu
 
-- Dans la liste des produits, lorsque l'utilisateur appuie sur le bouton "-" d'un produit et qu'il arrive à 0, un popup s'affiche lui demandant s'il souhaite supprimer ce produit de la liste.
-  - Si le produit appartient à l'utilisateur ou au groupe, le nombre diminue.
-  - Si le produit appartient à quelqu'un d'autre, le nombre n'est pas modifié.
-
-- Si l'utilisateur appuie sur le bouton "oui" du popup, une reqête API est envoyé au serveur qui va supprimer le produit dans la liste. Le popup va ensuite se fermer et la vue va s'actualiser pour montrer la liste sans le produit venant d'être supprimer. Un Toast affichera le message contenu dans la réponse de la requête.
-
-- Si l'utilisateur appuie sur le bouton "non" du popup, le popup se ferme et la vue de la page2 est actualisée.
+- Si aucune quantité n'a été modifiée, l'application lance la page 3.
+- Si une ou plusieurs quantités ont été modifiées, l'application se chargera de mettre à jour les données dans la base de données (requête API) et lancera ensuite la page 3.
 
 ---
 
 ### Critères d'acception
 
-- Si l'utilisateur appuie sur le bouton "oui" du popup:
-  - Une requête API est envoyée.
-  - Le popup doit se fermer.
-  - La réponse de la requête est affichée dans un Toast.
-  - La vue de l'utilisateur doit s'actualiser.
-
-- Si l'utilisateur appuie sur le bouton "non" du popup:
-  - Le popup doit se fermer.
-  - La vue de l'utilisateur doit s'actualiser
+- Avant de lancer la page 3 (mode achat), l'application doit toujours vérifié si une ou plusieurs quantités de produits ont été modifiés.
+- Lorsqu'une ou plusieurs quantités de produits ont été modifiés, l'application mets à jour les quantités dans la db avant d'afficher la page 3 (liste d'achat).
 
 ---
 
 ### Capture d'écran de la fonctionnalité
 
-![](img/deleteProductPopup.png)
+![](img/page2_buttons_quantity.png)
 
 ---
 
 ### Démo de la fonctionnalité
 
-1. Suppression d'un produit personnel
+1. Modifier la quantité en local
 
-  ![](img/deletePersonnalProduct.gif)
+    ![](img/updateLocalQuantity.gif)
 
-2. Suppression d'un produit de groupe
+2. Modifier une seule quantité et envoyer les données dans la base de données
 
-  ![](img/deleteGroupProduct.gif)
+    ![](img/updateOneQuantity.gif)
 
-3. Annulation de la suppression
+3. Modifier plusieurs quantité et envoyer les données dans la base de données
 
-  ![](img/denyDeleteProduct.gif)
+    ![](img/updateMultipleQuantity.gif)
+
+4. Passage à la page 3 (Mode achat) sans aucun modification de quantité
+
+    ![](img/noUpdateQuantity.gif)
 
 ---
 
 ### Tests mis en place
 
+- Empécher l'utilisateur de modifier la quantité d'un produit dont il n'est pas le propriétaire
+
+  ![](img/cannotUpdateQuantity.gif)
+
+- Tests unitaires
+  
+```java
+package com.morgan.make_kots_great_again;
+
+import android.util.Log;
+
+import junit.framework.TestCase;
+
+import java.util.ArrayList;
+
+public class Page2Test extends TestCase {
+
+
+
+    public void testQuantitiesHaveBeenChanged() {
+        ArrayList<Product> prod = new ArrayList<Product>();
+        ArrayList<Product> prod_mod = new ArrayList<Product>();
+
+        Page2 page2 = new Page2();
+        Product product1 = new Product(123, "product1", "brand1", "group", 1, "123-uid", "note");
+        Product product2 = new Product(456, "product2", "brand2", "group", 1, "456-uid", "note");
+        Product product3 = new Product(789, "product3", "brand3", "group", 1, "789-uid", "note");
+
+        prod.add(product1);
+        prod.add(product2);
+        prod.add(product3);
+
+        prod_mod.add(product1);
+        prod_mod.add(product2);
+        prod_mod.add(product3);
+
+        assertEquals(false, page2.quantitiesHaveBeenChanged(prod, prod_mod));
+    }
+}
+```
+
+```java
+    /**
+     * Compare both Arraylists (products & products_modified) in ordre to detect if we have modified the quantities
+     *
+     * @param products
+     * @param products_modified
+     * @return true if any quantity has been changed or false if nothing has been changed
+     */
+    public boolean quantitiesHaveBeenChanged(final ArrayList<Product> products, final ArrayList<Product> products_modified)
+    {
+        boolean qty_changed = false;
+
+        for(int i = 0; i<products.size(); i++)
+        {
+            if(!products.get(i).equals(products_modified.get(i)))
+            {
+                qty_changed = true;
+                break;
+            }
+        }
+
+        return qty_changed;
+    }
+```
+
 ---
 
 ### Liens
 
-- [Carte Trello](https://trello.com/c/MopHvPcT)
-- [deleteProductPopup.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/main/java/com/morgan/make_kots_great_again/deleteProductPopup.java)
+- [Carte Trello](https://trello.com/c/sILyofBw)
+- [Page2.java](https://github.com/make-kots-great-again/mobile/blob/master/makekotsgreatagain/app/src/main/java/com/morgan/make_kots_great_again/Page2.java)
