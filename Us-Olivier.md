@@ -258,3 +258,11 @@ d'erreur est affiché.
   </a>
 </h3>
 
+
+### Liens utiles :
+- **Cartes Trello :**
+  - [US 1](https://trello.com/c/9tKHiSFU/20-us-1-cr%C3%A9ation-de-compte-utilisateur)
+  - [TS 1.1](https://trello.com/c/fA7sfoAW/65-ts-11-cr%C3%A9er-la-page-dinscription)
+  - [TS 1.2](https://trello.com/c/OvyArKKW/124-ts-12-impl%C3%A9menter-le-requ%C3%AAte-api-server-api-signup)
+  - [TS 1.3](https://trello.com/c/Mso3PlFv/64-ts-13-cr%C3%A9er-la-table-user-dans-la-db)
+
