@@ -247,9 +247,10 @@ d'erreur est affiché.
   </a>
 </h3>
 
-#### Test unitaire du service User
+#### Test d'intégration pour la route /signup
 
-**Vérifie si la fonction qui permet de créer un utilisateur.**
+**Vérifie si la route /signup permet de créer un utilisateur.**
+**Vérifie qu'on peut pas créer deux utilisateurs ayant le même adresse mail ou username.**
 
 <h3 align="center">
   <a>
