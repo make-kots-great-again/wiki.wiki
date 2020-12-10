@@ -8,7 +8,8 @@
 - [Description detaille](#description-detaille)
 - [Comportement attendu](#comportement-attendu)
 - [Validation de la US](#Validation-de-la-US)
-- [Tests mis en place](#tests-mis-en-place)
+- [Tests mis en place](#tests-mis-en-place) 
+- [Liens utiles](#Liens-utiles)
 
 ---
 
@@ -259,7 +260,7 @@ d'erreur est affiché.
 </h3>
 
 
-### Liens utiles :
+### Liens utiles 
 - **Cartes Trello :**
   - [US 1](https://trello.com/c/9tKHiSFU/20-us-1-cr%C3%A9ation-de-compte-utilisateur)
   - [TS 1.1](https://trello.com/c/fA7sfoAW/65-ts-11-cr%C3%A9er-la-page-dinscription)
