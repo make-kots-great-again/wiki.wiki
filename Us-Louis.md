@@ -158,8 +158,8 @@ La table doit contenir les colonnes suivantes :
 
 ## Critères d'acceptation
 
-	*	Les points des 3 ***TODOs*** doivent être implémentés.
-	*	Les ***Technical Tasks*** doivent être implémentés.
+	*	Les points des 3 TODOs doivent être implémentés.
+	*	Les Technical Tasks doivent être implémentés.
 	*	La documentation doit être faite.
 	*	Les tests unitaires (s'il en faut) doivent être implémentés.
 
