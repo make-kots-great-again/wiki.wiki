@@ -65,7 +65,7 @@ En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit
 
     ![](img/updateOneQuantity.gif)
 
-3. Modifier plusieurs quantité et envoyer les données dans la base de données
+3. Modifier plusieurs quantités et envoyer les données dans la base de données
 
     ![](img/updateMultipleQuantity.gif)
 
@@ -75,7 +75,7 @@ En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit
 
 5. Empécher l'utilisateur de modifier la quantité d'un produit dont il n'est pas le propriétaire
 
-  ![](img/cannotUpdateQuantity.gif)
+    ![](img/cannotUpdateQuantity.gif)
 
 ---
 
