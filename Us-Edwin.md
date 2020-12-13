@@ -45,6 +45,7 @@ En tant qu'utilisateur j’aimerais pouvoir modifier les quantités d'un produit
 ### Critères d'acception
 
 - Avant de lancer la page 3 (mode achat), l'application doit toujours vérifié si une ou plusieurs quantités de produits ont été modifiés.
+
 - Lorsqu'une ou plusieurs quantités de produits ont été modifiés, l'application mets à jour les quantités dans la db avant d'afficher la page 3 (liste d'achat).
 
 ---
