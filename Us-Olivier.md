@@ -8,7 +8,8 @@
 - [Description detaille](#description-detaille)
 - [Comportement attendu](#comportement-attendu)
 - [Validation de la US](#Validation-de-la-US)
-- [Tests mis en place](#tests-mis-en-place)
+- [Tests mis en place](#tests-mis-en-place) 
+- [Liens utiles](#Liens-utiles)
 
 ---
 
@@ -247,13 +248,22 @@ d'erreur est affiché.
   </a>
 </h3>
 
-#### Test unitaire du service User
+#### Test d'intégration pour la route /signup
 
-**Vérifie si la fonction qui permet de créer un utilisateur.**
+**Vérifie si la route /signup permet de créer un utilisateur.**
+**Vérifie qu'on peut pas créer deux utilisateurs ayant le même adresse mail ou username.**
 
 <h3 align="center">
   <a>
     <img src="./img/US_13_mock.png" width="600" height="160" alt="">
   </a>
 </h3>
+
+
+### Liens utiles 
+- **Cartes Trello :**
+  - [US 1](https://trello.com/c/9tKHiSFU/20-us-1-cr%C3%A9ation-de-compte-utilisateur)
+  - [TS 1.1](https://trello.com/c/fA7sfoAW/65-ts-11-cr%C3%A9er-la-page-dinscription)
+  - [TS 1.2](https://trello.com/c/OvyArKKW/124-ts-12-impl%C3%A9menter-le-requ%C3%AAte-api-server-api-signup)
+  - [TS 1.3](https://trello.com/c/Mso3PlFv/64-ts-13-cr%C3%A9er-la-table-user-dans-la-db)
 
