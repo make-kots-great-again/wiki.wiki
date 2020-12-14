@@ -158,10 +158,10 @@ La table doit contenir les colonnes suivantes :
 
 ## Critères d'acceptation
 
-	*	Les points des 3 TODOs doivent être implémentés.
-	*	Les Technical Tasks doivent être implémentés.
-	*	La documentation doit être faite.
-	*	Les tests unitaires (s'il en faut) doivent être implémentés.
+	*	Etant donné que je suis un utilisateur pas encore inscrit, lorsque je m'inscris au site web, alors le système m'attribue automatiquement un groupe personnel.
+	*	Etant donné que je suis un utilisateur connecté au site web, lorsque je vais sur l'onglet groupe du site web, alors je vois toujours au minimum mon groupe personnel.
+	*	Etant donné que je suis un utilisateur connecté au site web et que je veux avoir un groupe pour moi seul, lorsque clique sur le nom de mon groupe personnel, dans l'onglet groupe du site web, alors le système affiche une barre de navigation en enlevant l'options "membres" de celle-ci .
+	*	Etant donné que je suis un utilisateur cherchant à avoir accès aux fonctionnalités des groupes pour son utilisation personnelle exclusivement, lorsque j'accède aux fonctionnalités du groupe personnel, alors le système me propose les mêmes fonctionnalités que pour un groupe classique.
 
 ## Liens utiles
 

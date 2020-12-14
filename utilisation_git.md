@@ -9,7 +9,7 @@ Néanmoins, nos conventions étaient légèrement différentes entre les différ
 Nous avons séparé notre github en 3 parties principales :
 
 * **La branche Master** : la branche de release. Tout ce qui se trouve dedans est voué à être déployé directement sur notre site en ligne, en production.  
-* **Les branches Sprint** : les branches principales de chacun des sprints. C'est de ces branches que sont créer les branches de développement. Ce sont aussi dans ces branches que sont mergées les branches de développement. Ces branches permettent aussi de faire les tests finaux avant la mise en production
+* **Les branches Sprint** : les branches principales de chacun des sprints. C'est de ces branches que sont créés les branches de développement. Ce sont aussi dans ces branches que sont mergées les branches de développement. Ces branches permettent aussi de faire les tests finaux avant la mise en production
 * **Les branches de développement** :  on en créé une par user-story devant être implémentée. C'est majoritairement dans ces branches que s'effectue le développement de l'application. Une branche de développement n'est mergée dans sa branche de sprint qu'une fois la fonctionnalité finie à 100%, la documentation faite, les tests unitaires implémentés et que tous les tests unitaires passent. Cela permet de garantir un minimum de bugs dans les branches de sprint.
 
 Ainsi, le développement d'une User-Story se fait de la manière suivante :
