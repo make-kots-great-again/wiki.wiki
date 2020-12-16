@@ -1,12 +1,12 @@
 ## (US 2) En tant qu’utilisateur j’aimerais pouvoir me connecter afin d’avoir accès à mon compte.
 
 ### Todo front end
-- Implémenter la page “connection” comportant un formulaire
-    de connection.
-- Ajouter un bouton (ou élément cliquable) avec comme label "connection" dans la
-    barre de navigation. Lors d'un clique sur ce bouton l'utilisateur est redirigé vers la page "connection". 
+- Implémenter la page “connexion” comportant un formulaire
+    de connexion.
+- Ajouter un bouton (ou élément cliquable) avec comme label "connexion" dans la
+    barre de navigation. Lors d'un clique sur ce bouton l'utilisateur est redirigé vers la page "connexion". 
 
-### Technical Task : page "connection" et formulaire de connection
+### Technical Task : page "connexion" et formulaire de connexion
 
 Le formulaire doit être constitué des éléments suivants :
 
@@ -35,12 +35,12 @@ Le formulaire doit être constitué des éléments suivants :
 ![login_JSON.JPG](img/login_JSON.JPG)
 
 ### Technical Task : autre
-- Permettre à l'utilisateur de garder la connection pour un certain temps avec un système de token
+- Permettre à l'utilisateur de garder la connexion pour un certain temps avec un système de token
 - rediriger l'utilisateur vers la page d'accueil lorsqu'il s'est connecté à son compte   
 
 ### Validation de la US:
 - En tant qu'utilisateur je peux me connecter à mon compte.
-- En tant qu'utilisateur je suis rediriger vers la page d'accueil après ma connection.
+- En tant qu'utilisateur je suis rediriger vers la page d'accueil après ma connexion.
 - En tant qu'utilisateur je peux aller sur mon profil (voir US3). 
 
 ### Mockups
