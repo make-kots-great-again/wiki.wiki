@@ -23,3 +23,4 @@
 - [x] [7.5 Votre approche d'un point de vue légal et GDPR](Gdpr)
 - [ ] ~~8.1 (optionnel) modèle financier de votre projet~~ 
 - [x] [9.1  Outil et compte-rendu pour tester l'accessibilité du site](Accessibility)
+- [x] [10 Vidéos utilisées lors de la présentations final](video)
