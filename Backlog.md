@@ -97,8 +97,6 @@ NOTE : Le backlog est trié par ***ordre de création*** des User Stories.
 
 34. (**US 39**) : En tant qu'utilisateur j'aimerais pouvoir rechercher de manière efficaces un produits afin de le trouver plus facilement.
 
-    * > ***US Non implémentée.***
-
 35. (**US 40**) : En tant que visiteur j'aimerais recevoir un mail de confirmation une fois que je me suis inscrit afin de pouvoir être certain que mon inscription a été validée.
 
     * > ***US Non implémentée.***
