@@ -87,11 +87,7 @@ NOTE : Le backlog est trié par ***ordre de création*** des User Stories.
 
 29. (**US 34**) : En tant qu'utilisateur, j'aimerais pouvoir ajouter des produits "commun" à mes listes de courses afin d'indiquer quel produit doivent être acheter pour le commun.
 
-    * > ***US Non implémentée.***
-
 30. (**US 35**) : En tant qu'utilisateur, j'aimerais pouvoir différencier les produits individuels des produits communs dans les listes de courses afin de choisir plus facilement ce que je dois acheter.
-
-    * > ***US Non implémentée.***
 
 31. (**US 36**) : En tant qu'utilisateur, j'aimerais pouvoir créer mes propres produits afin de les ajouter à mes liste de courses.
 
